@@ -104,6 +104,8 @@
     const cuerpo = [];
     if (acc.length) cuerpo.push('## Acciones', ...acc.map(e => `◆ ${e.title}. ${descCorta(e)}`));
     if (tal.length) cuerpo.push('## Talentos del árbol', ...tal.map(t => `◆ [[talento|${t.title}|${limpioTitulo(t.title)}]]. ${descCorta(t)}`));
+    const nac = (PJ.NACIENTES[arte] || {})[m.slug];
+    if (nac) cuerpo.push('## Versión naciente (antes de completar su meta)', nac.e, PJ.NACIENTES_REGLA[arte]);
     return {
       etiqueta: 'Arte', title: `${NOMBRE_ARTE[arte]} de ${m.nombre}`, path: [NOMBRE_ARTE[arte]],
       facts: [['Arte', NOMBRE_ARTE[arte]], ['Metal', m.nombre], ['Árbol de talentos', m.sinArbol ? 'Sin árbol de talentos' : (D().arbol[m.arbol] || {}).nombre || '—']],

@@ -292,3 +292,7 @@ body.pj .recurso.investidura .rec-bar i { background: #7b4fb3; }
 body.pj .hoja .cab-hoja { padding-top: .2rem; }
 body.pj .carta[data-amb] { border-left: 4px solid var(--amb); }
 body.pj .tab.on { border-bottom-color: var(--amb); }
+
+/* poderes nacientes (versión pequeña de un poder aún sin desbloquear) */
+body.pj .naciente { margin: .35rem 0 0; font-size: .9rem; line-height: 1.45; }
+body.pj .lista.poderes li.latente { opacity: .85; }

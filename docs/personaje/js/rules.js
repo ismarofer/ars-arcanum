@@ -170,4 +170,66 @@
     // Stormlight usa la misma escala que la Era 2 de Mistborn (200 / 1.000 / 2.000 / 5.000 marcos)
     return { arquillas: tabla.ar[era === 2 || ambito === 'Stormlight' ? 1 : 0], recompensas: tabla.rec };
   };
+  // ---------------- Poderes nacientes (Manual de Mistborn, «Poderes nacientes»)
+  // Hasta completar la meta de nacido del metal de un poder solo se tiene su versión naciente: efectos pequeños y narrativos, a discreción de la DJ.
+  // `e` efecto; `c` idea de Complicación (activación accidental); `r` se usa como reacción; `of` true = ejemplo de la tabla del libro,
+  // false = propuesta de esta herramienta (el libro no la da y conviene validarla con la DJ).
+  PJ.NACIENTES_REGLA = {
+    alomancia: 'Necesitas al menos 1 punto de Investidura y no estar Desprovisto de ese poder. A discreción de la DJ, usarlo puede costar 1 punto de Investidura.',
+    feruquimia: 'Debes tocar un objeto con una concentración significativa del metal (no hace falta una mente de metal). No permite almacenar ni decantar cargas.',
+    comun: 'Se activa como Elección consciente (acción Usar una habilidad con Alomancia o Feruquimia), como Esfuerzo instintivo (gastando Oportunidad) o como Activación accidental (una Complicación).',
+  };
+  const N = (e, c, of, r) => ({ e, c, of, r: !!r });
+  PJ.NACIENTES = {
+    alomancia: {
+      acero: N('Empujas un objeto metálico suelto, de tamaño Pequeño o menor y a 3 metros o menos, para apartarlo de ti o lanzarlo en línea recta.', 'El metal sale con demasiada fuerza y rebota hacia ti o hacia un aliado.', false),
+      aluminio: N('Anulas un efecto Investido menor que actúe sobre ti (a discreción de la DJ) y pierdes 1 punto de Investidura.', 'Quedas Desprovisto de tus otros poderes durante 1 ronda.', false),
+      atium: N('Ves un instante del futuro inmediato de un personaje situado a 3 metros o menos: obtienes una ventaja en tu próxima prueba contra él antes del final de tu siguiente turno.', 'Ves demasiado: una imagen confusa te distrae y pierdes 1 punto de concentración.', false),
+      bendaleo: N('Te aceleras por un instante y obtienes una acción adicional en combate, o contribuyes más en otra escena.', 'Aceleras demasiado y pierdes el equilibrio: quedas Desorientado hasta el final de tu siguiente turno.', true),
+      bronce: N('Notas durante 1 ronda si alguien gasta Investidura o quema metales en un radio de 9 metros, sin saber quién.', 'Los pulsos te confunden: desventaja en tu siguiente prueba de Percepción.', false),
+      cadmio: N('Ralentizas el tiempo en torno a un objeto o proyectil pequeño situado a 3 metros o menos durante 1 ronda: avanza o cae a la mitad de velocidad.', 'La burbuja te atrapa a ti también: tu valor de movimiento se reduce a la mitad hasta el final de tu turno.', false),
+      cinc: N('Inflamas las emociones de un personaje situado a 3 metros o menos durante 1 ronda.', 'La emoción se desboca y también afecta a un aliado cercano.', true),
+      cobre: N('No puedes verte afectado por la alomancia emocional durante 1 ronda.', 'La nube te hace destacar: quien te busque con alomancia o con Percepción obtiene una ventaja.', true),
+      cromo: N('Tocas a un personaje y haces que pierda 1 punto de Investidura.', 'El drenaje rebota y pierdes tú 1 punto de Investidura.', true),
+      duraluminio: N('Al usar otro poder naciente, haces que su efecto sea el máximo posible. Después quedas Desprovisto de ese poder hasta el final de tu siguiente turno.', 'El estallido se descontrola y te cuesta 1 punto de Investidura.', false),
+      electro: N('Sientes una sombra del futuro inmediato: una vez durante 1 ronda, haces que un enemigo repita la tirada de una prueba que te haga.', 'La sombra falla: un enemigo te obliga a repetir una de tus pruebas.', false),
+      estano: N('Uno de tus sentidos se vuelve sobrenatural durante 1 ronda.', 'El sentido se satura: quedas Desorientado hasta el final de tu turno.', true),
+      hierro: N('Tiras de un objeto metálico situado a 3 metros o menos para que llegue a tu mano.', 'El objeto llega demasiado rápido y te hace un rasguño o cae al suelo.', true),
+      laton: N('Aplacas una emoción menor (nervios, impulsividad) de un personaje situado a 3 metros o menos durante 1 ronda; puede resistirse gastando 1 punto de concentración.', 'También se aplaca tu ánimo: desventaja en tu siguiente prueba de Intimidación o Liderazgo.', false),
+      nicrosil: N('Tocas a un personaje que esté usando un poder alomántico y lo agotas de golpe: queda Desprovisto de ese poder hasta el final de su siguiente turno (prueba de Alomancia contra su Defensa física).', 'El estallido te salpica y pierdes 1 punto de Investidura.', false, true),
+      oro: N('Atisbas una versión alternativa de ti mismo: la DJ te da un dato útil sobre tu pasado o sobre una decisión que podrías haber tomado.', 'La visión te desconcierta: quedas Desorientado hasta el final de tu turno.', false),
+      peltre: N('Durante 1 ronda ignoras la penalización de Agotado y reduces en 1 el daño por impacto que sufras.', 'Te tiemblan los músculos: desventaja en tu siguiente prueba de Agilidad.', false),
+    },
+    feruquimia: {
+      acero: N('Durante 1 ronda, tu valor de movimiento aumenta en 3 metros.', 'Te pasas de velocidad y tropiezas: pierdes 1,5 metros de movimiento hasta el final de tu turno.', false),
+      aluminio: N('Durante 1 ronda, tu Defensa espiritual aumenta en 2 frente a efectos de influencia.', 'Dudas de ti mismo: desventaja en tu siguiente prueba para resistirte a la influencia.', false),
+      atium: N('Aparentas por un instante más o menos edad de la que tienes: obtienes una ventaja en una prueba de Engaño para pasar por alguien de otra edad.', 'Tu aspecto se desajusta y un testigo lo nota.', false),
+      bendaleo: N('De pronto te sientes saciado. Si estás Agotado, reduces en 1 la penalización de ese estado.', 'El hambre vuelve de golpe: pierdes 1 punto de concentración.', true),
+      bronce: N('Tu cuerpo espanta el sueño un instante: recuperas 1 punto de concentración.', 'El sueño acumulado se te echa encima y pierdes 1 punto de concentración.', false),
+      cadmio: N('No necesitas respirar durante 1 minuto.', 'Boqueas por la falta de aire: pierdes 1 punto de concentración.', false),
+      cinc: N('Tu mente se agiliza un instante: obtienes una ventaja en la siguiente prueba de Intelecto que hagas durante 1 ronda.', 'Se te agolpan los pensamientos: desventaja en tu siguiente prueba de Voluntad.', false),
+      cobre: N('Recuerdas vívidamente un dato relevante para la escena actual.', 'Un recuerdo ajeno o doloroso te nubla: desventaja en tu siguiente prueba cognitiva.', true),
+      cromo: N('Cuando saques una cara en blanco en el dado de trama, puedes volver a tirarlo.', 'La suerte se vuelve en tu contra: la DJ puede hacerte repetir una tirada con el dado de trama.', true),
+      duraluminio: N('Conectas con un personaje al que puedes tocar o mirar a los ojos: obtienes una ventaja en una prueba de Persuasión o Liderazgo contra él.', 'La conexión es mutua: ese personaje también obtiene una ventaja contra ti.', false),
+      electro: N('Durante 1 ronda, te cuesta 1 punto de concentración menos resistirte a la influencia.', 'Te obcecas y no puedes cambiar de objetivo hasta el final de tu turno.', false),
+      estano: N('Agudizas un sentido durante 1 ronda: obtienes una ventaja en una prueba de Percepción que dependa de él.', 'El sentido se satura: quedas Desorientado hasta el final de tu turno.', false),
+      hierro: N('Te vuelves más pesado momentáneamente, ignorando el intento de un enemigo de usar Empujar contra ti.', 'Te hundes bajo tu propio peso: quedas Ralentizado hasta el final de tu turno.', true, true),
+      laton: N('Almacenas calor por instinto. Durante 1 ronda, reduces en 1 cualquier daño por energía que sufras.', 'El calor se descontrola y te quema: sufres 1d4 de daño por energía.', true, true),
+      oro: N('Tras sufrir un impacto aparentemente grave, te recuperas y recobras 1d6 de salud.', 'La herida se cierra mal: sufres 1d4 de daño vital más adelante.', true),
+      peltre: N('Tus músculos se hinchan. Durante 1 ronda, obtienes una ventaja en las pruebas que no sean de ataque y que usen el atributo Fuerza.', 'Te tiemblan los músculos: desventaja en tu siguiente prueba de Agilidad.', true),
+    },
+  };
+  // Objeto de panel (como los de metales y bendiciones) con la versión naciente de un poder.
+  PJ.panelNaciente = (arte, slug, nombre) => {
+    const n = (PJ.NACIENTES[arte] || {})[slug];
+    if (!n) return null;
+    const A = arte === 'alomancia' ? 'Alomancia' : 'Feruquimia';
+    return {
+      etiqueta: 'Poder naciente', title: `${A} de ${nombre} (naciente)`, path: [A, 'Poderes nacientes'],
+      facts: [['Arte', A], ['Metal', nombre], ['Uso', n.r ? 'Reacción' : 'Acción'], ['Origen', n.of ? 'Ejemplo del Manual' : 'Propuesta (no figura en el Manual)'], ['Requisito', PJ.NACIENTES_REGLA[arte]]],
+      body: ['## Efecto', n.e, '## Si surge una Complicación (idea)', n.c, '## Cómo se activa', PJ.NACIENTES_REGLA.comun,
+        'Los efectos nacientes son siempre menores que los del poder completo y quedan a discreción de la DJ. Al completar la meta de nacido del metal del poder, se sustituyen por sus reglas completas.'].join('\n'),
+      href: 'index.html#/e/regla-poderes-nacientes',
+    };
+  };
 })(typeof window !== 'undefined' ? window : globalThis);

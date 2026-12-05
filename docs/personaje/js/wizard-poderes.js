@@ -6,6 +6,11 @@
   const D = () => PJ.datos();
   const W = PJ.wiz = PJ.wiz || {};
   const { NOMBRE_ARTE, botonSel, cortaMetal, defDesbloqueado, metalPorSlug, panelMetal } = W;
+  // Línea con el efecto naciente de un poder que aún no está desbloqueado (versión que se puede usar mientras tanto).
+  const lineaNaciente = (arte, m, desbloqueado) => {
+    const n = m && (PJ.NACIENTES[arte] || {})[m.slug];
+    return n && !desbloqueado ? h('p', { class: 'corta naciente' }, h('b', null, 'Mientras tanto (naciente): '), n.e, n.of ? null : h('span', { class: 'chip small soft' }, 'propuesta')) : null;
+  };
   function pasoPoderes({ c, d, cambiar }) {
     const ini = PJ.PODERES_INICIALES[c.camino];
     const metales = (arte) => PJ.datos().metalesEra(arte, c.era);
@@ -20,6 +25,7 @@
           const on = iniciales(arte).some(p => p.metal === m.slug);
           return fila({
             panel: panelMetal(arte, m), titulo: `${NOMBRE_ARTE[arte]} de ${m.nombre}`, corta: cortaMetal(arte, m), on,
+            extra: lineaNaciente(arte, m, defDesbloqueado(c, arte)),
             accion: botonSel(on, 'Elegir', () => cambiar(c => {
               if (on) c.poderes = c.poderes.filter(p => !(p.arte === arte && p.metal === m.slug && p.origen === 'inicial'));
               else c.poderes.push({ arte, metal: m.slug, desbloqueado: defDesbloqueado(c, arte), origen: 'inicial' });
@@ -37,13 +43,14 @@
     rellenar();
     selMetal.addEventListener('change', () => { metalNuevo = selMetal.value; });
     return h('div', { class: 'paso' },
-      h('p', { class: 'muted' }, 'Un poder permanece latente hasta completar su meta y su recompensa; hasta entonces no puedes elegir talentos de su árbol. Marca «desbloqueado» cuando lo logres (algunos equipos iniciales lo dan de inmediato).'),
+      h('p', { class: 'muted' }, 'Un poder permanece latente hasta completar su meta y su recompensa; hasta entonces no puedes elegir talentos de su árbol y solo tienes su versión naciente (efectos pequeños y narrativos, que verás bajo cada poder y en la pestaña «Acciones» de la hoja). Marca «desbloqueado» cuando lo logres (algunos equipos iniciales lo dan de inmediato).'),
       ini ? [bloqueIni('alomancia'), bloqueIni('feruquimia')] : h('p', { class: 'muted' }, 'Tu camino inicial no concede poderes de nacido del metal.'),
       h('h3', null, 'Tus poderes'),
       c.poderes.length ? h('ul', { class: 'lista talentos' }, c.poderes.map((p, i) => {
         const m = metalPorSlug(p.arte, p.metal);
         return fila({
           panel: m ? panelMetal(p.arte, m) : null, titulo: `${NOMBRE_ARTE[p.arte]} de ${m ? m.nombre : p.metal}`, corta: m ? cortaMetal(p.arte, m) : '',
+          extra: lineaNaciente(p.arte, m, p.desbloqueado),
           chips: [
             p.origen === 'inicial' ? h('span', { class: 'chip small soft' }, 'inicial') : null,
             m && m.sinArbol ? h('span', { class: 'chip small soft' }, 'sin árbol de talentos') : null],

@@ -12,6 +12,25 @@
 
 ---
 
+## Decisiones que hay que cerrar antes de empezar
+
+Esta lista es para repasarla con el DJ en la sesión cero. Cada punto se desarrolla más abajo.
+
+1. Tu casa, tu rama y quién la dirigía (primera pregunta del legado).
+2. Cómo caíste y por qué no puedes volver (segunda pregunta del legado).
+3. Tu ruptura y quién la provocó.
+4. Delina Tekiel: cómo era vuestra relación y cuál fue su reacción cuando te expulsaron.
+5. Cómo reaccionarías si Delina te ofreciera volver a las buenas compañías: con arrepentimiento y deferencia, o con orgullo.
+6. Anastas Elariel: de qué le conoces y qué conflicto familiar tuyo se parece al suyo.
+7. Duvall Haught: qué opinión tenías de él y si compartías sus ideas.
+8. Qué te echarían en cara tus enemigos de la corte: tus fracasos, tu traición o ambas cosas.
+9. Qué te llevaste de tu casa.
+10. Cómo conociste a Enge, cuándo te uniste y qué haces en la banda.
+11. Tu pregunta de vínculo con Enge y tus vínculos con el resto de la banda.
+12. Tu pericia del legado: Alta sociedad o Luthadel.
+
+---
+
 ## Parte 1 — Tu historia
 
 ### El legado: Noble
@@ -47,6 +66,7 @@ Bajo el lord Legislador, la nobleza dominaba a los skaa y competía sin piedad e
 - ¿Eras de la rama principal, de una rama menor o un bastardo reconocido?
 - ¿Quién mandaba en tu familia? ¿Cómo se llamaban tus padres y tus hermanos?
 - ¿Qué fue de tu casa tras la caída del lord Legislador: huyó, se adaptó, se arruinó?
+- Si eliges Elariel, Tekiel, Haught, Seeris, Urbain o Buvidas, tu familia tiene vínculos con gente de la corte con la que te vas a cruzar durante la aventura. Coméntalo con el DJ antes de decidir.
 
 **2. Tu vida en la corte.**
 
@@ -122,18 +142,22 @@ Preguntas sobre tu caída:
 - ¿Cómo era tu relación con ella cuando eras niño? ¿Os admirabais, competíais, os temíais?
 - ¿Cuál fue su reacción, que se te quedó grabada, cuando te expulsaron de la familia?
 - ¿Qué le debes, o qué te debe ella?
+- Si volvierais a encontraros, ¿te mostrarías arrepentido y deferente, o le sostendrías la mirada? Piensa qué haría ella en cada caso.
+- ¿Qué te echaría en cara: tus fracasos, tu traición o ambas cosas?
 
 **Anastas Elariel (él).** Un noble de la casa Elariel vestido a la última moda, de piel ambarina, pelo castaño rojizo con rizos muy cerrados, cejas pobladas y ojos grises. Es sensible, amable y romántico; prefiere escribir poesía a cumplir con lo que su familia espera de él, y en la corte le tratan como a alguien secundario. Lo conoces desde la infancia.
 
 - ¿Qué relación teníais: amigos íntimos, compañeros de travesuras, algo más?
 - ¿Qué conflicto con tu propia familia se parece a lo que vive él con la suya?
 - ¿Cuándo os visteis por última vez? ¿Os despedisteis bien?
+- Si él te confiara una duda sobre su vida, ¿cómo le aconsejarías, y qué le contarías de tu propia historia con tu familia?
 
 **Duvall Haught (él).** Un joven noble de la casa Haught, culto y brillante en los debates. Es lanzamonedas y defiende abiertamente que los nobles han nacido para gobernar. Ahora presume de haber abierto un hospital de caridad en Luthadel.
 
 - ¿De qué lo conoces: de la corte, de los salones de debate, de un baile?
 - ¿Qué opinión tenía de ti antes de tu caída? ¿Y tú de él?
 - ¿Compartías alguna vez sus ideas sobre la nobleza?
+- Duvall respeta a la gente por su cuna. ¿Te consideraba uno de los suyos? ¿Qué opinas de eso?
 
 **Los jóvenes de la corte (por definir).** Conoces de vista, de bailes y de chismes a la juventud noble de tu generación: **Shan Elariel**, **Yestal Haught**, **Idren Seeris**, **Triss Urbain** y los mellizos **Silia** y **Caridus Buvidas**.
 
@@ -151,8 +175,17 @@ Preguntas sobre tu caída:
 - **Meta de la banda:** prosperar como contrabandistas tras la caída del Imperio Final.
 - Un día típico puede incluir haceros pasar por nobles para entregar libros raros y luego cerrar un trato con una banda de ladrones skaa.
 - Lleváis **más de un año** juntos. Os conocéis y os fiáis unos de otros.
+- **Cadme** es la intermediaria y amiga de Enge que consigue los encargos entre la nobleza. Es bajita, de piel rosada, con una sonrisa acogedora y rizos muy cuidados; encantadora, vivaz y romántica. Pasó una temporada en prisión, así que sale corriendo si ve peligrar su libertad. ¿La conocías de la corte?
 - **Personalización de la barcaza.** Define un pequeño detalle estético que hayas añadido desde que te uniste: una vajilla buena, un tapiz con el escudo tachado, un armario de ropa de gala…
 - ¿Por qué Enge, que detesta la aristocracia, aceptó a un noble en su banda? ¿Qué aportas tú cuando toca hacerse pasar por nobles?
+
+**Cómo llegaste a la banda.**
+
+- ¿Cómo conociste a Enge? Por ejemplo: la ayudaste con un papeleo noble, te contrató para colarse en un baile, te recogió tras tu caída.
+- ¿Cuánto tiempo lleváis juntos y cómo fue vuestro primer encargo?
+- ¿Por qué te aceptó Enge y qué vio en ti? ¿Quién del resto de la banda tardó más en fiarse de un noble?
+- ¿Qué sabe Enge de tu familia y de tu caída, y qué le has callado?
+- ¿Alguna vez has aplacado a alguien de la banda, y lo sabe?
 
 **Enge**, la jefa, es lo que tu personaje sabe de ella:
 
@@ -170,6 +203,21 @@ Preguntas sobre tu caída:
 4. Fuiste la primera persona a la que Enge pidió que se uniera a su banda, hace ya varios años. Al principio te mostraste reacio. ¿Qué te ofreció para convencerte?
 5. En una ocasión, Enge perdió algo suyo para mantenerte a salvo durante un trabajo. ¿Qué sacrificó por ti?
 6. Enge guarda un secreto tuyo. ¿De qué se trata?
+
+Encaje para un noble: la 2 es muy buena (nadie se fía de un noble caído) y la 6 también (tu familia, tu caída o tu poder). La 1 y la 5 funcionan bien. La 4 solo encaja si llevas años en la banda; si te uniste tras tu caída, evítala o adáptala.
+
+**Vínculos con el resto de la banda.** Se resuelven en la sesión cero: cada jugador plantea una pregunta al grupo y otro la responde.
+
+1. Mantengo contigo una competición amistosa de la que llevamos la cuenta. ¿En qué consiste? ¿Quién va ganando ahora mismo?
+2. Antes de unirnos a la banda de Enge, tú y yo trabajábamos juntos. ¿A qué nos dedicábamos y por qué nos llevábamos tan bien?
+3. Cuando se nos encarga un trabajito de contrabando, siempre nos hacemos pasar por una pareja de nobles. ¿Cuál es la dinámica de nuestros álter egos y de qué manera es exactamente lo opuesto a nuestra amistad real?
+4. Has pasado horas enseñándome a hacer algo. ¿Qué era y en qué parte de la barcaza entrenamos?
+5. He empezado un pequeño ritual antes de cada trabajo. ¿En qué consiste y por qué participas en él con tanto entusiasmo?
+6. Me siento en la obligación de protegerte durante los contrabandos. ¿Por qué?
+7. Al principio, cuando estaba a punto de dejar la banda, me convenciste para que me quedara. ¿Qué me prometiste?
+8. Compartimos un secreto sobre algo que salió mal en un contrabando. Somos los únicos que lo sabemos. ¿Qué ocurrió?
+
+Encaje para un noble: la 3 es la más natural (los álter egos nobles son tu especialidad). La 4 funciona bien si enseñas etiqueta, baile o cómo moverse en la corte. La 2 encaja con otro PJ que viniera de una institución del Imperio.
 
 ---
 

@@ -179,6 +179,18 @@
           .sort((a, b) => rango(a.et.txt) - rango(b.et.txt));
         if (lista.length) grupos.push({ nombre, lista });
       }
+      // Poderes nacientes: versión pequeña de los poderes latentes (aún sin desbloquear), que se puede usar mientras tanto
+      if (!stormlight) {
+        const nac = [];
+        for (const arte of ['alomancia', 'feruquimia']) {
+          if (!c.poderes.some(p => p.arte === arte)) continue;
+          for (const p of c.poderes) {
+            const n = p.arte === arte && !p.desbloqueado && (PJ.NACIENTES[arte] || {})[p.metal];
+            if (n) nac.push({ nac: { arte, slug: p.metal, nombre: nombreMetal(arte, p.metal), n }, et: n.r ? { raw: 'r', txt: 'Reacción' } : { raw: '1', txt: '1 acción' } });
+          }
+        }
+        if (nac.length) grupos.push({ nombre: 'Poderes nacientes', lista: nac });
+      }
       if (FL.accO && !grupos.some(g => g.nombre === FL.accO)) FL.accO = '';
       const total = grupos.reduce((s, g) => s + g.lista.length, 0);
       const sec = h('section', { class: 'pnl', 'data-tab': 'acciones' }, h('h3', null, 'Acciones'),
@@ -191,7 +203,12 @@
         if (!lista.length) continue;
         visibles += lista.length;
         sec.appendChild(h('h4', null, `${nombre} (${lista.length})`));
-        sec.appendChild(h('ul', { class: 'lista talentos' }, lista.map(({ e, et }) => tarjeta(e, {
+        if (nombre === 'Poderes nacientes') sec.appendChild(h('p', { class: 'nota' }, PJ.NACIENTES_REGLA.comun + ' Alomancia: ' + PJ.NACIENTES_REGLA.alomancia + ' Feruquimia: ' + PJ.NACIENTES_REGLA.feruquimia));
+        sec.appendChild(h('ul', { class: 'lista talentos' }, lista.map(({ e, et, nac }) => nac ? fila({
+          panel: PJ.panelNaciente(nac.arte, nac.slug, nac.nombre), clase: 'accion', antes: chipCoste(et.raw, et.txt),
+          titulo: `${NOM_ARTE[nac.arte]} de ${nac.nombre} (naciente)`, corta: nac.n.e,
+          chips: nac.n.of ? [] : [h('span', { class: 'chip small soft', title: 'No figura en el Manual: sugerencia de esta herramienta' }, 'propuesta')],
+        }) : tarjeta(e, {
           clase: 'accion',
           antes: chipCoste(et.raw, et.txt),
           despues: nombre === 'Talentos' || nombre === 'Alomancia' || nombre === 'Feruquimia' ? h('span', { class: 'chip small soft' }, e.f.contexto) : null }))));
@@ -260,8 +277,13 @@
             m && m.arbol ? h('a', { class: 'enl noprint', href: `index.html#/arbol/${m.arbol}`, target: '_blank', rel: 'noopener' }, 'árbol') : null,
             clave === 'feruquimia' && p.desbloqueado ? h('span', { class: 'cargas' }, h('b', null, 'Cargas '),
               contador(c.estado.cargas[p.metal] || 0, { min: 0, max: a ? a.cargas : 2, etiqueta: 'Cargas de ' + p.metal, alCambiar: v => cambiar(c => { c.estado.cargas[p.metal] = v; }) }),
-              ` / ${a ? a.cargas : 2}`) : null);
+              ` / ${a ? a.cargas : 2}`) : null,
+            p.desbloqueado || !(PJ.NACIENTES[clave] || {})[p.metal] ? null : (() => {
+              const n = PJ.NACIENTES[clave][p.metal];
+              return h('p', { class: 'corta naciente' }, h('b', null, 'Naciente: '), n.e, n.of ? null : h('span', { class: 'chip small soft', title: 'No figura en el Manual: sugerencia de esta herramienta' }, 'propuesta'));
+            })());
         })));
+        if (lista.some(p => !p.desbloqueado)) bloque.appendChild(h('p', { class: 'nota' }, 'Los poderes latentes solo dan su versión naciente. ' + PJ.NACIENTES_REGLA[clave] + ' Los tienes todos en la pestaña «Acciones».'));
         return bloque;
       };
       const al = arte('Alomancia', 'alomancia'), fe = arte('Feruquimia', 'feruquimia');

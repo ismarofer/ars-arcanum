@@ -12,6 +12,12 @@
 
 ---
 
+## Decisiones que hay que cerrar antes de empezar
+
+<!-- Lista numerada de 12 a 16 decisiones para la sesión cero: una por pregunta del legado, por momento de legado, por apartado "por definir" y por la banda. -->
+
+---
+
 ## Parte 1 — Tu historia
 
 <!-- Esta parte es solo narrativa. Aquí NO van pericias, caminos ni reglas. -->
@@ -64,7 +70,11 @@ Añade también entradas "por definir" para lo que el momento de legado da por s
 - Un día típico puede incluir haceros pasar por nobles para entregar libros raros y luego cerrar un trato con una banda de ladrones skaa.
 - Lleváis **más de un año** juntos. Os conocéis y os fiáis unos de otros.
 - **Personalización de la barcaza.** Define un pequeño detalle estético que hayas añadido desde que te uniste.
-- <!-- Pregunta: por qué encaja este personaje en la banda de Enge. -->
+- **Cadme** es la intermediaria y amiga de Enge que consigue los encargos entre la nobleza. Es bajita, de piel rosada, con una sonrisa acogedora y rizos muy cuidados; encantadora, vivaz y romántica; pasó una temporada en prisión.
+
+**Cómo llegaste a la banda.**
+
+<!-- Preguntas: cómo conoció a Enge, cuánto lleva, por qué lo aceptó Enge y el resto, qué hace en la banda, qué sabe Enge de su pasado y de su poder. Ajusta a la línea de tiempo del legado. -->
 
 **Enge**, la jefa, es lo que tu personaje sabe de ella:
 
@@ -82,6 +92,21 @@ Añade también entradas "por definir" para lo que el momento de legado da por s
 4. Fuiste la primera persona a la que Enge pidió que se uniera a su banda, hace ya varios años. Al principio te mostraste reacio. ¿Qué te ofreció para convencerte?
 5. En una ocasión, Enge perdió algo suyo para mantenerte a salvo durante un trabajo. ¿Qué sacrificó por ti?
 6. Enge guarda un secreto tuyo. ¿De qué se trata?
+
+<!-- Añade una nota de encaje de cada pregunta con este legado y marca las que choquen con la línea de tiempo. -->
+
+**Vínculos con el resto de la banda.** Se resuelven en la sesión cero: cada jugador plantea una pregunta al grupo y otro la responde.
+
+1. Mantengo contigo una competición amistosa de la que llevamos la cuenta. ¿En qué consiste? ¿Quién va ganando ahora mismo?
+2. Antes de unirnos a la banda de Enge, tú y yo trabajábamos juntos. ¿A qué nos dedicábamos y por qué nos llevábamos tan bien?
+3. Cuando se nos encarga un trabajito de contrabando, siempre nos hacemos pasar por una pareja de nobles. ¿Cuál es la dinámica de nuestros álter egos y de qué manera es exactamente lo opuesto a nuestra amistad real?
+4. Has pasado horas enseñándome a hacer algo. ¿Qué era y en qué parte de la barcaza entrenamos?
+5. He empezado un pequeño ritual antes de cada trabajo. ¿En qué consiste y por qué participas en él con tanto entusiasmo?
+6. Me siento en la obligación de protegerte durante los contrabandos. ¿Por qué?
+7. Al principio, cuando estaba a punto de dejar la banda, me convenciste para que me quedara. ¿Qué me prometiste?
+8. Compartimos un secreto sobre algo que salió mal en un contrabando. Somos los únicos que lo sabemos. ¿Qué ocurrió?
+
+<!-- Marca con una nota breve cuáles encajan mejor con este legado. -->
 
 ---
 

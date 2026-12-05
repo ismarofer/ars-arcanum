@@ -13,6 +13,26 @@
 
 ---
 
+## Decisiones que hay que cerrar antes de empezar
+
+Esta lista es para repasarla con el DJ en la sesión cero. Cada punto se desarrolla más abajo.
+
+1. Dónde naciste y cómo era tu red de pilluelos (nombre, líder, tu papel).
+2. Tu apodo y tu reputación en la calle.
+3. Tu ruptura y quién sabía que eras alomante.
+4. Tu habilidad especial para la banda (primera pregunta del legado).
+5. Qué prefieres: unirte a la élite adinerada o que todos jueguen en igualdad (segunda pregunta del legado).
+6. Tus metas de vida: Kandor te las preguntará.
+7. Cynwise: si la conoces en persona y qué secreto sabes de elle.
+8. Kliss y el rumor que te gustaría propagar sobre un noble.
+9. Kandor: qué opinas de él y si has trabajado para él.
+10. Tu comunidad en Luthadel (red de calle, pabellón skaa o mercaderes) y cuántas arquillas estarías dispuesto a dar para que sobreviva.
+11. Cómo conociste a Enge, cuándo te uniste y qué haces en la banda.
+12. Tu pregunta de vínculo con Enge y tus vínculos con el resto de la banda.
+13. Tu pericia del legado: Bajos fondos o Alta sociedad.
+
+---
+
 ## Parte 1 — Tu historia
 
 ### El legado: Pilluelo
@@ -23,6 +43,8 @@
 
 1. ¿Qué habilidad especial tienes que te hace indispensable para la banda?
 2. ¿Prefieres unirte a la élite adinerada o que todo el mundo juegue en igualdad de condiciones?
+
+**Línea de tiempo.** El lord Legislador cayó hace un año y la banda de Enge lleva algo más de un año junta. Si tu vida en Luthadel empezó con el Colapso, todo lo de la calle ocurre en ese año y llegaste a la barcaza hace pocos meses, después que todos los demás. Si llevas más tiempo en la ciudad, cuéntalo en «Cómo llegaste a la banda».
 
 ### Tu vida en la calle
 
@@ -72,6 +94,13 @@ Bajo el lord Legislador, los skaa vivían oprimidos: trabajaban en fábricas, mi
 - ¿Qué fue lo primero que hiciste para demostrarle que valías?
 - ¿Qué es lo que no echas nada de menos de tu vida anterior? ¿Y lo que sí?
 
+**7. Tu habilidad y tu ambición.** Son las dos preguntas del legado.
+
+- ¿Qué habilidad especial tienes que te hace indispensable para la banda? Concreta: un oficio, un truco, un contacto o un talento de calle.
+- ¿Prefieres unirte a la élite adinerada o que todo el mundo juegue en igualdad de condiciones? ¿Qué te hizo decidirlo?
+- ¿Cuáles son tus metas? Ten tres cosas que quieras conseguir en la vida: alguien con ambición te preguntará por ellas.
+- ¿Qué estás dispuesto a hacer para llegar allí, y qué no?
+
 ### Ser un brumoso ojo de estaño
 
 **Qué hace el estaño.** Al quemar estaño, **todos tus sentidos se agudizan**: ves en la bruma y en la penumbra, oyes una conversación a través de una pared, notas olores, texturas y vibraciones que nadie más percibe. Los ojos de estaño son excelentes vigías y exploradores. Con esos sentidos tan aguzados, un ruido fuerte, un fogonazo o un golpe duelen mucho más. Algunos avivan el estaño cuando sufren dolor o cansancio para despejar la mente.
@@ -103,6 +132,7 @@ Bajo el lord Legislador, los skaa vivían oprimidos: trabajaban en fábricas, mi
 - ¿La conoces en persona o solo por su reputación? ¿Qué se dice de elle en los callejones?
 - ¿Qué secreto sabes de Cynwise que a elle le gustaría que siguiera enterrado? Defínelo con el DJ.
 - ¿Habéis competido alguna vez por un trabajo, o habéis colaborado?
+- Cynwise valora a la gente bien informada y oportunista. ¿Te gustaría entrar en su red, o prefieres ir por tu cuenta?
 
 **Kliss Gardre (ella).** Una cotilla de la corte, rubia y bajita, muy conocida en el circuito de bailes del Dominio Central. Revolotea por las fiestas difundiendo rumores.
 
@@ -115,11 +145,14 @@ Bajo el lord Legislador, los skaa vivían oprimidos: trabajaban en fábricas, mi
 - ¿Has oído hablar de él? ¿Lo admiras, lo envidias o te parece un traidor a los suyos?
 - ¿Has trabajado alguna vez en una de sus obras, o para alguien que trabajaba para él?
 - ¿Es Kandor el tipo de persona que quieres llegar a ser?
+- Kandor aprecia a quien se labra un nombre por su cuenta. ¿Aceptarías que te enseñara el negocio, o desconfías de alguien que sirvió al Ministerio?
 
 **Tu comunidad en Luthadel (por definir).** Ten pensado a qué gente acudirías si necesitaras manos, materiales o favores en la capital: tu antigua red, un pabellón skaa, unos mercaderes…
 
 - ¿A quién pedirías ayuda? ¿Qué te pedirían a cambio?
 - ¿Hay alguien en esa comunidad que dependa de ti?
+- Si esa comunidad pasara hambre, ¿cuánto dinero estarías dispuesto a darles de lo que ganes? Ten una cifra en mente.
+- ¿Qué tipo de comunidad es: tu antigua red de calle, un pabellón skaa o la clase mercantil de Luthadel?
 
 ### La banda
 
@@ -127,8 +160,17 @@ Bajo el lord Legislador, los skaa vivían oprimidos: trabajaban en fábricas, mi
 - **Meta de la banda:** prosperar como contrabandistas tras la caída del Imperio Final.
 - Un día típico puede incluir haceros pasar por nobles para entregar libros raros y luego cerrar un trato con una banda de ladrones skaa.
 - Lleváis **más de un año** juntos. Os conocéis y os fiáis unos de otros.
+- **Cadme** es la intermediaria y amiga de Enge que consigue los encargos entre la nobleza. Es bajita, de piel rosada, con una sonrisa acogedora y rizos muy cuidados; encantadora, vivaz y romántica. Pasó una temporada en prisión, así que sale corriendo si ve peligrar su libertad.
 - **Personalización de la barcaza.** Define un pequeño detalle estético que hayas añadido desde que te uniste: un escondite, una hamaca en la proa, una colección de baratijas…
 - ¿Qué haces en la barcaza que nadie más puede hacer?
+
+**Cómo llegaste a la banda.**
+
+- ¿Cómo conociste a Enge? Por ejemplo: te contrató para un recado, la sacaste de un apuro, te recomendó Cadme o un cliente.
+- ¿Cuánto tiempo lleváis juntos y qué ocurrió el primer día?
+- ¿Por qué te aceptó Enge y qué vio en ti? ¿Quién del resto de la banda tardó más en fiarse?
+- ¿Qué sabe Enge de tu pasado en la calle y de tu poder?
+- ¿Qué haces en la banda que nadie más puede hacer: vigía, ojos en la proa, escucha de patrullas, mensajero, ratero?
 
 **Enge**, la jefa, es lo que tu personaje sabe de ella:
 
@@ -146,6 +188,21 @@ Bajo el lord Legislador, los skaa vivían oprimidos: trabajaban en fábricas, mi
 4. Fuiste la primera persona a la que Enge pidió que se uniera a su banda, hace ya varios años. Al principio te mostraste reacio. ¿Qué te ofreció para convencerte?
 5. En una ocasión, Enge perdió algo suyo para mantenerte a salvo durante un trabajo. ¿Qué sacrificó por ti?
 6. Enge guarda un secreto tuyo. ¿De qué se trata?
+
+Encaje para un pilluelo: la 2 es muy buena (nadie se fía de un chico de la calle) y la 6 también (tu poder, un robo, tu origen). La 3 y la 5 funcionan bien. La 4 solo encaja si llevas años en la banda; si te uniste hace poco, evítala o adáptala.
+
+**Vínculos con el resto de la banda.** Se resuelven en la sesión cero: cada jugador plantea una pregunta al grupo y otro la responde.
+
+1. Mantengo contigo una competición amistosa de la que llevamos la cuenta. ¿En qué consiste? ¿Quién va ganando ahora mismo?
+2. Antes de unirnos a la banda de Enge, tú y yo trabajábamos juntos. ¿A qué nos dedicábamos y por qué nos llevábamos tan bien?
+3. Cuando se nos encarga un trabajito de contrabando, siempre nos hacemos pasar por una pareja de nobles. ¿Cuál es la dinámica de nuestros álter egos y de qué manera es exactamente lo opuesto a nuestra amistad real?
+4. Has pasado horas enseñándome a hacer algo. ¿Qué era y en qué parte de la barcaza entrenamos?
+5. He empezado un pequeño ritual antes de cada trabajo. ¿En qué consiste y por qué participas en él con tanto entusiasmo?
+6. Me siento en la obligación de protegerte durante los contrabandos. ¿Por qué?
+7. Al principio, cuando estaba a punto de dejar la banda, me convenciste para que me quedara. ¿Qué me prometiste?
+8. Compartimos un secreto sobre algo que salió mal en un contrabando. Somos los únicos que lo sabemos. ¿Qué ocurrió?
+
+Encaje para un pilluelo: la 2 funciona bien con otro PJ que ya se movía por la calle o el contrabando. La 3 es muy buena con el Noble de la mesa (tú aportas la calle, él la corte). La 4 y la 8 encajan con casi cualquiera.
 
 ---
 

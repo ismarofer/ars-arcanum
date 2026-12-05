@@ -12,6 +12,27 @@
 
 ---
 
+## Decisiones que hay que cerrar antes de empezar
+
+Esta lista es para repasarla con el DJ en la sesión cero. Cada punto se desarrolla más abajo.
+
+1. Tu origen terrisano (aldea, programa, fuera de Terris) y tu familia.
+2. Tu formación: guardadora, discípula, autodidacta o rebelde, y tu mentor.
+3. Sobre qué tratan tus crónicas y cómo las llevas (primera y segunda pregunta del legado).
+4. Qué obra tuya llegó a un público amplio y por qué.
+5. Cómo se llama tu registro y cómo se conserva.
+6. Qué tintas, papeles y caligrafías conoces.
+7. Bezryl: si la conocías de antes y qué sabe de ti.
+8. Guiverre Seeris: cómo llegó una obra tuya a su estantería.
+9. Ashweather Cett: qué opinas de sus poemas y de él como señor.
+10. Tu fuente de noticias y a quién le dejarías tus crónicas.
+11. Tus mentes de metal y qué hay guardado en ellas.
+12. Cómo conociste a Enge, cuándo te uniste y qué haces en la banda (¿la has escrito en tus crónicas?).
+13. Tu pregunta de vínculo con Enge y tus vínculos con el resto de la banda.
+14. Tu pericia del legado: Peregrino o Dominio de Terris.
+
+---
+
 ## Parte 1 — Tu historia
 
 ### El legado: Cronista
@@ -108,16 +129,20 @@ Preguntas sobre tu formación:
 - ¿La conoces de antes? ¿Os formasteis juntas, o la conoces solo por su reputación?
 - ¿Habéis intercambiado recuerdos alguna vez? ¿Qué sabe ella de ti?
 - ¿Qué opina ella de tus crónicas?
+- Si ella te pidiera consejo sobre cómo contar algo a una multitud, ¿qué le aconsejarías?
+- ¿Tienes lazos con otros guardadores de Luthadel o Tathingdwen a través de ella?
 
 **Guiverre Seeris (él).** Un noble de mediana edad de la casa Seeris, con mansión en Fellise. Tiene la piel clara, una larga y lustrosa melena negra, el bigote fino y los ojos oscuros e inescrutables, y lleva gemas preciosas en los dedos. Es culto, afable y tiene fama de excéntrico. Colecciona libros.
 
 - ¿Sabes que tiene una obra tuya en sus estanterías? ¿Cómo llegó allí?
 - ¿Le has conocido en persona? ¿Qué te parece un noble que lee a una terrisana?
+- ¿De qué trata exactamente esa obra, por qué llamó la atención del público y qué le gusta a él de ella?
 
 **Ashweather Cett (él).** Gran señor de la casa Cett, del Dominio Occidental, una casa poderosa, pragmática y con pocos amigos. En su juventud fue poeta y se considera un hombre de letras.
 
 - ¿Has leído sus poemas? ¿Qué opinas de ellos?
 - ¿Qué sabes de él como señor? ¿Lo respetas o te parece un tirano con pluma?
+- ¿Escribirías algo favorable sobre él si te lo pidiera? ¿Hay algo que nunca escribirías por un noble?
 
 **Tus conocimientos de escritura (por definir).** Tu oficio te ha hecho experta en cómo sobrevive lo escrito.
 
@@ -128,6 +153,7 @@ Preguntas sobre tu formación:
 
 - ¿Quién te pasa noticias y rumores?
 - ¿A quién le dejarías tus crónicas si te pasara algo?
+- ¿Con qué tinta y qué papel escribes, y por qué? ¿Cómo crees que se leerán tus registros dentro de trescientos años?
 
 ### La banda
 
@@ -135,8 +161,17 @@ Preguntas sobre tu formación:
 - **Meta de la banda:** prosperar como contrabandistas tras la caída del Imperio Final.
 - Un día típico puede incluir haceros pasar por nobles para entregar libros raros y luego cerrar un trato con una banda de ladrones skaa.
 - Lleváis **más de un año** juntos. Os conocéis y os fiáis unos de otros.
+- **Cadme** es la intermediaria y amiga de Enge que consigue los encargos entre la nobleza. Es bajita, de piel rosada, con una sonrisa acogedora y rizos muy cuidados; encantadora, vivaz y romántica. Pasó una temporada en prisión, así que sale corriendo si ve peligrar su libertad.
 - **Personalización de la barcaza.** Define un pequeño detalle estético que hayas añadido desde que te uniste: una estantería, un escritorio de viaje, un baúl de manuscritos…
 - ¿Qué papel tienes en los encargos? ¿Escribes la crónica de la banda? ¿Lo saben tus compañeros?
+
+**Cómo llegaste a la banda.**
+
+- ¿Cómo conociste a Enge? Por ejemplo: la ayudaste a descifrar un documento, te transportó por el canal, te recomendó Cadme.
+- ¿Cuánto tiempo lleváis juntos y qué ocurrió en vuestro primer encargo?
+- ¿Por qué te aceptó Enge y qué vio en ti? ¿Quién del resto de la banda tardó más en fiarse de una terrisana?
+- ¿Has anotado ya a Enge o a la banda en tus crónicas? ¿Qué has escrito y quién lo sabe?
+- ¿Qué haces en la banda: leer documentos, descifrar mapas, hacer de contable, guardar información?
 
 **Enge**, la jefa, es lo que tu personaje sabe de ella:
 
@@ -154,6 +189,21 @@ Preguntas sobre tu formación:
 4. Fuiste la primera persona a la que Enge pidió que se uniera a su banda, hace ya varios años. Al principio te mostraste reacia. ¿Qué te ofreció para convencerte?
 5. En una ocasión, Enge perdió algo suyo para mantenerte a salvo durante un trabajo. ¿Qué sacrificó por ti?
 6. Enge guarda un secreto tuyo. ¿De qué se trata?
+
+Encaje para una cronista: la 1 es muy buena (puede ser un manuscrito o una joya que te cosió) y la 6 también (tu poder, tu origen o lo que has guardado en una mente de metal). La 2 y la 5 funcionan bien. La 4 solo encaja si llevas años en la banda; si no, evítala o adáptala.
+
+**Vínculos con el resto de la banda.** Se resuelven en la sesión cero: cada jugador plantea una pregunta al grupo y otro la responde.
+
+1. Mantengo contigo una competición amistosa de la que llevamos la cuenta. ¿En qué consiste? ¿Quién va ganando ahora mismo?
+2. Antes de unirnos a la banda de Enge, tú y yo trabajábamos juntos. ¿A qué nos dedicábamos y por qué nos llevábamos tan bien?
+3. Cuando se nos encarga un trabajito de contrabando, siempre nos hacemos pasar por una pareja de nobles. ¿Cuál es la dinámica de nuestros álter egos y de qué manera es exactamente lo opuesto a nuestra amistad real?
+4. Has pasado horas enseñándome a hacer algo. ¿Qué era y en qué parte de la barcaza entrenamos?
+5. He empezado un pequeño ritual antes de cada trabajo. ¿En qué consiste y por qué participas en él con tanto entusiasmo?
+6. Me siento en la obligación de protegerte durante los contrabandos. ¿Por qué?
+7. Al principio, cuando estaba a punto de dejar la banda, me convenciste para que me quedara. ¿Qué me prometiste?
+8. Compartimos un secreto sobre algo que salió mal en un contrabando. Somos los únicos que lo sabemos. ¿Qué ocurrió?
+
+Encaje para una cronista: la 4 es natural (enseñar a leer, a escribir o a conservar un recuerdo). La 5 encaja con un ritual de memoria o de escritura. La 8 funciona bien: un secreto que acabe en tus registros.
 
 ---
 
