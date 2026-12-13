@@ -154,3 +154,16 @@ combates/
   js/amenaza.js, adversarios.js, combate.js   ← motor puro (sin DOM)
   js/vista.js                                  ← interfaz: CB.montar(el)
 ```
+
+## Apuntes de campaña (`apuntes/`)
+
+Solo Modo DJ: menú **Dirección → Apuntes: Legado, Era 1** (`#/apuntes`). Una sola vista con la línea temporal de la campaña «El legado de los nacidos de la bruma» (antes del Colapso, prólogo con *Hope in Ashes*, capítulos 1 a 4 y Era 2), un organigrama de PJs y PNJs y una ficha lateral. Al elegir un momento, el grafo resalta quién está activo y la ficha cuenta qué pasa; al tocar a alguien, se ve su historia por momentos y sus vínculos con los PJs. Filtros por PJ, grupo y buscador. Cada dato lleva su fuente: L (libro de Legado), H (*Hope in Ashes*) o N (nuestro: backstories, notas del DJ y prólogo). Sigue el modo claro u oscuro del sistema.
+
+Los datos tienen destripes y solo se descargan en Modo DJ, pero el archivo es público en la web: quien conozca la ruta puede leerlo.
+
+```
+apuntes/
+  css/apuntes.css
+  js/vista.js          ← interfaz: AP.montar(el)
+  js/legado-era1.js    ← datos (M momentos, P PNJs, PJH hilos de PJs, N nodos, E aristas); se carga bajo demanda
+```
