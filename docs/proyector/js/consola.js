@@ -194,6 +194,7 @@
     $('#llu').value = (ef.lluvia || 0) * 100; $('#cen').value = (ef.ceniza || 0) * 100;
     $('#rel').value = (ef.relampagos || 0) * 100; $('#vie').value = ef.viento || 0;
     $('#zoom').value = Math.round(Math.log2(e.vista.zoom) * 100);
+    $('#rotN').value = (e.vista.rot || 0) + '°';
     $('#pxCas').value = e.cal.pxCasilla; $('#cmCas').value = e.cal.cmCasilla; $('#grid').checked = e.cal.grid;
     $('#pxCm').value = aj.pxPorCm;
     pintarLuces(); pintarInfo(); pintarPistas();
@@ -216,6 +217,14 @@
     e.vista.zoom = Math.min(r[0] / e.iw, r[1] / e.ih); e.vista.cx = 0.5; e.vista.cy = 0.5;
     if (!soloSiNueva) { pintarPanel(); enviarMeta(); }
     else pintarPanel();
+  }
+  // Girar la proyección. Si la vista estaba ajustada a la pantalla, se reajusta para que la imagen girada siga entrando entera.
+  function rotar(grados) {
+    const e = esc(); if (!e) return;
+    const v = e.vista, r = v.rot % 180 ? [outH, outW] : [outW, outH];
+    const ajustada = Math.abs(v.zoom - Math.min(r[0] / e.iw, r[1] / e.ih)) < 1e-3 * v.zoom && v.cx === 0.5 && v.cy === 0.5;
+    v.rot = (v.rot + grados + 360) % 360;
+    if (ajustada) ajustarVista(false); else { pintarPanel(); enviarMeta(); }
   }
   function escalaReal() {
     const e = esc(); if (!e) return;
@@ -358,8 +367,8 @@
   sobre('#cmCas', ev => { esc().cal.cmCasilla = +ev.target.value; enviarMeta(); });
   sobre('#grid', ev => { esc().cal.grid = ev.target.checked; enviarMeta(); });
   sobre('#pxCm', ev => { aj.pxPorCm = +ev.target.value || 38; localStorage.setItem('proy.aj', JSON.stringify(aj)); enviar({ t: 'ajustes', aj }); });
-  $('#bRotI').onclick = () => { const e = esc(); e.vista.rot = (e.vista.rot + 270) % 360; enviarMeta(); };
-  $('#bRotD').onclick = () => { const e = esc(); e.vista.rot = (e.vista.rot + 90) % 360; enviarMeta(); };
+  $('#bRotI').onclick = $('#hRotI').onclick = () => rotar(-90);
+  $('#bRotD').onclick = $('#hRotD').onclick = () => rotar(90);
   $('#bAjustar').onclick = () => ajustarVista(false);
   $('#bReal').onclick = escalaReal;
 
@@ -371,6 +380,7 @@
     if (/INPUT|SELECT|TEXTAREA/.test(ev.target.tagName) && ev.target.type !== 'radio' && ev.target.type !== 'range') return;
     const k = ev.key.toLowerCase();
     if (k === 'b') $('#bNegro').click(); else if (k === 'p') $('#bPausa').click(); else if (k === 'f') $('#bCong').click();
+    else if (k === 'r' && !ev.ctrlKey && !ev.metaKey && !ev.altKey) rotar(ev.shiftKey ? -90 : 90);
     else if (k === 'z' && ev.ctrlKey) { ev.preventDefault(); $('#bUndo').click(); }
     else if (k === 'y' && ev.ctrlKey) { ev.preventDefault(); $('#bRedo').click(); }
   });

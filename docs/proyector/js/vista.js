@@ -10,6 +10,7 @@
   <button id="bPausa" title="P">Pausa efectos</button>
   <button id="bCong" title="F">Congelar</button>
   <button id="bCalib">Calibrar mesa</button>
+  <span class="grupo" title="Girar la imagen proyectada (R / Mayús+R)"><button id="hRotI" aria-label="Girar 90° a la izquierda">⟲</button><output id="rotN">0°</output><button id="hRotD" aria-label="Girar 90° a la derecha">⟳</button></span>
   <span id="estado" class="mut">sin proyección</span>
   <span class="sp"></span>
   <button id="bExp">Exportar .zip</button>
@@ -76,7 +77,7 @@
     </fieldset>
     <fieldset><legend>Vista y escala</legend>
       <label>Zoom <input type="range" id="zoom" min="-300" max="300" value="0"></label>
-      <div class="fila"><button id="bRotI">⟲ 90°</button><button id="bRotD">⟳ 90°</button><button id="bAjustar">Ajustar</button></div>
+      <div class="fila"><button id="bRotI" title="Mayús+R">⟲ 90°</button><button id="bRotD" title="R">⟳ 90°</button><button id="bAjustar">Ajustar</button></div>
       <label>px de mapa por casilla <input type="number" id="pxCas" min="4" value="70"></label>
       <label>cm por casilla (mesa) <input type="number" id="cmCas" min="0.5" step="0.1" value="2.5"></label>
       <div class="fila"><button id="bReal">Escala real</button><label><input type="checkbox" id="grid"> Cuadrícula</label></div>

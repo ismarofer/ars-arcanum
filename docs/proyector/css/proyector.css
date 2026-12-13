@@ -61,3 +61,6 @@
   #pyr #lista, #pyr #panel { overflow-y: visible; }
   #pyr #lista, #pyr #panel { border: 0; border-top: 1px solid #333; }
 }
+#pyr header .grupo { display: inline-flex; align-items: center; gap: 3px; margin-left: 4px; }
+#pyr header .grupo button { font-size: 15px; padding: 1px 8px; }
+#pyr header #rotN { min-width: 34px; text-align: center; color: #9ab; }
