@@ -50,6 +50,7 @@
           { label: 'Combates', href: '#/combates', ic: 'swords', sub: 'Amenaza, salud, concentración, Investidura y acciones' },
           { label: 'Generador de nombres', href: '#/nombres', ic: 'tag', sub: 'Nombres por cultura, del libro o inventados' },
           { label: 'Apuntes: Legado, Era 1', href: '#/apuntes', ic: 'book', sub: 'Línea temporal, organigrama y fichas de PNJs (destripes)' },
+          { label: 'Trasfondos de los PJs', href: 'trasfondos/', ic: 'users', sub: 'Una hoja por PJ para el jugador, con notas del DJ; imprimible en A4' },
         ] },
     ],
 

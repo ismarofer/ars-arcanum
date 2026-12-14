@@ -1,0 +1,63 @@
+/* Notas del DJ para la hoja de Handal. CONTIENE DESTRIPES. Fuente: SOLO DJ - Huecos y conexiones del Convicto.md (decisiones del 14 dic. 2026) */
+window.TF_DJ = {
+  verdades: [
+    'Idren Seeris era de la Élite Dorada y ya está muerto: se sacrificó para potenciar un clavo antes del cap. 1. Su busto está en C6 y su cadáver en el Crisol. Handal cree que Idren vive y podría enterarse de que él sigue vivo.',
+    'Murn es hemalurgo: ayudó a Vadilek a crear el Clavo y está en su laboratorio del Crisol (C8) en el cap. 1. Anotó lo de «recordar demasiado bien» porque apunta a un feruquimista, y los feruquimistas sirven para la hemalurgia. Si lo reconoce, el muerto de Hathsin queda al descubierto.',
+    'Roben es uno de los cinco presos de la celda de C11 (cap. 1). Tras salir de los Pozos acabó refugiado en Urteau y llegó al Crisol en el traslado de presos de Murn, el que selló Seliera.',
+    'Hosk es el soldado del puesto de control del canal (cap. 1). Él y Jedd, el camarada del Veterano, se conocen del cuartel: los dos sirven a Straff.',
+    'El hermano de Preece murió en el accidente de Construcciones Kandor del día antes de que llegue la banda (cap. 3). Esos accidentes los provoca Duvall.',
+    'Fadwal está preso en la cámara secreta de Duvall, en la Fortaleza Haught (cap. 3).',
+    'Enge muere en el cap. 1 y NeBaal la suplanta. La risa de Enge al ver la V rota es un recuerdo de la Enge real: NeBaal puede heredarlo o no recordarlo.',
+  ],
+  historia: [
+    null,
+    'Pyndal es guardador del Sínodo, como Bezryl.',
+    'Tras la muerte de Vadilek, Delina convierte la mansión de Fellise en el cuartel fortificado de la Élite Dorada. Handal conoce sus pasillos de criados.',
+    'Propuesta: el expediente Seeris que hizo desaparecer Seliera contenía la verdad del robo, quizá con la declaración de la criada.',
+    'Propuesta: Cadme estuvo en los Pozos hace unos dos años y salió antes que él.',
+    'Roben sabe que es feruquimista y puede soltarlo delante de la banda.',
+    null,
+    'Vínculo 2. Cadme cree que sobrevivió de milagro.',
+  ],
+  gente: {
+    pyndal: 'Su única defensa en el Sínodo, que no se fía de un guardador convicto.',
+    fadwal: 'Preso de Duvall en la Fortaleza Haught (cap. 3); Handal lo reconoce. Hermano de Bezryl.',
+    idren: 'Ya muerto: se sacrificó por un clavo. Busto en C6. Si se sabe que Handal vive, a quien le importa es a Guiverre y a la Élite.',
+    murn: 'En el Crisol (C8, cap. 1). Puede reconocerlo.',
+    roben: 'Preso en la celda de C11 (cap. 1). Handal puede cumplir su promesa. En el reposo (apéndice E, Manufactura) se ofrece a quedarse en la barcaza.',
+    hosk: 'En el puesto de control del canal (cap. 1): va a ver a un fantasma. Puede reaparecer en el campamento de Straff (cap. 4).',
+    cadme: 'Cap. 2: le avisa de los informadores de Vadilek.',
+    preece: 'Cap. 3: su hermano murió en el accidente de Kandor. Handal puede calmarla en el incendio; cuando descubran a Duvall, tendrá un culpable con nombre.',
+    enge: 'Muere en el cap. 1. NeBaal puede notar o codiciar la geoda (propuesta).',
+  },
+  genteOculta: [
+    { nombre: 'Guiverre Seeris', quien: 'cabeza de la casa Seeris', tipo: 'contacto', para: 'Padre de Idren. Anfitrión del baile del cap. 2 en Fellise: Handal, al que creen muerto, entre los criados de la casa a la que sirvió.' },
+    { nombre: 'Delina Tekiel', quien: 'villana de la Era 1', para: 'Tras el cap. 1 manda desde la mansión Seeris de Fellise.' },
+    { nombre: 'NeBaal', quien: 'kandra que suplanta a Enge', para: 'Propuesta: en los Pozos el atium iba a los kandra. Puede notar la geoda y ponerle precio a Handal.' },
+  ],
+  momentos: [
+    ['Cap. 1', 'Puesto de control del canal', 'Hosk lo reconoce: un fantasma. En el Crisol: busto de Idren (C6), Murn (C8) y Roben en la celda (C11).', 'Qué hace si Roben lo delata.'],
+    ['Cap. 2', 'Canal y baile de Fellise', 'Cadme le avisa de los informadores de Vadilek. El baile es en casa de los Seeris.', ''],
+    ['Cap. 3', 'Incendio del almacén', 'Puede calmar a Preece y a los rebeldes. Reconoce a Fadwal en la Fortaleza Haught.', 'El mensaje que memorizó para el hermano de Preece.'],
+    ['Cap. 4', 'La cripta', 'Deja sus marcas en la cripta: la V rota. Hosk puede reaparecer en el campamento de Straff.', ''],
+  ],
+  cruces: [
+    ['Seliera', 'sin saberlo, hizo desaparecer el expediente Seeris (propuesta: la prueba de su inocencia) y selló el traslado de Murn que llevó a Roben al Crisol. Murn es contacto de los dos.'],
+    ['Cerwyl', 'los dos guardadores descarriados de la banda; ella puede reconocer sus brazaletes. Pyndal y Bezryl están en el Sínodo. Propuesta: Cerwyl tiene en su cuaderno la leyenda del terrisano que volvió de entre los muertos.'],
+    ['Veterano', 'Saphee intenta reclutarlo para la guardia de los Seeris (cap. 2). Tuss comparte celda con Roben. Hosk y Jedd se conocen del cuartel.'],
+    ['Yakza', 'Roben está preso con Cynwise y pudo oír su historia.'],
+  ],
+  noRevelar: [
+    'Que Enge es NeBaal o que la verdadera Enge murió.',
+    'Que Idren está muerto y era de la Élite Dorada.',
+    'Qué hace Murn ahora (hemalurgia, Vadilek, el Crisol).',
+    'Dónde está Roben, Hosk o Fadwal antes de cada escena.',
+    'Que el hermano de Preece murió y que Duvall provoca los accidentes.',
+  ],
+  abierto: [
+    'Geoda: propuesta, escondida e invendible sin delatarse.',
+    'Anillo de oro: propuesta, sigue bajo la piel, vacío; en juego el oro es naciente y oro y electro pueden ser una recompensa futura.',
+    'Propósito, obstáculo y meta: propuesta, «elegir por fin a quién sirvo», «la costumbre de robar y mentir, incluso a los míos», «limpiar mi nombre» o «volver a por Roben».',
+    'Talento heroico: Agente (Oportunista), o Enviado (Presencia imponente, Estafador) para un falso mayordomo.',
+  ],
+};

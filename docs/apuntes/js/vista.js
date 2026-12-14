@@ -13,8 +13,8 @@
     elite: ['vad', 'shan', 'del', 'duv', 'murn', 'neb', 'anas', 'sil', 'gui', 'hab', 'idr', 'yes', 'cem'],
     prologo: ['duv', 'del', 'hab', 'cem', 'tri', 'pst', 'jan', 'atm', 'cad', 'eng'],
     banda: ['eng', 'cad', 'kiz', ...PJS],
-    aliados: ['cyn', 'kan', 'bez', 'fad', 'yan', 'dem', 'pre', 'rog', 'tus', 'jan'],
-    otros: ['gui', 'anas', 'kli', 'cet', 'zan', 'ama', 'jed', 'hil', 'sap'],
+    aliados: ['cyn', 'kan', 'bez', 'fad', 'yan', 'dem', 'pre', 'rog', 'tus', 'rob', 'jan'],
+    otros: ['gui', 'anas', 'kli', 'cet', 'zan', 'ama', 'jed', 'hil', 'sap', 'hosk', 'pyn'],
   };
   const W = 176, H = 48;
   let carga = null;
@@ -79,7 +79,7 @@
       if (!sel) {
         if (!mom) {
           h = `<h3>Toda la historia</h3><p class="ap-meta">Elige un momento arriba o toca a alguien en el grafo.</p><div class="ap-lbl">Momentos</div><div class="ap-chips">${D.M.map(m => `<button class="ap-chip" data-mm="${m.id}">${esc(m.t)}</button>`).join('')}</div>
-            <div class="ap-lbl">Dos nudos lo atan todo</div><ul><li><b>Vadilek:</b> mentor de los villanos, tío de Enge, asesino de las familias de Yakza y Cerwyl.${tg('N')}</li><li><b>Habren:</b> padre secreto de Yakza y Seliera, jefe de Cemira.${tg('N')}</li></ul>`;
+            <div class="ap-lbl">Tres nudos lo atan todo</div><ul><li><b>Vadilek:</b> mentor de los villanos, tío de Enge, asesino de las familias de Yakza y Cerwyl.${tg('N')}</li><li><b>Habren:</b> padre secreto de Yakza y Seliera, jefe de Cemira.${tg('N')}</li><li><b>Hathsin:</b> Handal, Cadme, Preece, Roben y Hosk coincidieron en los Pozos; Roben y Hosk reaparecen en el cap. 1.${tg('N')}</li></ul>`;
         } else {
           const m = MI[mom], act = [...activos()].filter(id => NI[id] && !PJS.includes(id));
           h = `<h3>${esc(m.t)}</h3><p class="ap-meta">${esc(m.d)} · ${esc(m.p)}</p><ul>${m.s.map(x => `<li>${esc(x[0])}${tg(x[1])}</li>`).join('')}</ul><div class="ap-lbl">Quién importa aquí</div><div class="ap-chips">${act.map(id => `<button class="ap-chip" data-p="${id}">${esc(NI[id][1])}</button>`).join('')}</div>`;
