@@ -1,0 +1,77 @@
+/* Hoja de jugador de Seliera (sin destripes). Fuente: Backstory - Funcionario obligador brumoso de oro.md */
+window.TF_PJ = {
+  nombre: 'Seliera',
+  apodo: 'la Funcionaria',
+  legado: 'La Funcionaria',
+  color: '#d4a634',
+  etiquetas: ['Obligadora del Ministerio de Acero', 'Brumosa de oro (augur)', '26 años', 'Tatuajes a la vista'],
+  cita: 'Mirar también es decidir.',
+  resumen: [
+    'Hija ilegítima de un noble al que no conoces. Te criaste en el convento de Erudean y entraste en el Ministerio porque no tenías otra salida.',
+    'A los dieciséis viste cómo mataban a unos obreros skaa por orden de tu mentor y no hiciste nada. Ese día rompiste: eres brumosa de oro.',
+    'Diez años sellando licencias en el Cantón de la Ortodoxia a cambio de favores. Llevas un listado de lo que firmaste y quieres repararlo.',
+    'Al caer el lord Legislador huiste con tu anillo de sellos. Enge te acogió a cambio de unos permisos y guarda tu secreto.',
+    'No vas a volver a quedarte callada ante una injusticia.',
+  ],
+  rasgos: ['Culpable', 'Observadora', 'Corrupta arrepentida', 'Nunca creíste del todo en el lord Legislador', 'Kelsier no te cae bien', 'No querrías que el Ministerio volviera'],
+  poderes: [
+    { metal: 'Oro', arte: 'Alomancia', que: 'Al quemarlo ves tu sombra de oro: la versión de ti que tomó otro camino. A veces te da revelaciones sobre ti misma o sobre lo que te rodea.', ojo: 'te marea, y en el mareo se te cuelan pensamientos que no sabes si son del todo tuyos.' },
+  ],
+  notaPoderes: 'El Ministerio guardaba en secreto que existen los brumosos de oro. Tu primera sombra fue la versión de ti que sí intervenía.',
+  objetos: [
+    ['Anillo de sellos.', 'Con él validabas permisos. Todavía da por buenos unos papeles, pero quien lo conozca sabrá de dónde ha salido.'],
+    ['El listado.', 'Los chanchullos que aprobaste, en tu cajón de documentos de la barcaza.'],
+    ['Tatuajes de obligadora rasa.', 'Ya no llevas la túnica gris, pero los tatuajes se ven.'],
+    ['«El deber del testigo».', 'La obra que estás escribiendo: quien ve una injusticia está obligado a actuar, y quien firma responde de lo que firma.'],
+  ],
+  historia: [
+    ['Nacimiento', 'Una hija que nadie reclamó', 'Tu familia te abandona y creces en el convento de Erudean, en el norte del Dominio Central. Te llamas Seliera, sin apellido.'],
+    ['Convento', 'Tevidian y Cemira', 'Tu mentor es el sumo prelado, Tevidian Tekiel: severo, condescendiente y, contigo, extrañamente paciente. Eso te cuesta una rival, Cemira, criada en el mismo convento.'],
+    ['16 años', 'El día que rompiste', 'Recién llegada a Luthadel ves una matanza de obreros skaa. La orden la dio Tevidian, que los llamaba «herramientas gastadas». Tú miras. Ves tu primera sombra de oro, la que interviene. Las familias nunca tuvieron justicia.'],
+    ['Después', 'Alguien lo supo', 'No se lo dijiste a nadie, pero Cemira, que espiaba para Tevidian, se dio cuenta de que podías ser augur. Tevidian quiso tenerte cerca. Lo entendiste años después.'],
+    ['Diez años', 'Ortodoxia', 'Obligadora rasa en Luthadel. Licencias de obra y de médico. Aceptas favores, nunca dinero, y no preguntas para qué es lo que sellas. Lees unos planos que no debías: un mecanismo para derrumbar un pasadizo sobre quien esté dentro.'],
+    ['Antes del Colapso', 'Cae tu mentor', 'Los inquisidores fuerzan la destitución de Tevidian. El rumor: había tenido hijos con una skaa.'],
+    ['El Colapso', 'La huida', 'Muere el lord Legislador y huyes. Ya no hay sitio al que volver. Te llevas el anillo de sellos.'],
+    ['Tras el Colapso', 'Enge y la barcaza', 'Enge acaba de hacerse con la barcaza y necesita permisos. Se los sellas y te deja quedarte, sin pedirte que te justifiques. Una noche de mareo le cuentas tu poder.'],
+    ['Ahora', 'Los papeles de la banda', 'Te encargas de permisos, manifiestos y sellos. Escribes «El deber del testigo» y repasas tu listado.'],
+  ],
+  bloques: [
+    { titulo: 'Tu listado', intro: 'Las entradas que más te preocupan. De muchas ni siquiera sabes de qué iban.', items: [
+      ['Obras en el subsuelo de Luthadel.', 'Permisos para varias cuadrillas skaa, sin destino ni plano. Ninguna volvió a pedir otro.'],
+      ['Traslado de presos a Urteau.', 'Te lo pidió Murn. El nombre del destinatario venía tapado con tinta.'],
+      ['Reforma en los sótanos de la Fortaleza Haught.', 'La aprobaste sin inspección.'],
+      ['Expediente de la casa Seeris.', 'El que hiciste desaparecer. Nunca lo leíste entero.'],
+      ['Censo de la plantación de lord Haltier Habren.', 'Diste por buena una copia con una línea corregida a mano: la de una niña.'],
+    ] },
+  ],
+  gente: [
+    { id: 'tevidian', nombre: 'Tevidian Tekiel', quien: 'tu mentor, sumo prelado', tipo: 'pasado', para: 'Severo y condescendiente, pero contigo se tomaba un tiempo que no dedicaba a nadie. Ordenó la matanza que viste.', sabe: 'que eres augur.', ahora: 'Destituido por los inquisidores antes del Colapso.' },
+    { id: 'cemira', nombre: 'Cemira', quien: 'rival del convento, buscadora', tipo: 'rival', para: 'En tus mismas condiciones y envidiosa de la atención que recibías. Quema bronce: percibe a quien usa la alomancia cerca.', sabe: 'que eres augur. Sospecha que robaste el sello y que cobrabas favores, pero no tiene pruebas.', ahora: 'Trabaja para lord Haltier Habren, de la Asamblea de Luthadel.' },
+    { id: 'yannen', nombre: 'Yannen', quien: 'médico de la Enfermería Haught', tipo: 'aliado', para: 'Enfermería gratuita del Puente del Sur. Le conseguiste la licencia cuando nadie quería dársela: el único favor que nunca cobraste.', sabe: 'que entiendes de permisos y cuentas.' },
+    { id: 'murn', nombre: 'Murn', quien: 'antiguo investigador de la Inquisición', tipo: 'contacto', para: 'Noble de unos sesenta años que bebe y arrastra mucha culpa. Le sellabas permisos a cambio de favores. Os llevabais bien porque ninguno preguntaba.', sabe: 'que cobrabas favores.' },
+    { id: 'seeris', nombre: 'La casa Seeris', quien: 'nobles de Fellise', tipo: 'contacto', ini: 'S', para: 'Hiciste desaparecer un expediente comprometido para ellos. Es el escándalo que tapaste y lo que te queda de prestigio: hay nobles que aún recuerdan a la obligadora que arreglaba papeles.' },
+    { id: 'habren', nombre: 'Lord Haltier Habren', quien: 'miembro de la Asamblea', tipo: 'contacto', para: 'Diste por bueno el censo de su plantación con una línea corregida. Hoy Cemira trabaja para él.' },
+    { id: 'enge', nombre: 'Enge', quien: 'jefa de la banda, ahumadora', tipo: 'banda', para: 'Nadie más se habría fiado de una obligadora. Su cobre oculta la alomancia de quienes la rodean.', sabe: 'que eres brumosa de oro. Se lo contaste a solas.' },
+    { id: 'cadme', nombre: 'Cadme', quien: 'amiga de Enge', tipo: 'banda', para: 'Consigue los encargos de la banda entre la nobleza.' },
+  ],
+  secretos: [
+    ['Eres brumosa de oro.', ['Enge', 'Cemira', 'Tevidian'], 'El resto de la banda no sabe nada.'],
+    ['Cobrabas favores y te llevaste el anillo de sellos.', ['Tus antiguos contactos'], 'Cemira lo sospecha, sin pruebas.'],
+    ['El contenido del listado.', ['Tú'], 'Lo guardas en tu cajón de la barcaza.'],
+  ],
+  pendiente: [
+    'Tus vínculos con el resto de la banda, y quién tardó más en fiarse de ti.',
+  ],
+  ficha: {
+    proposito: 'Buscar justicia, sin volver a callar ante una injusticia.',
+    obstaculo: 'La culpa por no haber actuado.',
+    metas: ['Descubrir para qué sirvió lo que firmaste y ponerle remedio.'],
+    datos: [
+      ['Legado', 'La Funcionaria'],
+      ['Poder', 'Brumosa de oro (alomancia de oro)'],
+      ['Pericia del legado', 'Ministerio de Acero'],
+      ['Tu obra', '«El deber del testigo»'],
+    ],
+    enge: ['6', 'Enge guarda un secreto tuyo. ¿De qué se trata?', 'Que eres brumosa de oro. Se lo contaste a solas, una noche que te habías mareado.'],
+  },
+};

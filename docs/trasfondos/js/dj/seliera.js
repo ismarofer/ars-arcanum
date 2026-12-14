@@ -1,0 +1,66 @@
+/* Notas del DJ para la hoja de Seliera. CONTIENE DESTRIPES. Fuente: Notas del DJ - Funcionario obligador brumoso de oro.md y SOLO DJ - Huecos y conexiones del Convicto.md */
+window.TF_DJ = {
+  verdades: [
+    'Su padre es lord Haltier Habren, el mismo que el de Yakza: son medio hermanas. La madre era noble, así que solo era un escándalo, y Habren entregó a la niña al convento. Nació unos cuatro años antes que Yakza.',
+    'Tevidian sabía de quién era hija (aceptó la entrega) y la quería cerca también para tener a Habren en deuda.',
+    'Cemira es nacida de la bruma y lo oculta; por eso subió a prelan. Al caer Tevidian se llevó los papeles del convento: sabe de quién es hija Seliera, y esa es su baza con Habren. En el prólogo la llama «hermana Seliera» y le ofrece pasarse a su bando.',
+    'Enge muere en el cap. 1 y NeBaal la suplanta. NeBaal no sabe que es augur (vínculo 6): es su mejor pista. Desde el cap. 1 pierde el humo de Enge y un buscador puede notarla.',
+    'El oro la marea y eso favorece a Ruina. Nunca lo confirmes: basta un empujón hacia la opción destructiva.',
+  ],
+  historia: [
+    'La entregó Habren.',
+    'Tevidian aceptó la entrega: sabía de quién era hija.',
+    'Los obreros eran una de las cuadrillas de los túneles secretos del Ministerio. Tevidian es el «obligador desdeñoso» que describe ante Murn en el cap. 1.',
+    'Cemira la notó el día que rompió: el bronce solo percibe a quien está quemando metal.',
+    'El mecanismo de derrumbe es la técnica de la trampa del cap. 4: lo usaban con las cuadrillas de los túneles.',
+    'Su destino poético: cayó por su propia sangre skaa. No digas que una de esas hijas es Vin.',
+    'El anillo sirve para el manifiesto del puesto de control (cap. 1) y para colarse entre los obligadores de Straff (cap. 4). Cada uso deja rastro.',
+  ],
+  bloques: [
+    'Los túneles secretos del Ministerio. Kandor trabajó allí y reconoce su sello (cap. 3); la cripta se construye en ellos (cap. 4).',
+    'Prisioneros para los experimentos de Vadilek y Murn. El nombre tapado es Vadilek. Murn se lo confirma en el cap. 1. Por ese traslado llegó Roben, el compañero de celda de Handal, al Crisol.',
+    'Ahí está el laboratorio de Duvall, bajo la enfermería de Yannen (cap. 3).',
+    'Propuesta: contenía la verdad del robo de la perla de atium (Idren, no Handal), quizá con la declaración de la criada skaa. Sin saberlo, enterró la prueba que habría salvado a Handal. Guiverre le debe el favor (cap. 2).',
+    'La niña es Yakza, inscrita como hija de Kizo. Primera pista del parentesco.',
+  ],
+  gente: {
+    tevidian: 'Sabía de quién era hija. Es el obligador desdeñoso de su momento de legado con Murn.',
+    cemira: 'Nacida de la bruma oculta. Va al baile con Habren y la reconoce (cap. 2); pregunta por Yakza (cap. 3); vende el registro del convento o lo usa contra ella (cap. 4).',
+    yannen: 'Duvall lo extorsiona y usa la enfermería para secuestrar brumosos. Tras derrotar a Duvall le pide ser mecenas (cap. 3). No reveles la extorsión hasta que la descubran.',
+    murn: 'Hemalurgo: creó el Clavo con Vadilek. Está en su laboratorio del Crisol (C8, cap. 1) y le pide ayuda para entregarse. Interrogó a Handal en su día.',
+    seeris: 'Guiverre Seeris le debe el favor y duda de la Élite (perdió a su hijo Idren). Handal sirvió veinte años a esta casa.',
+    habren: 'Su padre. Se altera al verla junto a Yakza en el baile. Confrontación en el cap. 4.',
+    enge: 'Muere en el cap. 1; desde entonces es NeBaal, que no conoce su secreto.',
+  },
+  genteOculta: [
+    { nombre: 'Vadilek Elariel', quien: 'el nombre tapado del traslado', para: 'Obligador e inquisidor, tío de Enge. Muere en el ritual del cap. 1.' },
+    { nombre: 'Yakza', quien: 'PJ, su medio hermana', tipo: 'familia', para: 'Ninguna lo sabe. Primero lo descubre Yakza; después Seliera.' },
+    { nombre: 'Kandor', quien: 'reconoce su sello', tipo: 'contacto', para: 'Escapó de los túneles del Ministerio. En el cap. 3 reconoce el sello de las obras del subsuelo.' },
+  ],
+  momentos: [
+    ['Prólogo', 'Tejados de las Grietas', 'Cemira la llama «hermana» y le ofrece pasarse a su bando. No puede morir.', ''],
+    ['Cap. 1', 'C8, laboratorio de Murn', 'Describe a un obligador con el mismo desprecio que Murn (Tevidian) y su destino poético: ventaja con Murn. Murn pide ayuda para entregarse; confirma «Presos a Urteau».', 'El obligador desdeñoso y de qué conoce a Murn.'],
+    ['Cap. 2', 'Baile de Fellise', 'Reputaciones al alza: convierte una Complicación en Oportunidad tapando un escándalo. Guiverre le debe un favor. Cemira la reconoce.', 'El título que pesa y el escándalo.'],
+    ['Cap. 3', 'Cámara de Duvall', 'Yannen le pide ser mecenas: meta «Restablecer la enfermería» (organización de escala 1). Si no, Yannen huye.', 'Hitos de la meta.'],
+    ['Cap. 4', 'La cripta', 'Trampa con la técnica del derrumbe (CD +2, efecto extra). Si se niega, empieza la Confrontación con Resuelto. Confrontación con Habren.', 'Cómo dio con la técnica.'],
+  ],
+  cruces: [
+    ['Yakza', 'medio hermanas. El censo del listado y el rumor de Kliss apuntan a Yakza. Con dos pistas cualesquiera deberían deducirlo.'],
+    ['Cerwyl', 'una guardadora con motivos para desconfiar de una ex obligadora: fricción en escena, sin forzarla. Comparten la audiencia con Guiverre (cap. 2) y la Fortaleza Haught, donde está Fadwal (cap. 3).'],
+    ['Handal', 'el expediente Seeris y el traslado de presos de Murn (Roben). Murn interrogó a Handal.'],
+  ],
+  noRevelar: [
+    'Que Enge es NeBaal o que la verdadera Enge murió.',
+    'Que Enge es una Elariel y sobrina de Vadilek.',
+    'Qué hacen la Élite Dorada, Vadilek, el Clavo o la hemalurgia.',
+    'Que Duvall extorsiona a Yannen y que la enfermería es una trampa.',
+    'Que Murn colaboró con Vadilek, salvo lo que él cuente.',
+    'Que el oro la empuja hacia Ruina.',
+  ],
+  anotar: [
+    'Cap. 1: si ayuda a Murn a entregarse y qué contó del obligador desdeñoso.',
+    'Cap. 3: si acepta la meta de la enfermería y cuántos hitos marca.',
+    'Cap. 4: si construyó la trampa y con qué efecto.',
+    'Final: título y tesis de su obra.',
+  ],
+};
