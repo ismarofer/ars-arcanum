@@ -1,6 +1,7 @@
 /* Notas del DJ para la hoja de Seliera. CONTIENE DESTRIPES. Fuente: Notas del DJ - Funcionario obligador brumoso de oro.md y SOLO DJ - Huecos y conexiones del Convicto.md */
 (window.TF_DJS = window.TF_DJS || {}).seliera = {
   verdades: [
+    'Su villana es la prelan Cemira, su rival del convento, nacida de la bruma oculta y buscadora de Habren, el títere de la Élite. No puede morir en el prólogo; después sí. Cap. 2: va con Habren al baile y reconoce a Seliera. Cap. 3: es quien pregunta por Yakza en Luthadel. Cap. 4: con Habren, vende el registro del convento o lo usa contra Seliera; ahí puede morir.',
     'Su padre es lord Haltier Habren, el mismo que el de Yakza: son medio hermanas. La madre era noble, así que solo era un escándalo, y Habren entregó a la niña al convento. Nació unos cuatro años antes que Yakza.',
     'Tevidian sabía de quién era hija (aceptó la entrega) y la quería cerca también para tener a Habren en deuda.',
     'Cemira es nacida de la bruma y lo oculta; por eso subió a prelan. Al caer Tevidian se llevó los papeles del convento: sabe de quién es hija Seliera, y esa es su baza con Habren. En el prólogo la llama «hermana Seliera» y le ofrece pasarse a su bando.',

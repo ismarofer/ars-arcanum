@@ -1,6 +1,7 @@
 /* Notas del DJ para la hoja de Handal. CONTIENE DESTRIPES. Fuente: SOLO DJ - Huecos y conexiones del Convicto.md (decisiones del 14 dic. 2026) */
 (window.TF_DJS = window.TF_DJS || {}).handal = {
   verdades: [
+    'Su villana es Triss Urbain, de la Élite Dorada. Idren robó la perla de atium para ella, como entrada en la Élite, y Triss le dijo que culpara al mayordomo terrisano. Tiene bajo control a la criada skaa que lo vio todo. Debe poder morir a manos de los PJs: súbela a rival con escolta.',
     'Idren Seeris era de la Élite Dorada y ya está muerto: se sacrificó para potenciar un clavo antes del cap. 1. Su busto está en C6 y su cadáver en el Crisol. Handal cree que Idren vive y podría enterarse de que él sigue vivo.',
     'Murn es hemalurgo: ayudó a Vadilek a crear el Clavo y está en su laboratorio del Crisol (C8) en el cap. 1. Anotó lo de «recordar demasiado bien» porque apunta a un feruquimista, y los feruquimistas sirven para la hemalurgia. Si lo reconoce, el muerto de Hathsin queda al descubierto.',
     'Roben es uno de los cinco presos de la celda de C11 (cap. 1). Tras salir de los Pozos acabó refugiado en Urteau y llegó al Crisol en el traslado de presos de Murn, el que selló Seliera.',
@@ -31,15 +32,16 @@
     enge: 'Muere en el cap. 1. NeBaal puede notar o codiciar la geoda (propuesta).',
   },
   genteOculta: [
+    { nombre: 'Triss Urbain (la verdad)', quien: 'su villana', para: 'Le pidió la perla a Idren y le dijo que culpara a Handal. Cap. 1: busto en C6. Cap. 2: en el baile de la mansión Seeris. Cap. 4: en la mansión, cuartel de Delina; ahí puede morir. Si rescatan a la criada, Handal limpia su nombre.' },
     { nombre: 'Guiverre Seeris', quien: 'cabeza de la casa Seeris', tipo: 'contacto', para: 'Padre de Idren. Anfitrión del baile del cap. 2 en Fellise: Handal, al que creen muerto, entre los criados de la casa a la que sirvió.' },
     { nombre: 'Delina Tekiel', quien: 'villana de la Era 1', para: 'Tras el cap. 1 manda desde la mansión Seeris de Fellise.' },
     { nombre: 'NeBaal', quien: 'kandra que suplanta a Enge', para: 'Propuesta: en los Pozos el atium iba a los kandra. Puede notar la geoda y ponerle precio a Handal.' },
   ],
   momentos: [
-    ['Cap. 1', 'Puesto de control del canal', 'Hosk lo reconoce: un fantasma. En el Crisol: busto de Idren (C6), Murn (C8) y Roben en la celda (C11).', 'Qué hace si Roben lo delata.'],
-    ['Cap. 2', 'Canal y baile de Fellise', 'Cadme le avisa de los informadores de Vadilek. El baile es en casa de los Seeris.', ''],
+    ['Cap. 1', 'Puesto de control del canal', 'Hosk lo reconoce: un fantasma. En el Crisol: bustos de Idren y de Triss (C6), Murn (C8) y Roben en la celda (C11).', 'Qué hace si Roben lo delata.'],
+    ['Cap. 2', 'Canal y baile de Fellise', 'Cadme le avisa de los informadores de Vadilek. El baile es en casa de los Seeris, y Triss está entre los invitados.', 'Si descubre lo de Triss.'],
     ['Cap. 3', 'Incendio del almacén', 'Puede calmar a Preece y a los rebeldes. Reconoce a Fadwal en la Fortaleza Haught.', 'El mensaje que memorizó para el hermano de Preece.'],
-    ['Cap. 4', 'La cripta', 'Deja sus marcas en la cripta: la V rota. Hosk puede reaparecer en el campamento de Straff.', ''],
+    ['Cap. 4', 'La cripta', 'Deja sus marcas en la cripta: la V rota. Hosk puede reaparecer en el campamento de Straff. Triss en la mansión Seeris, cuartel de Delina: Handal conoce los pasillos de servicio.', 'Si mató a Triss y si rescató a la criada.'],
   ],
   cruces: [
     ['Seliera', 'sin saberlo, hizo desaparecer el expediente Seeris (propuesta: la prueba de su inocencia) y selló el traslado de Murn que llevó a Roben al Crisol. Murn es contacto de los dos.'],
@@ -50,6 +52,7 @@
   noRevelar: [
     'Que Enge es NeBaal o que la verdadera Enge murió.',
     'Que Idren está muerto y era de la Élite Dorada.',
+    'Que Triss es de la Élite y que la perla era para ella.',
     'Qué hace Murn ahora (hemalurgia, Vadilek, el Crisol).',
     'Dónde está Roben, Hosk o Fadwal antes de cada escena.',
     'Que el hermano de Preece murió y que Duvall provoca los accidentes.',

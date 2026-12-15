@@ -1,6 +1,7 @@
 /* Notas del DJ para la hoja de Yakza. CONTIENE DESTRIPES. Fuente: Notas del DJ - Pilluelo ojo de estaño.md */
 (window.TF_DJS = window.TF_DJS || {}).yakza = {
   verdades: [
+    'Su villano es lord Haltier Habren, su padre secreto, comprado por la Élite Dorada (escaño en la Asamblea). Cap. 2: en el baile la reconoce. Cap. 3: bloquea a Cynwise y a Kandor en la Asamblea; su gente pregunta por Yakza. Cap. 4: confrontación, donde puede morir a manos de los PJs, o reconciliarse si ella lo elige.',
     'Kizo no era su padre biológico. Lord Haltier Habren dejó embarazada a una skaa y la mató; Kizo sacó a la niña del vientre (seis meses). Habren lo chantajeó: chivatazos a cambio de no entregar a la niña a la Inquisición. Kizo era leal a Yakza, no al señor.',
     'Seliera es su medio hermana (hija de Habren con una noble). El hijo de Habren que murió en el golpe de Cynwise era medio hermano de las dos.',
     'El inquisidor que mató a Kizo y al que derribó de un virote es Vadilek, tío de Enge. Enge sabía a quién le hacía disparar. Muere en el ritual del cap. 1; su retrato está en C7 y Cerwyl también lo reconoce.',

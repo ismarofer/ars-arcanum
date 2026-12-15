@@ -1,6 +1,7 @@
 /* Notas del DJ para la hoja de Cerwyl. CONTIENE DESTRIPES. Fuente: Notas del DJ - Cronista feruquimista.md */
 (window.TF_DJS = window.TF_DJS || {}).cerwyl = {
   verdades: [
+    'Su villano es Duvall Haught, de la Élite Dorada. Antes del Colapso era aprendiz de Murn y de Vadilek: Murn señaló a la familia de Cerwyl, Vadilek la mató y Duvall se llevó vivo a su hermano, su primer terrisano para experimentar. Ella cree que murió. Cap. 1: en el cuaderno de Murn (C8), «para D.: los terrisanos de Mylwen». Cap. 2: Guiverre le pasó a Duvall su crónica, y en el baile Duvall le pregunta por el brazalete de electro de su madre. Cap. 3: en la cámara secreta, junto a Fadwal, está su hermano (vivo o lo que queda de él) y en la biblioteca, sus mentes de metal. Ahí puede morir Duvall.',
     'El inquisidor que mató a su familia es Vadilek Elariel, tío de Enge (también mató a Kizo, el padre de Yakza). Muere en el ritual del cap. 1: es una revelación, no un enemigo recurrente. Cerwyl y Yakza reconocen su retrato en el despacho (C7).',
     'Enge muere en el cap. 1 y NeBaal la suplanta. Como Cerwyl escribe la crónica de la banda, NeBaal la leerá a escondidas para imitar a Enge: si escribió algo falso a propósito o algo que solo Enge sabía, puede atraparlo. Es la PJ más peligrosa para NeBaal.',
     'Guiverre Seeris es aliado de la Élite Dorada y busca información sobre Enge y el Clavo. Perdió a su hijo Idren por el plan de Vadilek y busca una excusa para romper. Su copia es solo folclore, pero en el cap. 2 le pedirá «lo nuevo»: la crónica de la banda.',
@@ -41,6 +42,7 @@
     ['Handal', 'otro guardador descarriado que oculta su feruquimia a la banda: Cerwyl puede reconocer sus brazaletes. Propuesta: la leyenda del «terrisano que volvió de entre los muertos en Hathsin» puede estar en su cuaderno, y quizá la V rota.'],
   ],
   noRevelar: [
+    'Que su hermano sigue en manos de Duvall.',
     'Que Enge ha muerto y que NeBaal la sustituye.',
     'La Élite Dorada, Vadilek y su plan, el Clavo de la Eternidad.',
     'Para qué sirve la tinta metálica y que sus escritos acabarán en la cripta.',

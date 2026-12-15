@@ -1,0 +1,61 @@
+/* Notas del DJ para la hoja de Varek. CONTIENE DESTRIPES. Fuente: SOLO DJ - Huecos y conexiones del Veterano.md (decisiones del 15 dic. 2026) */
+(window.TF_DJS = window.TF_DJS || {}).varek = {
+  verdades: [
+    'El oficial de la matanza es Yestal Haught, de la Élite Dorada, hermano de Duvall y amigo de Idren Seeris: el villano propio de Varek. Vadilek mandaba a sus pupilos a dirigir campañas de supresión como prueba. Yestal ordena y otros matan.',
+    'Puede morir a manos de los PJs en el cap. 3 (Fortaleza Haught, con Duvall) o en el cap. 4 (mansión Seeris o batalla de Luthadel). Súbele el perfil a rival con escolta: en el libro es un consejero (secuaz).',
+    'Saphee sirve a los Seeris, donde Yestal tiene mano. Cree muerto a Varek: en el cap. 2 Yestal le pregunta por su antiguo cabo y descubre que vive. Si Saphee falla el favor, es Yestal quien la recluta para la Élite.',
+    'Yestal sospechaba que Varek quemaba metales y se lo contó a la Élite, que busca alomantes: no lo busca solo él.',
+    'Prólogo: Varek reconoce a Yestal en la cena de los Haught; Yestal a él no. Ahí Varek descubre su nombre.',
+    'La fosa de la aldea es el mismo crimen que la mina de Greux: skaa enterrados por orden de un noble.',
+    'Su padre noble sigue desconocido. No es Habren ni Straff.',
+    'La Enge real muere en el cap. 1 y NeBaal la suplanta. NeBaal sabe que se perdió un cargamento, pero no por qué.',
+  ],
+  historia: [
+    'No atar al padre a Habren (ya lo es de Yakza y Seliera) ni a Straff (Zane).',
+    null,
+    'Jedd y Hosk se conocen del cuartel: Hosk lo contará en el puesto de control del cap. 1.',
+    'El parte de la aldea pasó por los obligadores: da a Varek por muerto y a Yestal por héroe. Seliera puede encontrar esa prueba.',
+    'Un guardia del puesto de las Grietas (prólogo) sirvió en las campañas y reconoce al Lobo de Ceniza.',
+    'Vínculo 5: si «Enge» habla del cargamento como mala suerte, es NeBaal.',
+  ],
+  gente: {
+    renn: 'Cerwyl puede escribir su nombre y la versión verdadera de la aldea.',
+    oficial: 'Es Yestal Haught (Élite Dorada, consejero). Prólogo: cena Haught, Varek lo reconoce. Cap. 1: su busto en C6. Cap. 2: en el baile; descubre por Saphee que Varek vive; reta al crisol si los mellizos murieron. Cap. 3: Fortaleza Haught con Duvall (puede morir). Cap. 4: mansión Seeris o batalla (puede morir).',
+    jedd: 'Cap. 1: Hosk, su amigo de cuartel, cuenta en el puesto de control que Jedd habla de un cabo muerto. Cap. 4: Persuasión CD 14 en el robo de suministros.',
+    saphee: 'Cap. 2: favor CD 10. Éxito: ventaja social con los guardias Seeris. Fallo: la recluta la Élite y el capitán sabrá que Varek vive.',
+    tuss: 'Cap. 1, C11: lo reconoce a gritos por el apodo y la capa gris y atrae a la bestia. En esa celda están también Roben (Handal) y Cynwise (Yakza).',
+    demoux: 'Cap. 3: ve en él a un hombre que volvió de la muerte, como el Superviviente. Clave para «La palabra de Demoux» (Era 2).',
+    enge: 'Sabe que es nacido de la bruma. Muere en el cap. 1; desde entonces es NeBaal.',
+  },
+  genteOculta: [
+    { nombre: 'Yestal Haught', quien: 'el oficial de la matanza', para: 'Élite Dorada, hermano de Duvall. Su villano: debe poder morir en el cap. 3 o en el 4.' },
+    { nombre: 'Saphee y la Élite', quien: 'si falla el favor', para: 'Yestal recluta a Saphee para la Élite y la próxima soldado de guarnición en un combate es ella.' },
+    { nombre: 'Cemira', quien: 'nacida de la bruma oculta', para: 'Prólogo: puede notar sus pulsos con bronce si Enge no está cerca, y preguntar por él después.' },
+  ],
+  momentos: [
+    ['Prólogo', 'Haught y las Grietas', 'Reconoce a Yestal en la cena. Explorador del empeño con estaño. Un guardia de las Grietas reconoce al Lobo de Ceniza. Cemira puede notar sus pulsos. Puede quemar el atium robado.', ''],
+    ['Cap. 1', 'Puesto de control y C11', 'Hosk habla de Jedd y de su cabo muerto. Tuss lo reconoce y atrae a la bestia: Disciplina CD 11.', 'Si se puso en peligro por los prisioneros.'],
+    ['Cap. 2', 'Baile de Fellise', 'Saphee, que lo creía muerto, le ofrece la guardia Seeris. Yestal está en el baile y descubre que vive; quizá lo reta al crisol.', 'El resultado del favor a Saphee.'],
+    ['Cap. 3', 'Negociación de Kandor y Fortaleza Haught', 'Demoux lo admira; puede pedir un favor político (escala 2). Yestal junto a Duvall: primera ocasión de matarlo.', 'Si impresionó a Demoux y cómo; qué pasó con Yestal.'],
+    ['Cap. 4', 'Campamento de Straff y Fellise', 'Jedd en el robo de suministros (CD 14). Yestal en la mansión Seeris o en la batalla: segunda ocasión.', 'Cómo salvó a Jedd y si mató a Yestal.'],
+  ],
+  cruces: [
+    ['Seliera', 'el parte de la aldea pasó por los obligadores: ella puede encontrar la prueba firmada por Yestal. Él la mira con recelo.'],
+    ['Cerwyl', 'escribe la versión verdadera de la aldea y el nombre de Renn. Opcional: la campaña pasó por Terris con Vadilek, solo si el jugador lo pide.'],
+    ['Greux', 'la fosa y la mina: los dos cargan con skaa enterrados. Silia y Caridus son el tipo de nobles que daban esas órdenes.'],
+    ['Yakza', 'dos skaa. En C11 Cynwise y Tuss comparten celda.'],
+    ['Handal', 'los dos «muertos» que siguen vivos. Handal conoce la casa Seeris por dentro, y Hosk los enlaza.'],
+  ],
+  noRevelar: [
+    'Que Yestal es de la Élite Dorada (lo verá en los bustos).',
+    'Que Saphee puede acabar en la Élite Dorada.',
+    'Que Enge es NeBaal y que la verdadera Enge murió.',
+    'Que Enge es una Elariel.',
+    'Cualquier cosa de la Era 2 (el Novato).',
+  ],
+  anotar: [
+    'Cap. 1: si se puso en peligro por los prisioneros (Protector de todos).',
+    'Cap. 3: si impresionó a Demoux (La palabra de Demoux).',
+    'Cap. 4: cómo salvó a Jedd y si ayudó; si mató a Yestal.',
+  ],
+};

@@ -49,3 +49,18 @@ Propuestas para cerrar con el jugador. No se le enseña: contiene destripes del 
 - **Huella personal:** la V rota, para el capítulo 4 (marcas en la cripta).
 - **Capítulo 2, Cadme:** amistad sin romance. Ella cree que sobrevivió de milagro y no sabe nada de la feruquimia.
 - **Capítulo 3, Preece:** el favor es el mensaje memorizado a su hermano.
+
+---
+
+## 4. Su villana: Triss Urbain (decidido por Isma, 2026-12-15)
+
+Cada PJ tiene su propio villano, ligado a la Élite Dorada y que puede morir a manos de los PJs. El de Handal es **Triss Urbain**, de la Élite Dorada y amiga de Idren Seeris (libro).
+
+- **La verdad.** Idren robó la perla de atium de los Seeris para Triss: era su entrada en la Élite. Fue ella quien le dijo que culpara al mayordomo terrisano. Tiene bajo control a la criada skaa que lo vio todo.
+- **Lo que sabe el jugador.** Solo que Triss frecuentaba la mansión y que Idren quería impresionarla.
+- **Cap. 1 (C6):** su busto junto al de Idren (libro).
+- **Cap. 2 (baile de Fellise):** invitada en la mansión Seeris (libro), con Handal, al que creen muerto, entre los criados. Buen momento para que descubra la verdad o encuentre a la criada.
+- **Cap. 4:** la mansión Seeris es el cuartel de Delina (libro) y Handal conoce los pasillos de servicio. Ahí puede morir. Si rescatan a la criada, Handal limpia su nombre.
+- **Reglas:** en el libro es una aristócrata; súbela a rival con escolta.
+- **Arreglo:** el backstory ya no dice «Idren sabrá que sigues vivo» (Idren está muerto antes del cap. 1), sino «la casa Seeris».
+- Murn sigue siendo el que lo interrogó, y Hosk, su esbirro.

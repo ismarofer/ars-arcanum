@@ -209,3 +209,15 @@ Decidido: el noble cuyo hijo murió en el golpe de Cynwise es **lord Haltier Hab
 - **Capítulo 3.** El hombre de Habren que «pregunta por Yakza en Luthadel» busca en realidad a Cynwise a través de ella. Cynwise es además una de las candidatas a dirigir Construcciones Kandor: Habren tiene un motivo personal para bloquearla en la Asamblea.
 - **Capítulo 4 (confrontación).** Cynwise es otra carta: Habren puede ofrecer la verdad sobre la madre de Yakza a cambio de Cynwise, o Yakza puede cambiar el perdón de Cynwise por su silencio.
 - **Para Seliera:** si su revelación llega, el hermano muerto también es suyo.
+
+---
+
+## Su villano: lord Haltier Habren
+
+Cada PJ tiene su propio villano (BBEG), ligado a la Élite Dorada, con peso hasta el final de la Era 1 y que puede morir a manos de los PJs. Decidido por Isma el 2026-12-15.
+
+- **Quién es:** su padre secreto (sección 10). Mató a su madre y usó a Kizo. Hoy es el títere de la Élite Dorada en la Asamblea.
+- **Cap. 2 (baile):** la reconoce. El rumor de Kliss apunta a ella.
+- **Cap. 3:** bloquea a Cynwise y a Kandor en la Asamblea; su gente pregunta por Yakza.
+- **Cap. 4:** confrontación. **Puede morir a manos de los PJs**, o reconciliarse si Yakza lo elige. Que la escena lo decida.
+- **Ojo:** Habren también es el padre de Seliera, pero su villana es Cemira. La confrontación final con Habren es de Yakza; Seliera tiene su momento, no su duelo.

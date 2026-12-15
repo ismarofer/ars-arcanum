@@ -10,6 +10,7 @@
     { slug: 'cerwyl', nombre: 'Cerwyl', legado: 'Cronista, guardadora' },
     { slug: 'handal', nombre: 'Handal', legado: 'Convicto, guardador' },
     { slug: 'greux', nombre: 'Greux', legado: 'Noble, aplacador' },
+    { slug: 'varek', nombre: 'Varek', legado: 'Veterano, nacido de la bruma' },
   ];
   const RAIZ = 'trasfondos/js/';
   const esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, (c) => '&#' + c.charCodeAt(0) + ';');
