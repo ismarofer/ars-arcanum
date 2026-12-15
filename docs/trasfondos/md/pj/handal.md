@@ -18,6 +18,8 @@ Llevabas veinte años sirviendo a los Seeris y robándoles cosas pequeñas. Al f
 
 La verdad solo la saben dos personas: Idren, que la robó, y una criada skaa que lo vio coger la perla y calló por miedo. Pyndal nunca se creyó la acusación, pero no pudo probar nada.
 
+Por la mansión pasaba a menudo **Triss Urbain**, una noble joven y elegante, amiga de Idren. Él siempre quería impresionarla.
+
 ## Los Pozos de Hathsin
 
 Te mandaron a los Pozos de Hathsin. Al entrar te arrancaron los pendientes de cobre y te quedaron los lóbulos desgarrados. Pasaste casi un año metiéndote en grietas de cristal afilado para sacar geodas de atium, cuando la mayoría no aguanta unos meses. Te quedaron las cicatrices de los brazos que delatan a quien estuvo allí. Todavía duermes tocando tus mentes de metal, por miedo a que te las quiten.
@@ -39,7 +41,7 @@ Al salir entraste en la mansión de los Seeris en Fellise y les robaste lo que e
 
 ## Quién te busca
 
-Oficialmente estás muerto, así que nadie te busca como fugado. Pero Murn, el obligador que te interrogó, trabaja ahora para un noble de Urteau y sigue la pista de la geoda de atium que desapareció de los Pozos. Si llega hasta ti, Idren sabrá que sigues vivo.
+Oficialmente estás muerto, así que nadie te busca como fugado. Pero Murn, el obligador que te interrogó, trabaja ahora para un noble de Urteau y sigue la pista de la geoda de atium que desapareció de los Pozos. Si llega hasta ti, la casa Seeris sabrá que sigues vivo.
 
 ## La V rota
 
