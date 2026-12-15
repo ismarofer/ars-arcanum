@@ -11,9 +11,11 @@ const M=[
 ['Lord Habren entrega al convento de Erudean a una hija ilegítima con una noble: Seliera. Unos cuatro años después mata a una skaa embarazada de él; Kizo saca a la niña del vientre, Yakza, y Habren lo chantajea para que le haga de chivato.','N'],
 ['Seliera crece bajo el sumo prelado Tevidian Tekiel. Su rival Cemira espía para él y descubre que es augur. A los dieciséis, Seliera ve una matanza de skaa (los obreros de los túneles) y no actúa; durante diez años firma papeles que le pesan.','N'],
 ['El Ministerio ejecuta a los skaa que excavan túneles secretos bajo Luthadel. Kandor escapa con el secreto.','L'],
+['El fundador de la casa Buvidas, brumoso de cinc, se niega a meter a su casa en la Élite. Shan le aprieta con un préstamo Elariel abusivo y Greux, su nieto bastardo, se pelea con ella. Los mellizos Silia y Caridus le abren la puerta a Vadilek, ya inquisidor, que lo mata con un clavo y se queda su cinc. Lo hacen pasar por una enfermedad.','N'],
+['Greux, aplacador y bastardo de Killick Buvidas, aplaca a unos mineros skaa para que sigan trabajando; Anastas lo acompaña. Un derrumbe provocado con la técnica del Ministerio los mata a todos. La familia lo echa en silencio y se lleva el bastón de duelo del abuelo.','N'],
 ['Un inquisidor, Vadilek, mata a la familia de Cerwyl en Terris. Fadwal, hermano de Bezryl, se llevan de niño para hacerlo mayordomo.','N'],
 ['Handal y Fadwal se forman juntos en el programa de mayordomos con Pyndal, guardador en secreto. Handal sirve veinte años a la casa Seeris en Fellise y les roba cosas pequeñas. Idren Seeris roba una perla de atium y lo denuncia a él; lo interroga Murn, que anota que «recuerda demasiado bien».','N'],
-['Casi un año en los Pozos de Hathsin: Handal coincide con Cadme y Preece, comparte celda con Roben y lo vigila el sargento Hosk. Finge su muerte con un anillo de oro bajo la piel, Hosk lo tira a una grieta y escapa con una geoda de atium.','N']],n:['vad','eng','neb','hab','tev','cem','kiz','kan','fad','del','idr','murn','pyn','rob','hosk','cad','pre']},
+['Casi un año en los Pozos de Hathsin: Handal coincide con Cadme y Preece, comparte celda con Roben y lo vigila el sargento Hosk. Finge su muerte con un anillo de oro bajo la piel, Hosk lo tira a una grieta y escapa con una geoda de atium.','N']],n:['vad','eng','neb','hab','tev','cem','kiz','kan','fad','del','idr','murn','pyn','rob','hosk','cad','pre','abu','kil','sil','shan','anas','nob']},
 {id:'col',t:'El Colapso',d:'1023 IF',p:'Luthadel',s:[
 ['Muere el lord Legislador y triunfa la rebelión skaa. Vadilek aprovecha el caos para hacerse con textos hemalúrgicos.','L'],
 ['Vadilek mata a Kizo; Yakza, con veintiún años, le dispara un virote. Enge sabía que disparaba a su tío.','N'],
@@ -25,19 +27,21 @@ const M=[
 ['Shan Elariel muere en un intento de asesinato contra Elend; Anastas queda con el brazo dañado. Idren Seeris acepta sacrificarse para potenciar un clavo.','L'],
 ['Vadilek encarcela y tortura a más de mil skaa de Urteau, Cynwise entre ellos, y forja el Clavo de la Eternidad unos meses antes del capítulo 1.','L'],
 ['La Élite Dorada compra a Habren un escaño en la Asamblea. Cemira pasa a ser su buscadora de confianza.','L/N'],
-['Duvall se implanta un clavo de cinc. NeBaal espía a la banda de Enge durante meses.','L'],
+['Duvall se implanta un clavo de cinc: el del abuelo Buvidas. NeBaal espía a la banda de Enge durante meses.','L'],
 ['El golpe de Cynwise mata por accidente al hijo legítimo de Habren, que desde entonces la busca. Yakza se queda sola y es la última en llegar a la barcaza.','N'],
 ['Cadme encuentra a Handal y lo mete en la banda; él le roba una caja a Enge y deja su V rota, y ella se ríe y le da trabajo. Murn, ya en Urteau, sigue la pista de la geoda. Roben cae preso y llega al Crisol en el traslado de Murn.','N']],n:['shan','anas','idr','cyn','hab','cem','duv','neb','yak','cad','murn','rob']},
 {id:'pro',t:'Prólogo: Hope in Ashes',d:'primavera de 1024 IF',p:'Luthadel: mansión Haught y las Grietas',s:[
 ['Sesión 1. Cadme encarga robar la caja fuerte de Duvall durante una cena de gala en la mansión Haught. Dentro hay una cuenta de atium en un frasco «Para D. T.»: un regalo para Delina, que está en la cena.','H/N'],
 ['En el almacén de la tía Janna, Cadme identifica el atium y Ramed descifra que los Haught mandan latón a las Grietas. Tristin vende la banda a la prelan Cemira, que ataca el almacén y lo quema.','H'],
 ['Sesión 2. Huida entre la bruma, Enge se une al plan y la banda asalta el puesto de aplacadores de las Grietas (Avras y Barns). Combate en los tejados: Cemira ofrece a Seliera pasarse a su bando y escapa.','H/N'],
+['En la cena, Duvall saluda a Greux con cariño y habla demasiado bien del «viejo Buvidas»; Delina sonríe sin decir nada. En el puesto de las Grietas, Avras aplaca a los obreros como hacía Greux para su familia.','N'],
 ['Final: Enge recibe en la barcaza una carta firmada «V.» y la guarda en su escritorio.','N']],n:['duv','del','cad','jan','tri','cem','pst','eng','hab']},
 {id:'c1',t:'Cap. 1: Ecos de lo perdido',d:'verano de 1024 IF',p:'Urteau y el canal',s:[
 ['La banda roba una urna plateada en Urteau para Cadme (es el regalo de compromiso de Delina). Vadilek atrae a Enge a la sastrería Velstane, tapadera del Crisol Secreto.','L'],
 ['En el ritual, Vadilek elige a Enge y se sacrifica. Delina mata a Enge por celos. NeBaal se lleva el Clavo y toma sus huesos.','L'],
 ['En el Crisol: Silia busca textos, Murn se ofrece a entregarse, la bestia hemalúrgica anda suelta y Cynwise y otros cuatro presos esperan rescate. Yakza y Cerwyl reconocen el retrato de Vadilek.','L/N'],
 ['Handal reconoce el busto de Idren en C6 y encuentra a Roben en la celda de C11; si Murn lo reconoce, el muerto de Hathsin queda al descubierto. En el reposo, Roben se ofrece a quedarse en la barcaza.','N'],
+['Greux identifica los bustos de C6, también los de sus primos. En el cuaderno de Murn (C8), una nota para Duvall: «cinc del viejo B., compatible».','N'],
 ['Puesto de control del canal montado por Silia y Caridus. El soldado es el sargento Hosk, que tiró a Handal a una grieta: va a ver a un fantasma.','L/N']],n:['cad','vad','del','neb','eng','sil','murn','cyn','tus','rob','hosk','idr']},
 {id:'c2',t:'Cap. 2: Tras las máscaras doradas',d:'otoño de 1024 IF',p:'Canal, Luthadel y Fellise',s:[
 ['21 días de canal: «Enge» cuenta su infancia. En Luthadel, Cadme entrega la invitación al baile de máscaras de Guiverre Seeris en Fellise (Elend prohibió los bailes en Luthadel).','L'],
@@ -60,7 +64,7 @@ const M=[
 {id:'e2',t:'Era 2',d:'unos 300 años después',p:'Elendel',s:[
 ['NeBaal pasa tres siglos preso en una urna plateada. La Élite Dorada sobrevive como la Orden de los Mil Ojos; el Trío Dorado busca el Mapa Dorado. Los Guardianes nacen de los aliados de la Era 1.','L']],n:['neb']}
 ];
-const PJ={nob:'Noble',con:'Handal',vet:'Veterano',cer:'Cerwyl',yak:'Yakza',sel:'Seliera'};
+const PJ={nob:'Greux',con:'Handal',vet:'Veterano',cer:'Cerwyl',yak:'Yakza',sel:'Seliera'};
 const L={urt:'Urteau',can:'Canal',lut:'Luthadel',gri:'Las Grietas',hau:'Fortaleza Haught',kan:'Construcciones Kandor',asa:'Asamblea',fel:'Fellise',has:'Fortaleza Hasting',ven:'Campamento Venture',tre:'Tresting',min:'Ministerio'};
 // [id,nombre,rol,grupo,lugares,fuente,interpretar,[[momento,texto,fuente]...],{pj:texto}]
 const P=[
@@ -92,15 +96,15 @@ const P=[
 ['c2','Se compromete con Anastas en el baile de Guiverre y persigue a la banda con veinte mataneblinos.','L'],
 ['c3','Manda desde Fellise; Duvall busca su favor.','L'],
 ['c4','Ataca a «Enge» en los muelles con atium. Captura a NeBaal o cae.','L']],
-{nob:'amiga de su familia; le echa en cara su traición',yak:'Habren la ronda en el baile'}],
+{nob:'amiga de su familia; él le sostiene la mirada; le echa en cara fracaso y traición',yak:'Habren la ronda en el baile'}],
 ['duv','Duvall Haught','lanzamonedas y hemalurgo','Élite Dorada',['hau','lut'],'L','Condescendiente, calculador, amoral. Meta: demostrar la superioridad noble y ganarse a Delina. Joven, ojos negros, pelo rubio engominado.',[
 ['pas','Pupilo de Vadilek y Murn; ayudó a montar el entramado del Clavo.','L'],
-['ano','Se implanta un clavo de cinc y abre su enfermería gratuita.','L'],
+['ano','Se implanta un clavo de cinc y abre su enfermería gratuita. El cinc es del abuelo Buvidas, al que mató Vadilek.','L/N'],
 ['pro','Le roban de la caja fuerte el atium para Delina. Manda latón al puesto de las Grietas.','H/N'],
 ['c1','Murn le dedica notas en los márgenes de su cuaderno.','L'],
 ['c2','Asiste al baile.','L'],
 ['c3','Provoca los accidentes de Kandor, secuestra brumosos (Fadwal) y quiere a Bezryl. Jefe final en la fortaleza Haught; pelea hasta morir.','L']],
-{nob:'le escribe antes de la manifestación',sel:'firmó la obra de sus sótanos',cer:'puede ir a por ella'}],
+{nob:'lleva el cinc de su abuelo; le escribe antes de la manifestación',sel:'firmó la obra de sus sótanos',cer:'puede ir a por ella'}],
 ['hab','Lord Haltier Habren','miembro de la Asamblea','Élite Dorada',['asa','lut','fel'],'L/N','Títere de la Élite por dinero y miedo. Puede haber reconciliación o ser un villano más.',[
 ['pas','Entrega a Seliera al convento y mata a la madre de Yakza; chantajea a Kizo.','N'],
 ['ano','La Élite le compra el escaño. Su hijo legítimo muere en el golpe de Cynwise.','L/N'],
@@ -123,12 +127,20 @@ const P=[
 ['c1','En su laboratorio (C8): la bestia hemalúrgica es su experimento. Lleva las llaves de la celda y pide ayuda para entregarse.','L']],
 {sel:'momento de legado del cap. 1; confirma «Presos a Urteau»',con:'lo interrogó; si lo reconoce, Idren sabrá que vive'}],
 ['sil','Silia y Caridus Buvidas','mellizos de la Élite','Élite Dorada',['urt','can'],'L','Silia es impaciente; Caridus, temerario.',[
+['pas','Pupilos de Vadilek. Le abren la puerta para que mate a su abuelo y se quedan la casa Buvidas.','N'],
+['ano','El comedor social de los Buvidas en Urteau atrapa skaa para el Crisol (Cynwise entre ellos).','L'],
 ['c1','Silia busca textos hemalúrgicos en el Crisol. Montan el puesto de control del canal y atacan la barcaza si falla el empeño.','L'],
-['c2','Van al baile si sobrevivieron; uno reta a un PJ a un «crisol».','L']],
-{con:'Hosk está en su puesto de control'}],
+['c2','Van al baile si sobrevivieron; uno reta a Greux a un «crisol»: «El abuelo eligió mal. Tú también».','L/N']],
+{con:'Hosk está en su puesto de control',nob:'sus primos; lo odian y vendieron al abuelo',yak:'su comedor entregó a Cynwise'}],
 ['shan','Shan Elariel','pupila favorita de Vadilek, muerta','Élite Dorada',[],'L','Prima de Anastas. Le hizo la cicatriz a Delina.',[
+['pas','Aprieta al abuelo Buvidas con un préstamo abusivo; Greux se pelea con ella.','N'],
 ['ano','Muere en un intento de asesinato contra Elend.','L'],
-['c1','Su busto está en la sala de reuniones.','L']],{}],
+['c1','Su busto está en la sala de reuniones.','L']],{nob:'se peleó con ella por el préstamo del abuelo'}],
+['abu','El abuelo Buvidas','fundador de la casa, muerto','Nobleza',['lut'],'N','Quería llegar a lo más alto con buenas artes. Brumoso de cinc: el reverso de su nieto.',[
+['pas','Se niega a entrar en la Élite. Vadilek lo mata con un clavo, con la complicidad de los mellizos; su cinc acaba en Duvall.','N']],{nob:'su abuelo; le queda su bastón de duelo'}],
+['kil','Killick Buvidas','padre de Greux','Nobleza',['lut','fel'],'N','Débil. Pegaba a su hijo porque la casa lo pedía; sospecha lo del abuelo y calla.',[
+['pas','Hijo del fundador. Pega a Greux hasta que rompe.','N'],
+['col','La casa se adapta al Colapso y sigue en los bailes.','N']],{nob:'su padre; lo echa de menos'}],
 ['idr','Idren Seeris','hijo de Guiverre, sacrificado','Élite Dorada',['urt','fel'],'L/N','',[
 ['pas','Heredero de los Seeris. Roba una perla de atium de su casa y culpa a Handal, el mayordomo.','N'],
 ['ano','Se sacrifica para potenciar un clavo.','L'],
@@ -145,7 +157,7 @@ const P=[
 ['ano','Herido en el intento contra Elend.','L'],
 ['c2','Prometido de Delina, pero ama a Cadme («Sarafine»). Puede fugarse con ella.','L'],
 ['c4','Si se fugó, se casa en secreto con Cadme y ayuda con los planos de Hasting.','L']],
-{nob:'amigo de infancia'}],
+{nob:'compañeros de travesuras; estaba con él en la mina'}],
 ['cad','Cadme','intermediaria y estafadora','Banda',['lut','gri'],'L/H','Deslumbrante, inquieta, coqueta. Meta: libertad y beneficios. Bajita, rizos perfectos.',[
 ['pas','Coincide con Handal en los Pozos de Hathsin: amistad de supervivientes. Rebelde skaa. Tras el Colapso lo mete en la banda.','L/N'],
 ['pro','Encarga el golpe a los Haught e identifica el atium. Amiga de Janna.','H/N'],
@@ -217,7 +229,7 @@ const P=[
 ];
 
 const PJH={
-nob:['Noble (aplacador)',[['c1','Identifica los bustos de la Élite; Delina era amiga de su familia y reaccionó cuando lo expulsaron.','L'],['c2','Amigo de infancia de Anastas, prometido de Delina; puede ayudarle a fugarse con Cadme. Delina le ofrece volver «a las buenas compañías».','L'],['c3','Duvall le escribe y le pide que mate a Enge.','L'],['c4','Delina le echa en cara su traición: daño doble en ambos sentidos.','L'],['pas','Conoce a Guiverre de la corte y el «hospital» de Duvall.','N']],'Vínculo con Enge: 1. Sin backstory aún.'],
+nob:['Greux Buvidas (Noble)',[['pas','Bastardo de Killick Buvidas. Su padre le pega hasta que rompe: aplacador. Su familia lo usa para amansar skaa y nobles.','N'],['pas','Vadilek mata a su abuelo con la complicidad de sus primos; Greux no lo sabe.','N'],['pas','La mina: aplaca a unos mineros y un derrumbe provocado los mata. Lo echan en silencio.','N'],['ano','Cadme intercede ante Enge, que lo acepta y le remienda la chaqueta de la mina.','N'],['pro','Duvall y Delina en la cena Haught; Avras en el puesto es su espejo.','N'],['c1','Identifica los bustos, también los de sus primos; nota de Murn sobre «el viejo B.»; los mellizos en el puesto de control.','L/N'],['c2','Delina le ofrece volver y él le sostiene la mirada; crisol contra un mellizo; Anastas y Cadme.','L/N'],['c3','Reconoce el cinc de su abuelo en la manifestación. Duvall le escribe «Ven solo» y puede confesar.','L/N'],['c4','Delina le echa en cara fracaso y traición; reconoce el derrumbe en la trampa de Seliera.','L/N']],'Vínculo con Enge: 1 (la chaqueta). Enge sabe que es un Buvidas, no lo de la mina. Con Seliera: la técnica de derrumbe que ella leyó mató a sus mineros. Con Yakza: el comedor Buvidas entregó a Cynwise. Con Handal: los dos tienen muertos en una mina; Hosk y los mellizos en el puesto de control. Con Cerwyl: los nombres de los mineros. Pendiente: su madre; propósito y metas propuestos.'],
 con:['Handal (Convicto)',[['pas','Mayordomo de la casa Seeris, formado por Pyndal junto a Fadwal. Idren lo inculpa del robo de una perla de atium y Murn lo interroga.','N'],['pas','Casi un año en los Pozos de Hathsin con Cadme, Preece, Roben y el sargento Hosk. Finge su muerte y escapa con una geoda de atium.','L/N'],['col','Recupera sus brazaletes de hierro y acero de la mansión Seeris.','N'],['ano','Cadme lo mete en la banda; le roba una caja a Enge y ella se ríe.','N'],['c1','Hosk en el puesto de control; Roben en la celda de C11; el busto de Idren en C6; Murn puede reconocerlo.','L/N'],['c2','Cadme le avisa de los informadores de Vadilek. El baile es en territorio Seeris.','L/N'],['c3','Puede calmar a Preece, cuyo hermano murió en el accidente de Kandor. Reconoce a Fadwal.','L/N'],['c4','Deja su V rota en la cripta; Hosk puede reaparecer con Jedd.','L/N']],'Vínculo con Enge: 2. Guardador (hierro y acero) que oculta su feruquimia a la banda; Cerwyl puede reconocer sus brazaletes. Con Seliera: el expediente Seeris que hizo desaparecer contenía la verdad del robo, y su sello en el traslado de Murn trajo a Roben al Crisol. Con el Veterano: Saphee quiere llevarlo con los Seeris, Roben comparte celda con Tuss y Hosk conoce a Jedd. Con Yakza: Roben pudo oír la historia de Cynwise. Pendiente: la geoda, el anillo de oro, propósito y metas.'],
 vet:['Veterano (nacido de la bruma)',[['c1','Tuss lo reconoce como héroe en el Crisol.','L'],['c2','Saphee quiere llevarlo con los Seeris.','L'],['c3','Demoux lo admira.','L'],['c4','Le salvó la vida a Jedd, ahora soldado de Straff.','L'],['pro','Puede quemar el atium del prólogo.','N']],'Vínculo con Enge: 5. Sin backstory aún.'],
 cer:['Cerwyl (Cronista)',[['pas','Vadilek mató a su familia en Terris.','N'],['c1','La tinta de Vadilek; reconoce su retrato.','L/N'],['c2','Guiverre tiene una obra suya. Comparte la escena con Seliera: una tiene su gratitud y la otra su admiración.','L/N'],['c3','Bezryl le pide ayuda con el discurso y la crónica de la manifestación.','L'],['c3','Con Seliera en la Fortaleza Haught: la enfermería de Yannen está donde tienen a Fadwal.','L/N'],['c4','Puede contrastar con Bezryl la técnica de la trampa de Seliera.','N'],['c4','Cett la trata de colega de las letras.','L']],'Vínculo con Enge: 4, la primera de la banda. Con Yakza: el mismo verdugo, Vadilek; las dos reconocen su retrato en C7. Con Seliera: guarda rencor a los obligadores por su familia y por Terris; fricción en escena, sin forzarla. En el cap. 3, Bezryl (amiga de Cerwyl) y Cynwise (amiga de Yakza) compiten por Construcciones Kandor.'],
@@ -248,7 +260,9 @@ const N=[
 ['tri','Tristin','aplacador traidor',1500,335,'hia'],
 ['cad','Cadme','intermediaria',260,490,'libro'],
 ['eng','Enge','Engeanthe Elariel',800,490,'libro'],
-['nob','Noble','aplacador',130,670,'pj'],
+['abu','Abuelo Buvidas','fundador, asesinado',440,490,'nos'],
+['kil','Killick Buvidas','padre de Greux',622,490,'nos'],
+['nob','Greux','Noble, aplacador',130,670,'pj'],
 ['con','Handal','Convicto',380,670,'pj'],
 ['vet','Veterano','nacido de la bruma',630,670,'pj'],
 ['cer','Cerwyl','Cronista',880,670,'pj'],
@@ -297,6 +311,7 @@ const E=[
 ['duv','atm','regalo para Delina','nos'],['cem','atm','lo quiere','hia',-60,0,.3],['con','atm','Hathsin','nos',0,0,.25],['vet','atm','puede quemarlo','nos',0,0,.25],
 ['duv','pst','le manda latón','nos',-60,0,.6],['sel','duv','firmó sus sótanos','nos',160,0,.82],['sel','kan','listado: túneles','nos',-160,0,.6],['nob','gui','de la corte','nos'],['sel','gui','le debe un favor','nos',-260,0,.82],
 ['cem','tri','lo compra','hia'],['tri','jan','los traiciona','hia',-40],['cad','jan','amigas','hia',230,0,.85],
+['nob','sil','sus primos; lo odian','nos',-60,0,.5],['nob','abu','su abuelo','nos'],['nob','kil','su padre','nos'],['sil','abu','lo vendieron','nos'],['vad','abu','lo mató con un clavo','nos',0,1,.55],['duv','abu','lleva su cinc','nos',0,1,.5],['nob','sel','la mina y el derrumbe','nos',260,0,.75],['sil','cyn','su comedor la atrapó','libro',0,0,.8],
 ['eng','nob','vínculo 1','pj'],['eng','con','vínculo 2','pj'],['eng','yak','vínculo 3','pj'],
 ['eng','cer','vínculo 4','pj'],['eng','vet','vínculo 5','pj'],['eng','sel','vínculo 6','pj']];
 

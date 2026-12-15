@@ -9,6 +9,7 @@
     { slug: 'seliera', nombre: 'Seliera', legado: 'Funcionaria, brumosa de oro' },
     { slug: 'cerwyl', nombre: 'Cerwyl', legado: 'Cronista, guardadora' },
     { slug: 'handal', nombre: 'Handal', legado: 'Convicto, guardador' },
+    { slug: 'greux', nombre: 'Greux', legado: 'Noble, aplacador' },
   ];
   const RAIZ = 'trasfondos/js/';
   const esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, (c) => '&#' + c.charCodeAt(0) + ';');
@@ -214,7 +215,7 @@
     }
     raiz.innerHTML = `<section class="tf"><div class="tf-pg tf-indice"><p class="tf-sup">El legado de los nacidos de la bruma · Era 1</p><h1 class="tf-h1">Trasfondos de los PJs</h1>
       <p class="muted">Una hoja por PJ. El enlace del jugador muestra solo su historia; tú, en Modo DJ, ves además las notas del DJ.
-      Faltan el Noble y el Veterano, que aún no tienen backstory cerrado.</p>
+      Falta el Veterano, que aún no tiene backstory cerrado.</p>
       <div class="grid">${PJS.map((p) => `<a class="card" href="#/trasfondos/${p.slug}"><b>${esc(p.nombre)}</b><span>${esc(p.legado)}</span></a>`).join('')}</div>
       <p class="hint">Para compartir: abre una hoja y pulsa «Copiar enlace del jugador». Para revisar lo que ve el jugador, usa «Vista del jugador».</p></div></section>`;
   }

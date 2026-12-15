@@ -1,0 +1,72 @@
+/* Hoja de jugador de Greux Buvidas (sin destripes). Fuente: Backstory - Noble aplacador.md */
+(window.TF_PJS = window.TF_PJS || {}).greux = {
+  nombre: 'Greux',
+  apodo: 'el Noble',
+  legado: 'El Noble',
+  color: '#c0913f',
+  etiquetas: ['Casa Buvidas', 'Bastardo reconocido', 'Brumoso aplacador', 'Bastón de duelo del abuelo'],
+  cita: 'El abuelo quería llegar arriba con buenas artes. Tú todavía puedes.',
+  resumen: [
+    'Bastardo reconocido de la casa Buvidas, la Gran Casa más nueva y combativa. Tu padre es Killick, hijo del fundador.',
+    'Tu abuelo fundó la casa con buenas artes. Murió de forma poco clara, después de que los Elariel le apretaran con un préstamo abusivo.',
+    'Rompiste a fuerza de palizas de tu propio padre. Eres aplacador, y tu familia te usaba para amansar skaa y nobles.',
+    'Te mandaron a aplacar a unos mineros skaa para que siguieran trabajando. Hubo un derrumbe y murieron todos. Te echaron en silencio.',
+    'Cadme te llevó hasta Enge. En la barcaza pones lo que nadie más sabe: cómo moverse en bailes y salones.',
+  ],
+  rasgos: ['Sabes moverte en un salón', 'Le sostienes la mirada a esa gente', 'Arrastras vergüenza', 'Fondo más honesto que tu familia', 'Nunca has aplacado a nadie de la banda', 'Te niegas a tocar la admiración'],
+  poderes: [
+    { metal: 'Latón', arte: 'Alomancia', que: 'Al quemarlo aplacas emociones: calmas la ira de una multitud, la desconfianza de un guardia o el miedo de un aliado. El afectado cree que el cambio ha salido de él. Lo más fácil para ti es apagar la ira.', ojo: 'si lo haces mal, el otro nota que alguien le toca las emociones. Fuera de la corte, la gente desconfía de quien lo hace.' },
+  ],
+  notaPoderes: 'Hay una emoción que te niegas a tocar: la admiración. El humo de cobre de Enge oculta tu latón a los demás alomantes.',
+  objetos: [
+    ['Bastón de duelo del abuelo.', 'Con una letra de hierro del alfabeto de Scadrial engarzada que representa a los Buvidas. Lo que él quería que fuera la familia.'],
+    ['La chaqueta de la mina.', 'La llevabas el día del derrumbe. Enge te la remendó hace poco.'],
+    ['Modales de salón.', 'Costumbres, tratos y protocolo de bailes: tu aportación cuando la banda se hace pasar por nobles.'],
+  ],
+  completo: ['El bastardo de los Buvidas', 'El abuelo', 'Tu latón', 'La mina', 'La mina', 'Enge y la barcaza'],
+  enlaces: { poderes: 'Tu latón', ficha: 'Para la ficha' },
+  historia: [
+    ['Nacimiento', 'El bastardo', 'Naces bastardo de Killick Buvidas, hijo del fundador de la casa. Te reconocen, pero nunca eres del todo uno de ellos.'],
+    ['Infancia', 'El abuelo', 'Tu abuelo fundó la casa y puso los fondos para que tuviera poder y negocios, con buenas artes. Para ti es la parte honrada de la familia.'],
+    ['Juventud', 'Las palizas', 'Tu padre te pega hasta que rompes: eres aplacador. La familia te usa para amansar a los skaa y a los nobles con los que cierra tratos turbios.'],
+    ['El final del abuelo', 'El préstamo', 'Los Elariel le exigen unos intereses abusivos por un préstamo de dudosa necesidad. Te peleas con Shan Elariel por eso. El abuelo muere y su muerte no se aclara. Tus primos se quedan el poder.'],
+    ['La caída', 'La mina', 'Te mandan a aplacar a unos mineros skaa para que sigan trabajando. Anastas Elariel te acompaña. Hay un derrumbe y mueren todos. Te echan en silencio y te llevas el bastón del abuelo.'],
+    ['Ahora', 'Enge y la barcaza', 'Cadme intercede por ti ante Enge, que odia a los nobles y aun así te acepta. Hace poco te remendó la chaqueta del día de la mina.'],
+  ],
+  gente: [
+    { id: 'killick', nombre: 'Killick Buvidas', quien: 'tu padre', tipo: 'familia', para: 'Hijo del fundador. Te reconoció y te pegaba hasta que rompiste.', ahora: 'Te echa de menos.' },
+    { id: 'abuelo', nombre: 'El abuelo', quien: 'fundador de la casa Buvidas', tipo: 'familia', ini: 'A', para: 'Quería llegar a lo más alto de la nobleza con buenas artes. Te queda su bastón de duelo.', ahora: 'Muerto. Nunca se aclaró cómo.' },
+    { id: 'mellizos', nombre: 'Silia y Caridus Buvidas', quien: 'tus primos, mellizos', tipo: 'rival', para: 'Se quedaron el poder de la casa. Te odian.', ahora: 'La casa se adaptó al Colapso: te los puedes encontrar en cualquier baile.' },
+    { id: 'delina', nombre: 'Delina Tekiel', quien: 'amiga de tu familia', tipo: 'pasado', para: 'Imponente, directa, colérica y competitiva, con una cicatriz de duelo en la mejilla. De niño la admirabas. Cuando te expulsaron te hizo sentir que habías deshonrado la memoria de tu abuelo.', sabe: 'lo de tu caída.' },
+    { id: 'anastas', nombre: 'Anastas Elariel', quien: 'amigo de la infancia', tipo: 'perdido', para: 'Poeta sensible al que su familia trata como secundario. Compañeros de travesuras: compartíais secretos y castigos. Su familia también tiene negocios turbios.', sabe: 'lo de la mina: estaba contigo.', ahora: 'No os despedisteis.' },
+    { id: 'duvall', nombre: 'Duvall Haught', quien: 'noble, lanzamonedas', tipo: 'contacto', para: 'Culto y brillante en los debates; cree que los nobles nacieron para gobernar. Lo conociste en un baile. Pensaba que tenías que haber heredado tú y que no supiste aprovechar el momento.', ahora: 'Presume de su hospital de caridad en Luthadel.' },
+    { id: 'shan', nombre: 'Shan Elariel', quien: 'noble de tu generación', tipo: 'rival', para: 'Te peleaste con ella por los intereses que le exigían a tu abuelo.' },
+    { id: 'enge', nombre: 'Enge', quien: 'jefa de la banda, ahumadora', tipo: 'banda', para: 'Detesta a los nobles y aun así te aceptó porque Cadme intercedió. Te remendó la chaqueta de la mina.', sabe: 'que eres un Buvidas. Nada de tu caída.' },
+    { id: 'cadme', nombre: 'Cadme', quien: 'intermediaria de Enge', tipo: 'banda', para: 'La conocías de la corte, donde se mueve como pez en el agua. Te puso en contacto con Enge.' },
+  ],
+  secretos: [
+    ['Eres un Buvidas.', ['Tu familia', 'La corte', 'Cadme', 'Enge'], 'El resto de la banda no lo sabe.'],
+    ['Lo que pasó en la mina.', ['Tu familia', 'Anastas'], 'Enge no lo sabe.'],
+    ['Lo que hacías con tu latón.', ['Tu familia', 'Quienes cerraban tratos con ella']],
+  ],
+  pendiente: [
+    'Quién es tu madre.',
+    'Propósito, obstáculo y metas: revisa la propuesta de la ficha con el DJ.',
+  ],
+  ficha: {
+    proposito: 'Demostrar que un noble puede ganarse su lugar con buenas artes, como quería tu abuelo (propuesta).',
+    obstaculo: 'La vergüenza por la mina: ante un problema, tu primer impulso sigue siendo aplacar, no enfrentarte (propuesta).',
+    metas: [
+      'Averiguar cómo murió tu abuelo.',
+      'Que alguien recuerde los nombres de los mineros.',
+      'Plantar cara a Silia y Caridus con el bastón del abuelo.',
+    ],
+    datos: [
+      ['Legado', 'El Noble'],
+      ['Poder', 'Brumoso aplacador (alomancia de latón)'],
+      ['Casa', 'Buvidas, bastardo reconocido'],
+      ['Objeto', 'Bastón de duelo del abuelo'],
+    ],
+    enge: ['1', 'Enge te ayudó hace poco a coser, remendar o reparar algo importante para ti. ¿Qué era?', 'La chaqueta que llevabas el día de la mina.'],
+  },
+};
