@@ -28,7 +28,7 @@ El poder tiene un precio. El estaño te aviva los recuerdos de la guerra. Y teme
 
 ## La aldea
 
-Tu oficial ordenó masacrar una aldea skaa. **Renn** y tú os negasteis. Renn murió a tu lado durante la matanza.
+Al mando de la campaña iba un joven noble que hacía de oficial. Recuerdas su cara, pero nunca supiste su nombre. Ordenó masacrar una aldea skaa. **Renn** y tú os negasteis. Renn murió a tu lado durante la matanza.
 
 El oficial mandó enterrar a los muertos en una fosa, y a vosotros dos con ellos. Bajo la tierra, herido, rompiste: el peltre te dio fuerzas para salir arañando. Renn no salió. Por eso te pesan las heridas que no sientes.
 
@@ -36,7 +36,7 @@ Te dieron por muerto. Fue antes de la caída del lord Legislador, así que fuist
 
 Te llevaste **el cuchillo de Renn**, el recuerdo de una promesa. Hay algo que no volverás a hacer nunca: matar inocentes por órdenes ajenas.
 
-El oficial que dio la orden sigue vivo. Hoy sirve a una casa noble, y es quien te busca.
+El oficial que dio la orden sigue vivo. Ha vuelto con los suyos, una casa noble, y es quien te busca.
 
 ## La gente que te conoce
 
@@ -70,7 +70,7 @@ Una vez Enge abandonó un cargamento que era gran parte de sus ahorros para que 
 
 ## Pendiente
 
-- El nombre del oficial: búscalo en el [generador de nombres](https://ismarofer.github.io/ars-arcanum/#/nombres) (cultura «Dominios Interiores»).
+- Nada por ahora.
 
 ---
 
