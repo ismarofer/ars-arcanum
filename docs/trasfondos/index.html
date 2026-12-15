@@ -2,18 +2,15 @@
 <html lang="es">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex">
-  <title>Trasfondo · Legado, Era 1</title>
-  <link rel="icon" type="image/svg+xml" href="../img/mistborn.svg">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/trasfondos.css">
+  <title>Trasfondos · Legado, Era 1</title>
+  <script>
+    // Las hojas viven ahora dentro de Ars Arcanum (#/trasfondos/<pj>). Este fichero solo redirige los enlaces antiguos (?pj=...).
+    (function () {
+      var sp = new URLSearchParams(location.search), pj = sp.get('pj'), q = sp.has('dj') ? '?dj=' + sp.get('dj') : '';
+      location.replace('../' + q + '#/trasfondos' + (pj ? '/' + encodeURIComponent(pj) : ''));
+    })();
+  </script>
 </head>
-<body>
-  <div id="barra" class="barra"></div>
-  <main id="hoja" class="hoja"><p class="cargando">Cargando…</p></main>
-  <noscript><p style="padding:1rem">Esta página necesita JavaScript.</p></noscript>
-  <script src="js/vista.js"></script>
-</body>
+<body><p><a href="../#/trasfondos">Ir a los trasfondos</a></p></body>
 </html>

@@ -1,5 +1,5 @@
 /* Hoja de jugador de Handal (sin destripes). Fuente: Backstory - Convicto feruquimista.md */
-window.TF_PJ = {
+(window.TF_PJS = window.TF_PJS || {}).handal = {
   nombre: 'Handal',
   apodo: 'el Convicto',
   legado: 'El Convicto',
@@ -25,6 +25,8 @@ window.TF_PJ = {
     ['Un anillo de oro bajo la piel.', 'Te lo cosió Roben para fingir tu muerte. Qué fue de él está por decidir.'],
     ['Porte de mayordomo.', 'Con él pasas controles y tratas con nobles y guardias.'],
   ],
+  completo: ["El criado perfecto", "El criado perfecto", "El criado perfecto", "El robo que no cometiste", "Los Pozos de Hathsin", "Tu muerte", "Tu muerte", "Enge y la barcaza"],
+  enlaces: {"poderes": "Tu feruquimia", "ficha": "Para la ficha"},
   historia: [
     ['Infancia', 'El programa de mayordomos', 'Naces dentro del programa de mayordomos del Ministerio. Llevas el pendiente de cobre de los aprendices.'],
     ['Infancia', 'Pyndal', 'Un día «olvidas» de golpe la lista de la plata y al rato la recuerdas perfecta. Pyndal, un mayordomo veterano y guardador en secreto, lo nota. Te enseña a esconderlo y te forma como guardador.'],

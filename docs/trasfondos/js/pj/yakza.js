@@ -1,5 +1,5 @@
 /* Hoja de jugador de Yakza (sin destripes). Fuente: Backstory - Pilluelo ojo de estaño.md */
-window.TF_PJ = {
+(window.TF_PJS = window.TF_PJS || {}).yakza = {
   nombre: 'Yakza',
   apodo: 'la Pilluela',
   legado: 'La Pilluela',
@@ -24,6 +24,8 @@ window.TF_PJ = {
     ['Ballesta.', 'Tienes puntería, y con un solo ojo: el de la mirilla.'],
     ['Piedras raras.', 'Lo que dejabas a cambio al principio. Cada una vale según lo rara o lo difícil de conseguir que fue.'],
   ],
+  completo: ["La plantación", "El Perro y su cría", "El día que murió Kizo", "Luthadel y el intercambio", "Cynwise", "Grix", "Enge y la pelea", "La barcaza y la ballesta"],
+  enlaces: {"poderes": "Grix", "ficha": "Para la ficha", "rasgos": "Cómo eres"},
   historia: [
     ['Infancia', 'La plantación', 'Naciste en la plantación de lord Haltier Habren, a las afueras de Luthadel. Te crio Kizo, tu padre, solo: no conociste a tu madre. Kizo era representante skaa y arrancó al señor mejoras para los suyos.'],
     ['14 años', 'El Perro y su cría', 'Cuando se empezó a hablar de revolución, Kizo avisaba a los guardias de las reuniones. La plantación os dio la espalda y tú empezaste a espiar los secretos que te ocultaban. Durante años fuisteis los ojos y los oídos del señor.'],

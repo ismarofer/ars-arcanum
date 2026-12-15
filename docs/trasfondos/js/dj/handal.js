@@ -1,5 +1,5 @@
 /* Notas del DJ para la hoja de Handal. CONTIENE DESTRIPES. Fuente: SOLO DJ - Huecos y conexiones del Convicto.md (decisiones del 14 dic. 2026) */
-window.TF_DJ = {
+(window.TF_DJS = window.TF_DJS || {}).handal = {
   verdades: [
     'Idren Seeris era de la Élite Dorada y ya está muerto: se sacrificó para potenciar un clavo antes del cap. 1. Su busto está en C6 y su cadáver en el Crisol. Handal cree que Idren vive y podría enterarse de que él sigue vivo.',
     'Murn es hemalurgo: ayudó a Vadilek a crear el Clavo y está en su laboratorio del Crisol (C8) en el cap. 1. Anotó lo de «recordar demasiado bien» porque apunta a un feruquimista, y los feruquimistas sirven para la hemalurgia. Si lo reconoce, el muerto de Hathsin queda al descubierto.',

@@ -1,5 +1,5 @@
 /* Notas del DJ para la hoja de Seliera. CONTIENE DESTRIPES. Fuente: Notas del DJ - Funcionario obligador brumoso de oro.md y SOLO DJ - Huecos y conexiones del Convicto.md */
-window.TF_DJ = {
+(window.TF_DJS = window.TF_DJS || {}).seliera = {
   verdades: [
     'Su padre es lord Haltier Habren, el mismo que el de Yakza: son medio hermanas. La madre era noble, así que solo era un escándalo, y Habren entregó a la niña al convento. Nació unos cuatro años antes que Yakza.',
     'Tevidian sabía de quién era hija (aceptó la entrega) y la quería cerca también para tener a Habren en deuda.',
