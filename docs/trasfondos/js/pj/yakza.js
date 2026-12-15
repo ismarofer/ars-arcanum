@@ -1,5 +1,5 @@
 /* Hoja de jugador de Yakza (sin destripes). Fuente: Backstory - Pilluelo ojo de estaño.md */
-window.TF_PJ = {
+(window.TF_PJS = window.TF_PJS || {}).yakza = {
   nombre: 'Yakza',
   apodo: 'la Pilluela',
   legado: 'La Pilluela',

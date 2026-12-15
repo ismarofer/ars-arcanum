@@ -1,5 +1,5 @@
 /* Notas del DJ para la hoja de Yakza. CONTIENE DESTRIPES. Fuente: Notas del DJ - Pilluelo ojo de estaño.md */
-window.TF_DJ = {
+(window.TF_DJS = window.TF_DJS || {}).yakza = {
   verdades: [
     'Kizo no era su padre biológico. Lord Haltier Habren dejó embarazada a una skaa y la mató; Kizo sacó a la niña del vientre (seis meses). Habren lo chantajeó: chivatazos a cambio de no entregar a la niña a la Inquisición. Kizo era leal a Yakza, no al señor.',
     'Seliera es su medio hermana (hija de Habren con una noble). El hijo de Habren que murió en el golpe de Cynwise era medio hermano de las dos.',

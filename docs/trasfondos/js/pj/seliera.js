@@ -1,5 +1,5 @@
 /* Hoja de jugador de Seliera (sin destripes). Fuente: Backstory - Funcionario obligador brumoso de oro.md */
-window.TF_PJ = {
+(window.TF_PJS = window.TF_PJS || {}).seliera = {
   nombre: 'Seliera',
   apodo: 'la Funcionaria',
   legado: 'La Funcionaria',

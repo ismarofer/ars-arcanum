@@ -1,5 +1,5 @@
 /* Notas del DJ para la hoja de Cerwyl. CONTIENE DESTRIPES. Fuente: Notas del DJ - Cronista feruquimista.md */
-window.TF_DJ = {
+(window.TF_DJS = window.TF_DJS || {}).cerwyl = {
   verdades: [
     'El inquisidor que mató a su familia es Vadilek Elariel, tío de Enge (también mató a Kizo, el padre de Yakza). Muere en el ritual del cap. 1: es una revelación, no un enemigo recurrente. Cerwyl y Yakza reconocen su retrato en el despacho (C7).',
     'Enge muere en el cap. 1 y NeBaal la suplanta. Como Cerwyl escribe la crónica de la banda, NeBaal la leerá a escondidas para imitar a Enge: si escribió algo falso a propósito o algo que solo Enge sabía, puede atraparlo. Es la PJ más peligrosa para NeBaal.',

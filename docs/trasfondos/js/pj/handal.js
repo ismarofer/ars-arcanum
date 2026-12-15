@@ -1,5 +1,5 @@
 /* Hoja de jugador de Handal (sin destripes). Fuente: Backstory - Convicto feruquimista.md */
-window.TF_PJ = {
+(window.TF_PJS = window.TF_PJS || {}).handal = {
   nombre: 'Handal',
   apodo: 'el Convicto',
   legado: 'El Convicto',

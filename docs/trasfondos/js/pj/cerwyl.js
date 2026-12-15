@@ -1,5 +1,5 @@
 /* Hoja de jugador de Cerwyl (sin destripes). Fuente: Backstory - Cronista feruquimista.md */
-window.TF_PJ = {
+(window.TF_PJS = window.TF_PJS || {}).cerwyl = {
   nombre: 'Cerwyl',
   apodo: 'la Cronista',
   legado: 'La Cronista',
