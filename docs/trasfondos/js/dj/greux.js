@@ -1,0 +1,66 @@
+/* Notas del DJ para la hoja de Greux. CONTIENE DESTRIPES. Fuente: SOLO DJ - Huecos y conexiones del Noble.md (decisiones del 15 dic. 2026) */
+(window.TF_DJS = window.TF_DJS || {}).greux = {
+  verdades: [
+    'Los Buvidas son de la Élite Dorada: Silia (brumosa de hierro) y Caridus (brumoso de acero) son pupilos de Vadilek y obedecen a Delina. Sus bustos están en C6 (cap. 1).',
+    'Al abuelo lo mató la Élite con ayuda de la familia. Era un brumoso de cinc muy fuerte y se negó a entrar en la Élite; el préstamo de Shan era la presión. Los mellizos le abrieron la puerta a Vadilek, ya inquisidor, que lo mató con un clavo y se quedó su cinc. Lo cubrieron como una enfermedad.',
+    'El clavo de cinc que lleva Duvall Haught es el del abuelo: se lo implantó con lo que le enseñó Murn. Los Buvidas intentaron hundir a los Haught en su ascenso, y Duvall lo disfruta.',
+    'La mina no fue un accidente: la cerraron con la técnica de derrumbe del Ministerio que Seliera leyó en unos planos. Su latón era para que los skaa no huyeran. Con la mina quitaron de en medio al nieto que muchos veían heredero.',
+    'Killick no participó: sospecha y nunca se atrevió a preguntar. Por eso echa de menos a su hijo y no lo busca.',
+    'La Enge real se formó con Vadilek junto a los mellizos: conoce bien a esa familia. Muere en el cap. 1 y NeBaal la suplanta; NeBaal no sabe lo de la chaqueta.',
+    'El comedor social de los Buvidas en Urteau atrapaba skaa para el Crisol de Vadilek (Cynwise lo cuenta en C11).',
+  ],
+  historia: [
+    null,
+    'Era un brumoso de cinc: el reverso de Greux.',
+    null,
+    'Lo mató Vadilek con un clavo, con la complicidad de los mellizos. Su cinc está hoy en Duvall.',
+    'Derrumbe provocado con la técnica del Ministerio (la que leyó Seliera).',
+    'Vínculo 1: si «Enge» no recuerda la chaqueta, es NeBaal.',
+  ],
+  gente: {
+    killick: 'Sospecha lo del abuelo y calla. Débil: pegaba a su hijo porque la casa lo pedía.',
+    abuelo: 'Brumoso de cinc. Asesinado por Vadilek con un clavo; los mellizos lo permitieron. Su cinc lo lleva Duvall.',
+    mellizos: 'Élite Dorada. Cap. 1: Silia busca textos en C6; los dos montan el puesto de control del canal. Cap. 2: uno lo reta a un crisol (Silia pelea con bastón de duelos).',
+    delina: 'Prólogo: lo ve en la cena Haught y sonríe sin decir nada. Cap. 2: le ofrece volver; él le sostiene la mirada y ella lo rechaza en público. Cap. 4: le echa en cara fracaso y traición («tus primos sí estuvieron a la altura»).',
+    anastas: 'Prometido de Delina y enamorado de Cadme (Sarafine Casuana). Cap. 2: «Amantes bajo las brumas»; puede pedirle cuentas por no despedirse.',
+    duvall: 'Lleva el cinc del abuelo. Cap. 3: le escribe «Ven solo» y en el nido del espía puede confesárselo: «Tu abuelo no supo elegir. Tú sí puedes».',
+    shan: 'Pupila favorita de Vadilek. Murió atentando contra Elend.',
+    enge: 'Sabe que es un Buvidas, no lo de la mina. Muere en el cap. 1; desde entonces es NeBaal.',
+    cadme: 'Puede haberla visto con Anastas antes que nadie.',
+  },
+  genteOculta: [
+    { nombre: 'Vadilek Elariel', quien: 'mató al abuelo', para: 'Inquisidor y fundador de la Élite. Muere en el ritual del cap. 1.' },
+    { nombre: 'Murn', quien: 'hemalurgo', para: 'En su cuaderno (C8) hay una nota para Duvall: «cinc del viejo B., compatible». Sabe que el clavo existe, no de quién salió.' },
+    { nombre: 'Seliera', quien: 'PJ', tipo: 'contacto', para: 'Leyó los planos del derrumbe. Ella firmó y él aplacó: se culpan del mismo crimen sin saberlo.' },
+  ],
+  momentos: [
+    ['Prólogo', 'Cena Haught y puesto de las Grietas', 'Duvall lo saluda con cariño y habla demasiado bien del «viejo Buvidas». Delina sonríe sin decir nada. En la S2, Avras aplacando obreros es su espejo: lo mismo que hacía para su familia.', ''],
+    ['Cap. 1', 'C6 bustos, C8, puesto de control', 'Identifica los bustos, también los de sus primos. Nota de Murn sobre «el viejo B.». Los mellizos montan el puesto de control (insignia Buvidas).', 'Reacción de Delina cuando lo expulsaron.'],
+    ['Cap. 2', 'Baile de Fellise', 'Delina le ofrece volver y él le sostiene la mirada: rechazo público y ventaja. Crisol contra un mellizo («El abuelo eligió mal. Tú también»). Anastas y Cadme.', 'El bastón del abuelo para el duelo.'],
+    ['Cap. 3', 'Manifestación y nido del espía', 'Reconoce el tacto del cinc de su abuelo al chocar con su latón. Duvall le escribe «Ven solo» y puede confesar.', 'Qué responde a Duvall.'],
+    ['Cap. 4', 'Muelles y cripta', 'Delina le echa en cara fracaso y traición (daño doble en ambos sentidos). Reconoce el mecanismo de derrumbe en la trampa de Seliera.', 'Qué le echa en cara Delina.'],
+  ],
+  cruces: [
+    ['Seliera', 'la técnica del derrumbe de la mina, y quizá el permiso entre las obras del subsuelo de su listado. Delina y Tevidian comparten apellido.'],
+    ['Yakza', 'el comedor de los Buvidas entregó a Cynwise a Vadilek.'],
+    ['Handal', 'los dos tienen muertos en una mina. En el puesto de control del cap. 1 coinciden Hosk y los mellizos.'],
+    ['Cerwyl', 'los nombres de los mineros, que nunca apuntó nadie: puede pedirle que los escriba.'],
+  ],
+  noRevelar: [
+    'Que los mellizos y su casa son de la Élite Dorada (lo verá en los bustos).',
+    'Que el comedor de los Buvidas entrega skaa a Vadilek.',
+    'Cómo murió el abuelo y que Duvall lleva su cinc.',
+    'Que el derrumbe fue provocado.',
+    'Que Enge es una Elariel y conoce a los mellizos.',
+    'Lo del Heredero e Ismara Buvidas (Era 2).',
+  ],
+  abierto: [
+    'Su madre: puede quedarse en blanco.',
+    'Propósito, obstáculo y metas: propuestos, falta que los confirme el jugador.',
+  ],
+  anotar: [
+    'Cap. 2: si ayudó a Cadme y Anastas a fugarse; si ganó el crisol.',
+    'Cap. 3: si se reunió con Duvall y qué respondió.',
+    'Cap. 4: qué le echó en cara Delina.',
+  ],
+};
