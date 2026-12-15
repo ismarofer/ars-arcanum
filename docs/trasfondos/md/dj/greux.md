@@ -100,3 +100,15 @@ Decidido por Isma (2026-12-15):
 - Cómo murió el abuelo, quién lleva su cinc y que el derrumbe fue provocado.
 - Que Enge es una Elariel y que conoce a los mellizos de la Élite.
 - Lo del Heredero y Ismara (Era 2).
+
+---
+
+## Sus villanos: Silia y Caridus Buvidas
+
+Cada PJ tiene su propio villano (BBEG), ligado a la Élite Dorada, con peso hasta el final de la Era 1 y que puede morir a manos de los PJs. Decidido por Isma el 2026-12-15.
+
+- **Quiénes son:** sus primos, de la Élite Dorada. Le abrieron la puerta a Vadilek para matar al abuelo y se quedaron la casa (sección 3 bis).
+- **Cap. 1:** montan el puesto de control del canal. **Pueden morir ahí** (libro).
+- **Cap. 2:** uno lo reta al crisol, con el bastón del abuelo.
+- **Cap. 4:** si sobreviven, están con Delina en la mansión Seeris, ya su cuartel, o en la batalla de Luthadel. **Ahí pueden morir.**
+- **Ojo:** Duvall (cinc del abuelo) es el villano de Cerwyl. El cap. 3 es un ajuste de cuentas para los dos, pero el duelo de Greux es con sus primos.

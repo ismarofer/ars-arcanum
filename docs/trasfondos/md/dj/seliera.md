@@ -285,3 +285,16 @@ Habla antes con quien la juega sobre si acepta que lo que firmó fuera tan grave
 | Capítulo 4 | Cemira está con Habren, en Luthadel o en el campamento de Straff. Vende el registro, o lo usa contra Seliera si reconoce el sello. Habren lo confirma en la confrontación. |
 
 **Orden.** Primero Yakza descubre que Habren es su padre. Después, Seliera descubre que también es el suyo. Con dos pistas cualesquiera de la tabla deberían poder deducirlo, así que no dependas de una sola. Que las dos tengan su momento con Habren en el capítulo 4.
+
+---
+
+## Su villana: la prelan Cemira
+
+Cada PJ tiene su propio villano (BBEG), ligado a la Élite Dorada, con peso hasta el final de la Era 1 y que puede morir a manos de los PJs. Decidido por Isma el 2026-12-15.
+
+- **Quién es:** su rival del convento (sección 12). Nacida de la bruma oculta, ascendió a prelan espiando. Hoy es la buscadora de Habren, el títere de la Élite Dorada, y tiene el registro del convento que dice de quién es hija Seliera.
+- **Prólogo:** roba el atium de Duvall para Habren y llama «hermana» a Seliera. No puede morir.
+- **Cap. 2 (baile):** va con Habren y reconoce a Seliera.
+- **Cap. 3:** es quien pregunta por Yakza en Luthadel. Si la siguen, pueden acorralarla.
+- **Cap. 4:** con Habren, en Luthadel o en el campamento de Straff. Vende el registro o lo usa contra Seliera. **Ahí puede morir.**
+- **Ojo:** Habren es el villano de Yakza. Seliera tiene su momento con él, pero su duelo es con Cemira.

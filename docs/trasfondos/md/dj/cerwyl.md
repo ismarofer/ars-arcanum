@@ -213,3 +213,17 @@ Respuestas de la sesión del 3 de diciembre de 2026.
 | La relación con Enge y la banda era muy breve. | «Cómo llegaste a la banda», Cadme, encaje y preguntas de banda. |
 | Faltaba checklist para la sesión cero. | Lista de decisiones al principio. |
 
+---
+
+## Su villano: Duvall Haught
+
+Cada PJ tiene su propio villano (BBEG), ligado a la Élite Dorada, con peso hasta el final de la Era 1 y que puede morir a manos de los PJs. Decidido por Isma el 2026-12-15.
+
+- **La verdad.** Antes del Colapso, Duvall era aprendiz de Murn y de Vadilek. Murn, investigador de la Inquisición, señaló a la familia de Cerwyl (la sangre feruquimista sirve para la hemalurgia). Vadilek mató a sus padres. **Duvall se llevó vivo a su hermano**: fue su primer terrisano para experimentar. Cerwyl cree que murió, porque nunca vio el cuerpo.
+- **Prólogo (cena de los Haught).** Duvall presume de su «hospital de caridad». Ella todavía no sabe nada.
+- **Cap. 1 (C8).** En el cuaderno de Murn hay una nota: «para D.: los terrisanos de Mylwen». Primera pista.
+- **Cap. 2 (baile).** Guiverre, que trabaja para la Élite, le pasó a Duvall la crónica de Cerwyl. Duvall le pregunta por el brazalete de electro de su madre.
+- **Cap. 3.** Es el villano del capítulo en el libro. Tiene preso a Fadwal, hermano de Bezryl, y manda a la mataneblino a por Cerwyl. En la cámara secreta está también su hermano, vivo o lo que queda de él, y en la biblioteca, las mentes de metal de su familia. **Ahí puede morir.**
+- **Solape:** Duvall lleva el cinc del abuelo de Greux, así que el cap. 3 es un ajuste de cuentas de los dos. El villano de Greux siguen siendo los mellizos.
+- **No revelar:** que su hermano sigue en manos de Duvall.
+- **Hermano:** su nombre sigue pendiente con la jugadora.

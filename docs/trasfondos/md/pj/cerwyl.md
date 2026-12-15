@@ -14,7 +14,7 @@ Te formaste como guardadora, y en esa formación coincidiste con Bezryl.
 
 ## El inquisidor
 
-Un inquisidor os encontró. Mató a tus padres y a tu hermano. Desde entonces, los obligadores dejaron de ser «ni fu ni fa»: les guardas un resentimiento hondo, por lo que le hicieron a tu familia y por todo lo que representan.
+Un inquisidor os encontró. Mató a tus padres y a tu hermano. Nunca llegaste a ver el cuerpo de tu hermano. Desde entonces, los obligadores dejaron de ser «ni fu ni fa»: les guardas un resentimiento hondo, por lo que le hicieron a tu familia y por todo lo que representan.
 
 ## La ruptura con el Sínodo
 

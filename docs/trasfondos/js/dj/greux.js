@@ -1,6 +1,7 @@
 /* Notas del DJ para la hoja de Greux. CONTIENE DESTRIPES. Fuente: SOLO DJ - Huecos y conexiones del Noble.md (decisiones del 15 dic. 2026) */
 (window.TF_DJS = window.TF_DJS || {}).greux = {
   verdades: [
+    'Sus villanos son sus primos Silia y Caridus Buvidas, de la Élite Dorada. Cap. 1: montan el puesto de control del canal (pueden morir). Cap. 2: uno lo reta al crisol. Si sobreviven, en el cap. 4 están con Delina, en la mansión Seeris o en la batalla de Luthadel: ahí pueden morir.',
     'Los Buvidas son de la Élite Dorada: Silia (brumosa de hierro) y Caridus (brumoso de acero) son pupilos de Vadilek y obedecen a Delina. Sus bustos están en C6 (cap. 1).',
     'Al abuelo lo mató la Élite con ayuda de la familia. Era un brumoso de cinc muy fuerte y se negó a entrar en la Élite; el préstamo de Shan era la presión. Los mellizos le abrieron la puerta a Vadilek, ya inquisidor, que lo mató con un clavo y se quedó su cinc. Lo cubrieron como una enfermedad.',
     'El clavo de cinc que lleva Duvall Haught es el del abuelo: se lo implantó con lo que le enseñó Murn. Los Buvidas intentaron hundir a los Haught en su ascenso, y Duvall lo disfruta.',

@@ -39,7 +39,7 @@
   ],
   gente: [
     { id: 'mylwen', nombre: 'Mylwen', quien: 'tu madre, feruquimista', tipo: 'familia', para: 'Tu mentora. Te dejó el brazalete de electro.', ahora: 'Muerta a manos del inquisidor.' },
-    { id: 'hermano', nombre: 'Tu hermano', quien: 'nombre por decidir', tipo: 'familia', ini: '?', para: 'Murió con tus padres.', ahora: 'Muerto.' },
+    { id: 'hermano', nombre: 'Tu hermano', quien: 'nombre por decidir', tipo: 'familia', ini: '?', para: 'Murió con tus padres. Nunca llegaste a ver su cuerpo.', ahora: 'Muerto.' },
     { id: 'inquisidor', nombre: 'El inquisidor', quien: 'el que mató a tu familia', tipo: 'peligro', ini: '?', para: 'No sabes cómo se llama. Por él los obligadores dejaron de ser «ni fu ni fa».' },
     { id: 'bezryl', nombre: 'Bezryl', quien: 'guardadora, compañera de formación', tipo: 'aliado', para: 'La única guardadora con la que sigues en contacto. Crees que lo suyo, la arquitectura y la ingeniería, es más útil que tu folclore. Por ella sabes que tiene un hermano, Fadwal, al que se llevaron de niño para hacerlo mayordomo.', sabe: 'tu pasado y por qué te fuiste del Sínodo.' },
     { id: 'sinodo', nombre: 'El Sínodo', quien: 'los guardadores de Terris', tipo: 'pasado', ini: 'S', para: 'No hizo nada cuando mataron a tu familia. Te considera una descarriada.', sabe: 'que vives entre contrabandistas, y no le parece bien.' },
