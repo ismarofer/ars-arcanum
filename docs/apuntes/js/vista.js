@@ -10,7 +10,7 @@
   const PJS = ['nob', 'con', 'vet', 'cer', 'yak', 'sel'];
   const GR = { '': 'Todos los grupos', elite: 'Élite Dorada y aliados', prologo: 'Prólogo', banda: 'Banda y PJs', aliados: 'Aliados de Luthadel', otros: 'Nobleza y Straff' };
   const GN = {
-    elite: ['vad', 'shan', 'del', 'duv', 'murn', 'neb', 'anas', 'sil', 'gui', 'hab', 'idr', 'yes', 'cem'],
+    elite: ['vad', 'shan', 'del', 'duv', 'murn', 'neb', 'anas', 'sil', 'gui', 'hab', 'idr', 'yes', 'cem', 'trs'],
     prologo: ['duv', 'del', 'hab', 'cem', 'tri', 'pst', 'jan', 'atm', 'cad', 'eng'],
     banda: ['eng', 'cad', 'kiz', ...PJS],
     aliados: ['cyn', 'kan', 'bez', 'fad', 'yan', 'dem', 'pre', 'rog', 'tus', 'rob', 'jan'],
