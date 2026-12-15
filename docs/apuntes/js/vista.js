@@ -14,7 +14,7 @@
     prologo: ['duv', 'del', 'hab', 'cem', 'tri', 'pst', 'jan', 'atm', 'cad', 'eng'],
     banda: ['eng', 'cad', 'kiz', ...PJS],
     aliados: ['cyn', 'kan', 'bez', 'fad', 'yan', 'dem', 'pre', 'rog', 'tus', 'rob', 'jan'],
-    otros: ['gui', 'anas', 'kli', 'cet', 'zan', 'ama', 'jed', 'hil', 'sap', 'hosk', 'pyn', 'abu', 'kil'],
+    otros: ['gui', 'anas', 'kli', 'cet', 'zan', 'ama', 'jed', 'hil', 'sap', 'hosk', 'pyn', 'abu', 'kil', 'ofi', 'ren'],
   };
   const W = 176, H = 48;
   let carga = null;

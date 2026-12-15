@@ -15,7 +15,7 @@ const M=[
 ['Greux, aplacador y bastardo de Killick Buvidas, aplaca a unos mineros skaa para que sigan trabajando; Anastas lo acompaña. Un derrumbe provocado con la técnica del Ministerio los mata a todos. La familia lo echa en silencio y se lleva el bastón de duelo del abuelo.','N'],
 ['Un inquisidor, Vadilek, mata a la familia de Cerwyl en Terris. Fadwal, hermano de Bezryl, se llevan de niño para hacerlo mayordomo.','N'],
 ['Handal y Fadwal se forman juntos en el programa de mayordomos con Pyndal, guardador en secreto. Handal sirve veinte años a la casa Seeris en Fellise y les roba cosas pequeñas. Idren Seeris roba una perla de atium y lo denuncia a él; lo interroga Murn, que anota que «recuerda demasiado bien».','N'],
-['Casi un año en los Pozos de Hathsin: Handal coincide con Cadme y Preece, comparte celda con Roben y lo vigila el sargento Hosk. Finge su muerte con un anillo de oro bajo la piel, Hosk lo tira a una grieta y escapa con una geoda de atium.','N']],n:['vad','eng','neb','hab','tev','cem','kiz','kan','fad','del','idr','murn','pyn','rob','hosk','cad','pre','abu','kil','sil','shan','anas','nob']},
+['Casi un año en los Pozos de Hathsin: Handal coincide con Cadme y Preece, comparte celda con Roben y lo vigila el sargento Hosk. Finge su muerte con un anillo de oro bajo la piel, Hosk lo tira a una grieta y escapa con una geoda de atium.','N']],n:['vad','eng','neb','hab','tev','cem','kiz','kan','fad','del','idr','murn','pyn','rob','hosk','cad','pre','abu','kil','sil','shan','anas','nob','ofi','ren','jed','sap']},
 {id:'col',t:'El Colapso',d:'1023 IF',p:'Luthadel',s:[
 ['Muere el lord Legislador y triunfa la rebelión skaa. Vadilek aprovecha el caos para hacerse con textos hemalúrgicos.','L'],
 ['Vadilek mata a Kizo; Yakza, con veintiún años, le dispara un virote. Enge sabía que disparaba a su tío.','N'],
@@ -48,7 +48,7 @@ const M=[
 ['En el baile: Kliss, Habren rondando a Delina, Triss y Yestal. Se anuncia el compromiso de Delina con Anastas, que ama a Cadme. Guiverre decide si traiciona a la Élite.','L'],
 ['Habren y Yakza se reconocen; Kliss propone el rumor de la hija skaa de Habren. Cemira acompaña a Habren y reconoce a Seliera.','N'],
 ['El baile es en territorio Seeris: Handal, al que todos creen muerto, entre los criados de la casa a la que sirvió.','N'],
-['Delina llega con veinte mataneblinos: huida por el laberinto de setos y persecución en carruaje. Straff Venture empieza el asedio de Luthadel.','L']],n:['cad','gui','anas','del','kli','hab','cem','yes','sap']},
+['Delina llega con veinte mataneblinos: huida por el laberinto de setos y persecución en carruaje. Straff Venture empieza el asedio de Luthadel.','L']],n:['cad','gui','anas','del','kli','hab','cem','yes','sap','ofi']},
 {id:'c3',t:'Cap. 3: Multitud y élite',d:'otoño de 1024 IF',p:'Luthadel asediada',s:[
 ['Cett se une al asedio y Brisa vuelve. Huelga en Construcciones Kandor: Bezryl media y Cynwise organiza a los obreros. Incendio del almacén.','L'],
 ['Investigación: los accidentes los provoca Duvall, que enciende a los obreros con cinc y secuestra brumosos desde la enfermería Haught. Intento de secuestro, manifestación y asalto a la fortaleza Haught, donde está Fadwal.','L'],
@@ -64,7 +64,7 @@ const M=[
 {id:'e2',t:'Era 2',d:'unos 300 años después',p:'Elendel',s:[
 ['NeBaal pasa tres siglos preso en una urna plateada. La Élite Dorada sobrevive como la Orden de los Mil Ojos; el Trío Dorado busca el Mapa Dorado. Los Guardianes nacen de los aliados de la Era 1.','L']],n:['neb']}
 ];
-const PJ={nob:'Greux',con:'Handal',vet:'Veterano',cer:'Cerwyl',yak:'Yakza',sel:'Seliera'};
+const PJ={nob:'Greux',con:'Handal',vet:'Varek',cer:'Cerwyl',yak:'Yakza',sel:'Seliera'};
 const L={urt:'Urteau',can:'Canal',lut:'Luthadel',gri:'Las Grietas',hau:'Fortaleza Haught',kan:'Construcciones Kandor',asa:'Asamblea',fel:'Fellise',has:'Fortaleza Hasting',ven:'Campamento Venture',tre:'Tresting',min:'Ministerio'};
 // [id,nombre,rol,grupo,lugares,fuente,interpretar,[[momento,texto,fuente]...],{pj:texto}]
 const P=[
@@ -185,8 +185,8 @@ const P=[
 ['pyn','Pyndal','mayordomo veterano, guardador del Sínodo','Otros',['lut'],'N','Crio y formó a Handal y a Fadwal. No sabe que Handal se fugó ni que robaba.',[
 ['pas','Descubre que Handal es feruquimista y le enseña a ocultarlo. Nunca creyó la acusación.','N']],{con:'su mentor; su única defensa en el Sínodo'}],
 ['tus','Tuss, Aime y Pella','refugiados de Urteau','Aliados',['urt','lut'],'L','',[
-['c1','Presos en el Crisol. Tuss reconoce al Veterano.','L'],
-['c4','Ayudan a construir la cripta si los realojaron.','L']],{vet:'Tuss lo idolatra'}],
+['c1','Presos en el Crisol. Tuss reconoce a Varek, «el Lobo de Ceniza», por el apodo y la capa gris, y grita pidiendo ayuda: atrae a la bestia.','L/N'],
+['c4','Ayudan a construir la cripta si los realojaron.','L']],{vet:'Tuss lo idolatra: lo conoce de los relatos de veteranos'}],
 ['kan','Kandor','dueño de Construcciones Kandor','Aliados',['kan','lut'],'L','Desdeñoso, astuto, tenaz. Bastón de caoba, ropa ostentosa.',[
 ['pas','Trabajó en los túneles del Ministerio y escapó.','L'],
 ['c3','Huelga, accidentes y la oferta: los túneles a cambio de resolver la crisis.','L'],
@@ -203,16 +203,18 @@ const P=[
 ['c3','Extorsionado por Duvall. Pide a Seliera que sea mecenas de la enfermería.','L']],{sel:'la conoce del Ministerio'}],
 ['dem','Demoux','capitán de la guardia','Aliados',['lut'],'L','Prudente, devoto, formal. Predica sobre el Superviviente.',[
 ['c3','Media en la negociación de Kandor.','L'],
-['c4','Aporta trabajadores de la Iglesia.','L']],{vet:'lo admira'}],
+['c4','Aporta trabajadores de la Iglesia.','L']],{vet:'lo conoció en Luthadel protegiendo civiles de saqueadores sin cobrar; ve en él a un hombre que volvió de la muerte'}],
 ['pre','Preece','obrera rebelde','Aliados',['kan'],'L','',[['pas','En Hathsin, Handal memoriza un mensaje para su hermano y se lo entrega al salir.','N'],['c3','Entre los rebeldes encendidos del almacén. Su hermano murió en el accidente de Kandor del día antes, provocado por Duvall.','L/N']],{con:'le llevó el mensaje a su hermano; no le cae del todo bien'}],
 ['rog','Rogier','padre de un obrero muerto','Aliados',['kan'],'L','',[['c3','Su hijo nunca volvió de la enfermería Haught.','L']],{}],
 ['cet','Ashweather Cett','señor de la guerra','Nobleza',['has'],'L','Arrogante, táctico, desagradable. No puede andar. Fue poeta.',[
 ['c3','Se une al asedio.','L'],['c4','Ocupa la fortaleza Hasting y busca apoyos para ser rey.','L']],{cer:'la trata de colega'}],
 ['zan','Zane','nacido de la bruma de Straff','Otros',['ven'],'L','Hijo ilegítimo de Straff.',[['c4','En el campamento Venture; puede unirse a la pelea.','L']],{}],
 ['ama','Amaranta','herbolaria de Straff','Otros',['ven'],'L','Trabaja en secreto contra él.',[['c4','Su consejo dobla el botín del robo.','L']],{}],
-['jed','Jedd','soldado de Straff','Otros',['ven'],'L','',[['c4','Antiguo camarada del Veterano. Se conoce del cuartel con Hosk.','L/N']],{vet:'le salvó la vida'}],
+['jed','Jedd','soldado de Straff','Otros',['ven'],'L','',[['pas','Defiende Urteau con Varek, que lo saca herido de debajo de un koloss.','N'],['c1','Hosk cuenta en el puesto de control que Jedd siempre habla de un cabo muerto.','N'],['c4','Antiguo camarada de Varek, lo cree muerto. Se conoce del cuartel con Hosk.','L/N']],{vet:'le salvó la vida en Urteau; lo cree muerto'}],
 ['hil','Abuela Hilde','controla un pasadizo','Otros',['lut'],'L','',[['c4','Cobra 20 arquillas por salir de la ciudad.','L']],{}],
-['sap','Saphee','antigua recluta','Otros',['lut','fel'],'L','',[['c2','Quiere que el Veterano sirva a los Seeris.','L']],{vet:'lo idolatra'}],
+['sap','Saphee','antigua recluta','Otros',['lut','fel'],'L','',[['pas','Recluta de Varek: él volvió a por ella herida y le enseñó a sobrevivir.','N'],['c2','Lo creía muerto. Quiere que sirva a los Seeris, a las órdenes del capitán que ordenó la matanza, sin saberlo. Si se desilusiona, la recluta la Élite y se lo cuenta al capitán.','L/N']],{vet:'lo idolatra; lo creía muerto'}],
+['ofi','El oficial de la matanza','capitán de la guardia Seeris','Otros',['fel','lut'],'N','Nombre por elegir con el jugador. Se cree un héroe: el parte lo cuenta así. Sabe o sospecha que Varek quemaba metales.',[['pas','Ordena masacrar una aldea skaa en una campaña de supresión. Renn y Varek se niegan; los entierra con la aldea. El parte da a Varek por muerto y a él por héroe.','N'],['ano','Entra al servicio de la casa Seeris como capitán de la guardia. Pudo vender a la Élite que había un nacido de la bruma skaa.','N'],['c2','Capitán de la guardia que Saphee le ofrece a Varek en el baile de Fellise.','N'],['c4','Sigue en la mansión Seeris, ya cuartel de Delina. Varek decide qué hacer con él.','N']],{vet:'ordenó la matanza; lo busca',sel:'su nombre está en el parte que pasó por los obligadores'}],
+['ren','Renn','compañero de Varek, muerto','Otros',[],'N','',[['pas','Único que sabía que Varek era nacido de la bruma. Se negó a la matanza y murió a su lado. Varek guarda su cuchillo.','N']],{vet:'murió a su lado; lleva su cuchillo',cer:'puede escribir su nombre en la crónica'}],
 ['tev','Tevidian Tekiel','sumo prelado','Ministerio',['min'],'N','',[
 ['pas','Mentor de Seliera; ordenó la matanza que ella vio. Sabía de quién era hija.','N'],
 ['col','Destituido por tener hijos con una skaa.','N']],{sel:'mentor; obligador desdeñoso del cap. 1'}],
@@ -231,7 +233,7 @@ const P=[
 const PJH={
 nob:['Greux Buvidas (Noble)',[['pas','Bastardo de Killick Buvidas. Su padre le pega hasta que rompe: aplacador. Su familia lo usa para amansar skaa y nobles.','N'],['pas','Vadilek mata a su abuelo con la complicidad de sus primos; Greux no lo sabe.','N'],['pas','La mina: aplaca a unos mineros y un derrumbe provocado los mata. Lo echan en silencio.','N'],['ano','Cadme intercede ante Enge, que lo acepta y le remienda la chaqueta de la mina.','N'],['pro','Duvall y Delina en la cena Haught; Avras en el puesto es su espejo.','N'],['c1','Identifica los bustos, también los de sus primos; nota de Murn sobre «el viejo B.»; los mellizos en el puesto de control.','L/N'],['c2','Delina le ofrece volver y él le sostiene la mirada; crisol contra un mellizo; Anastas y Cadme.','L/N'],['c3','Reconoce el cinc de su abuelo en la manifestación. Duvall le escribe «Ven solo» y puede confesar.','L/N'],['c4','Delina le echa en cara fracaso y traición; reconoce el derrumbe en la trampa de Seliera.','L/N']],'Vínculo con Enge: 1 (la chaqueta). Enge sabe que es un Buvidas, no lo de la mina. Con Seliera: la técnica de derrumbe que ella leyó mató a sus mineros. Con Yakza: el comedor Buvidas entregó a Cynwise. Con Handal: los dos tienen muertos en una mina; Hosk y los mellizos en el puesto de control. Con Cerwyl: los nombres de los mineros. Pendiente: su madre; propósito y metas propuestos.'],
 con:['Handal (Convicto)',[['pas','Mayordomo de la casa Seeris, formado por Pyndal junto a Fadwal. Idren lo inculpa del robo de una perla de atium y Murn lo interroga.','N'],['pas','Casi un año en los Pozos de Hathsin con Cadme, Preece, Roben y el sargento Hosk. Finge su muerte y escapa con una geoda de atium.','L/N'],['col','Recupera sus brazaletes de hierro y acero de la mansión Seeris.','N'],['ano','Cadme lo mete en la banda; le roba una caja a Enge y ella se ríe.','N'],['c1','Hosk en el puesto de control; Roben en la celda de C11; el busto de Idren en C6; Murn puede reconocerlo.','L/N'],['c2','Cadme le avisa de los informadores de Vadilek. El baile es en territorio Seeris.','L/N'],['c3','Puede calmar a Preece, cuyo hermano murió en el accidente de Kandor. Reconoce a Fadwal.','L/N'],['c4','Deja su V rota en la cripta; Hosk puede reaparecer con Jedd.','L/N']],'Vínculo con Enge: 2. Guardador (hierro y acero) que oculta su feruquimia a la banda; Cerwyl puede reconocer sus brazaletes. Con Seliera: el expediente Seeris que hizo desaparecer contenía la verdad del robo, y su sello en el traslado de Murn trajo a Roben al Crisol. Con el Veterano: Saphee quiere llevarlo con los Seeris, Roben comparte celda con Tuss y Hosk conoce a Jedd. Con Yakza: Roben pudo oír la historia de Cynwise. Pendiente: la geoda, el anillo de oro, propósito y metas.'],
-vet:['Veterano (nacido de la bruma)',[['c1','Tuss lo reconoce como héroe en el Crisol.','L'],['c2','Saphee quiere llevarlo con los Seeris.','L'],['c3','Demoux lo admira.','L'],['c4','Le salvó la vida a Jedd, ahora soldado de Straff.','L'],['pro','Puede quemar el atium del prólogo.','N']],'Vínculo con Enge: 5. Sin backstory aún.'],
+vet:['Varek (Veterano)',[['pas','Skaa mestizo de padre noble desconocido, reclutado a la fuerza. Cabo de exploradores en las campañas de supresión. En la defensa de Urteau saca a Jedd de debajo de un koloss: «el Lobo de Ceniza».','N'],['pas','Su oficial ordena masacrar una aldea skaa. Varek y Renn se niegan; Renn muere. Los entierran en la fosa con la aldea: Varek rompe bajo tierra (nacido de la bruma) y sale arañando. Lo dan por muerto.','N'],['ano','Escolta suministros en Luthadel y protege a unos civiles de los saqueadores sin aceptar recompensa: así lo conoce Demoux. Se une a la banda escoltando un cargamento de Enge.','N'],['pro','Explorador del empeño con estaño. Un guardia de las Grietas reconoce al Lobo de Ceniza; Cemira puede notar sus pulsos. Puede quemar el atium.','N'],['c1','Tuss lo reconoce a gritos en el Crisol (apodo y capa gris) y atrae a la bestia. En el puesto de control, Hosk cuenta que Jedd habla de un cabo muerto.','L/N'],['c2','Saphee, que lo creía muerto, quiere llevarlo a la guardia de los Seeris, cuyo capitán es el oficial de la matanza.','L/N'],['c3','Demoux lo admira: un hombre que volvió de la muerte, como el Superviviente.','L/N'],['c4','Le salvó la vida a Jedd, ahora soldado de Straff. Decide qué hacer con el oficial.','L/N']],'Vínculo con Enge: 5, Enge abandonó un cargamento con gran parte de sus ahorros para que no lo capturasen. Peltre + estaño. Lleva el cuchillo de Renn. Meta: descubrir qué fue del oficial. Cruces: Seliera puede darle el nombre del oficial (el parte pasó por los obligadores); Cerwyl escribe la versión verdadera y el nombre de Renn; Greux carga con skaa enterrados como él; Handal conoce la casa Seeris y lo enlaza Hosk; Yakza comparte la celda del Crisol (Cynwise y Tuss).'],
 cer:['Cerwyl (Cronista)',[['pas','Vadilek mató a su familia en Terris.','N'],['c1','La tinta de Vadilek; reconoce su retrato.','L/N'],['c2','Guiverre tiene una obra suya. Comparte la escena con Seliera: una tiene su gratitud y la otra su admiración.','L/N'],['c3','Bezryl le pide ayuda con el discurso y la crónica de la manifestación.','L'],['c3','Con Seliera en la Fortaleza Haught: la enfermería de Yannen está donde tienen a Fadwal.','L/N'],['c4','Puede contrastar con Bezryl la técnica de la trampa de Seliera.','N'],['c4','Cett la trata de colega de las letras.','L']],'Vínculo con Enge: 4, la primera de la banda. Con Yakza: el mismo verdugo, Vadilek; las dos reconocen su retrato en C7. Con Seliera: guarda rencor a los obligadores por su familia y por Terris; fricción en escena, sin forzarla. En el cap. 3, Bezryl (amiga de Cerwyl) y Cynwise (amiga de Yakza) compiten por Construcciones Kandor.'],
 yak:['Yakza (Pilluela)',[['pas','Hija secreta de Habren; Kizo la sacó del vientre de su madre muerta y la crio.','N'],['col','Vadilek mata a Kizo y ella le dispara un virote.','N'],['c1','Cynwise, su vieja amiga, está presa en el Crisol.','L'],['c2','Kliss le propone un rumor: la hija skaa de Habren. Habren la reconoce.','L/N'],['c3','Kandor quiere ser su mentor; Cemira pregunta por ella.','L/N'],['c4','Confrontación con Habren.','N']],'Vínculo con Enge: 3. Medio hermana de Seliera. Con Cerwyl: Vadilek también mató a la familia de ella; las dos reconocen su retrato en C7.'],
 sel:['Seliera (Funcionaria)',[['pas','Hija secreta de Habren, criada en el convento. Mentor: Tevidian Tekiel; rival: Cemira. Firmó el listado.','N'],['col','Huye con el anillo de sellos.','N'],['pro','Cemira la llama «hermana» y le ofrece pasarse a su bando.','N'],['c1','Murn le pide ayuda para entregarse.','L'],['c2','Tapa un escándalo en el baile; Cemira la reconoce.','L/N'],['c3','Yannen le pide ser mecenas de la enfermería.','L'],['c4','La técnica de la trampa; confrontación con Habren.','L/N']],'Vínculo con Enge: 6. Cerwyl, guardadora, recela de los obligadores. Su listado: túneles (Kandor), presos a Urteau (Vadilek), sótanos Haught (Duvall), expediente Seeris (Guiverre), censo de Habren (Yakza).']};
@@ -264,7 +266,7 @@ const N=[
 ['kil','Killick Buvidas','padre de Greux',622,490,'nos'],
 ['nob','Greux','Noble, aplacador',130,670,'pj'],
 ['con','Handal','Convicto',380,670,'pj'],
-['vet','Veterano','nacido de la bruma',630,670,'pj'],
+['vet','Varek','Veterano, Lobo de Ceniza',630,670,'pj'],
 ['cer','Cerwyl','Cronista',880,670,'pj'],
 ['yak','Yakza','Pilluela',1150,670,'pj'],
 ['sel','Seliera','Funcionaria',1420,670,'pj'],
@@ -286,7 +288,9 @@ const N=[
 ['rob','Roben','celda C11, cap. 1',320,1000,'nos'],
 ['pyn','Pyndal','mentor, Sínodo',220,1130,'nos'],
 ['zan','Zane','Straff, cap. 4',620,1130,'libro'],
-['ama','Amaranta','Straff, cap. 4',820,1130,'libro']];
+['ama','Amaranta','Straff, cap. 4',820,1130,'libro'],
+['ofi','El oficial','capitán Seeris',420,1130,'nos'],
+['ren','Renn','muerto en la aldea',1020,1130,'nos']];
 const E=[
 ['idr','gui','su hijo','libro'],['idr','vad','se sacrifica por él','libro',0,0,.3],['yes','duv','Yestal: su hermano','libro',0,0,.3],['yes','idr','amigos','libro',-120],
 ['zan','jed','ejército de Straff','libro'],['ama','zan','Straff','libro'],['rog','kan','obrero de Kandor','libro'],['rog','yan','su hijo no volvió','libro',90,0,.3],
@@ -308,12 +312,13 @@ const E=[
 ['hab','cem','su buscadora','nos'],['tev','sel','mentor','nos',-130,0,.7],['tev','cem','espía para él','nos'],['cem','sel','rival del convento','nos',90,0,.55],
 ['vad','kiz','lo mató','nos',-330,1,.85],['vad','yak','ella le disparó','nos',-160,1,.84],['vad','cer','mató a su familia','nos',-40,1,.6],
 ['cer','yak','mismo verdugo: Vadilek','nos',75,0,.5],['cer','sel','recela de los obligadores','nos',165,0,.5],
-['duv','atm','regalo para Delina','nos'],['cem','atm','lo quiere','hia',-60,0,.3],['con','atm','Hathsin','nos',0,0,.25],['vet','atm','puede quemarlo','nos',0,0,.25],
+['duv','atm','regalo para Delina','nos'],['cem','atm','lo quiere','hia',-60,0,.3],['con','atm','Hathsin','nos',0,0,.25],['vet','atm','puede quemarlo','nos',0,0,.7],
 ['duv','pst','le manda latón','nos',-60,0,.6],['sel','duv','firmó sus sótanos','nos',160,0,.82],['sel','kan','listado: túneles','nos',-160,0,.6],['nob','gui','de la corte','nos'],['sel','gui','le debe un favor','nos',-260,0,.82],
 ['cem','tri','lo compra','hia'],['tri','jan','los traiciona','hia',-40],['cad','jan','amigas','hia',230,0,.85],
 ['nob','sil','sus primos; lo odian','nos',-60,0,.5],['nob','abu','su abuelo','nos'],['nob','kil','su padre','nos'],['sil','abu','lo vendieron','nos'],['vad','abu','lo mató con un clavo','nos',0,1,.55],['duv','abu','lleva su cinc','nos',0,1,.5],['nob','sel','la mina y el derrumbe','nos',260,0,.75],['sil','cyn','su comedor la atrapó','libro',0,0,.8],
 ['eng','nob','vínculo 1','pj'],['eng','con','vínculo 2','pj'],['eng','yak','vínculo 3','pj'],
-['eng','cer','vínculo 4','pj'],['eng','vet','vínculo 5','pj'],['eng','sel','vínculo 6','pj']];
+['eng','cer','vínculo 4','pj'],['eng','vet','vínculo 5','pj'],
+['ofi','vet','ordenó la matanza','nos',0,0,.4],['ofi','ren','lo mató','nos',120,0,.5],['vet','ren','murió a su lado','nos',0,0,.6],['ofi','sap','su capitán (cap. 2)','nos',-40,0,.5],['ofi','gui','capitán de su guardia','nos',-200,0,.5],['vet','sel','el parte de la aldea','nos',150,0,.35],['vet','cer','escribe la verdad','nos',80,0,.5],['vet','nob','la fosa y la mina','nos',150,0,.5],['hosk','jed','amigos de cuartel','nos',60,0,.5],['eng','sel','vínculo 6','pj']];
 
 return { M, PJ, L, P, PJH, EX, N, E };
 })();
