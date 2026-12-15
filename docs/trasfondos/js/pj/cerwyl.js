@@ -25,6 +25,8 @@
     ['Cuaderno de crónicas.', 'Todavía sin título. Cada letra tiene que estar bien hecha.'],
     ['La crónica de la banda.', 'Si te pasara algo, se la dejarías a Enge con el compromiso de publicarla.'],
   ],
+  completo: ["La aldea", "La aldea", "La aldea", "El inquisidor", "La ruptura con el Sínodo", "Las crónicas", "La banda", "La banda"],
+  enlaces: {"poderes": "Tus mentes de metal", "ficha": "Pendiente"},
   historia: [
     ['Infancia', 'La aldea', 'Una familia del montón del interior de Terris: nadie contaba historias sobre vosotros. Los obligadores eran una autoridad más, ni buena ni mala. Estaban ahí, como la ceniza.'],
     ['Infancia', 'El secreto de tu madre', 'Mylwen era feruquimista. En cuanto notó que tú también lo eras te explicó qué significaba y cómo ocultarlo. Lo primero que guardaste fue la historia de tu familia: relatos, nombres, lo que se contaba junto al fuego.'],

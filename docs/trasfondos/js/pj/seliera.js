@@ -24,6 +24,8 @@
     ['Tatuajes de obligadora rasa.', 'Ya no llevas la túnica gris, pero los tatuajes se ven.'],
     ['«El deber del testigo».', 'La obra que estás escribiendo: quien ve una injusticia está obligado a actuar, y quien firma responde de lo que firma.'],
   ],
+  completo: ["Una hija que nadie reclamó", "Una hija que nadie reclamó", "El día que rompiste", "El día que rompiste", "Diez años en Ortodoxia", "La huida", "La huida", "Enge y la barcaza", "Enge y la barcaza"],
+  enlaces: {"poderes": "El día que rompiste", "ficha": "Para la ficha", "bloque": "El listado"},
   historia: [
     ['Nacimiento', 'Una hija que nadie reclamó', 'Tu familia te abandona y creces en el convento de Erudean, en el norte del Dominio Central. Te llamas Seliera, sin apellido.'],
     ['Convento', 'Tevidian y Cemira', 'Tu mentor es el sumo prelado, Tevidian Tekiel: severo, condescendiente y, contigo, extrañamente paciente. Eso te cuesta una rival, Cemira, criada en el mismo convento.'],

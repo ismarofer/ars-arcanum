@@ -16,7 +16,11 @@
   const txt = (s) => esc(s).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/\*(.+?)\*/g, '<i>$1</i>');
   const lista = (a, cls) => a && a.length ? `<ul${cls ? ` class="tf-${cls}"` : ''}>${a.map((x) => `<li>${txt(x)}</li>`).join('')}</ul>` : '';
   const esDJ = () => !!(window.CosmereApp && window.CosmereApp.DJ);
-  const cargados = {};
+  const cargados = {}, textos = {};
+  function texto(ruta) {
+    if (textos[ruta] !== undefined) return Promise.resolve();
+    return fetch('trasfondos/md/' + ruta + '.md').then((r) => (r.ok ? r.text() : '')).catch(() => '').then((t) => { textos[ruta] = t; });
+  }
   let raiz = null, slug = '', vista = 'dj';
 
   function cargar(src) {
@@ -32,6 +36,71 @@
   const iniciales = (n) => n.replace(/^(lord|lady|sargento|prelan|la|el|los|las)\s+/i, '').split(/\s+/).slice(0, 2).map((w) => w[0]).join('').toUpperCase();
   const dj = (titulo, cuerpo) => `<aside class="tf-dj"><div class="tf-dj-et">Solo DJ${titulo ? ' · ' + esc(titulo) : ''}</div>${cuerpo}</aside>`;
 
+  // Enlaces del resumen al texto completo
+  const slugT = (t) => String(t).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+  const ir = (id, texto) => `<button type="button" class="tf-ir" data-ir="${esc(id)}">${esc(texto || 'Leer completo')} ›</button>`;
+  const irC = (titulo, texto) => (titulo ? ir('c-' + slugT(titulo), texto) : '');
+
+  // Markdown mínimo para los textos completos: encabezados, párrafos, listas, tablas, citas, separadores y énfasis
+  function linea(t) {
+    return esc(t).replace(/`([^`]+)`/g, '<code>$1</code>').replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/(^|[^*\w])\*([^*\s][^*]*?)\*(?!\w)/g, '$1<i>$2</i>');
+  }
+  function md(texto, pref, saltar) {
+    const L = texto.replace(/\r/g, '').split('\n');
+    let h = '', i = 0, omitir = false;
+    const toc = [];
+    // Fuera el título y la nota sobre el propio documento (todo lo anterior al primer ## )
+    while (i < L.length && !/^##\s/.test(L[i])) i++;
+    while (i < L.length) {
+      const l = L[i];
+      let m;
+      if ((m = l.match(/^(#{2,4})\s+(.*)$/))) {
+        const n = m[1].length, t = m[2].trim();
+        if (n === 2) omitir = !!(saltar && saltar.test(t));
+        if (!omitir) {
+          const id = pref + slugT(t);
+          if (n === 2) toc.push([id, t]);
+          h += `<h${n + 1} id="${id}" class="tf-mdh">${linea(t)}</h${n + 1}>`;
+        }
+        i++; continue;
+      }
+      if (omitir) { i++; continue; }
+      if (/^\s*$/.test(l)) { i++; continue; }
+      if (/^---+\s*$/.test(l)) { h += '<hr>'; i++; continue; }
+      if (/^\|/.test(l)) {
+        const filas = [];
+        while (i < L.length && /^\|/.test(L[i])) { filas.push(L[i]); i++; }
+        const celdas = (f) => f.replace(/^\||\|\s*$/g, '').split('|').map((c) => c.trim());
+        const cab = celdas(filas[0]), cuerpo = filas.slice(2).map(celdas);
+        h += `<div class="tf-tabla"><table><thead><tr>${cab.map((c) => `<th>${linea(c)}</th>`).join('')}</tr></thead><tbody>${cuerpo.map((r) => `<tr>${r.map((c) => `<td>${linea(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+        continue;
+      }
+      if (/^>\s?/.test(l)) {
+        const q = [];
+        while (i < L.length && /^>\s?/.test(L[i])) { q.push(L[i].replace(/^>\s?/, '')); i++; }
+        h += `<blockquote>${linea(q.join(' '))}</blockquote>`;
+        continue;
+      }
+      if (/^\s*([-*]|\d+\.)\s+/.test(l)) {
+        const ord = /^\s*\d+\./.test(l);
+        const items = [];
+        while (i < L.length && /^\s*([-*]|\d+\.)\s+/.test(L[i])) {
+          const sub = /^\s{2,}/.test(L[i]), t = L[i].replace(/^\s*([-*]|\d+\.)\s+/, '');
+          if (sub && items.length) items[items.length - 1].sub.push(t); else items.push({ t, sub: [] });
+          i++;
+          while (i < L.length && /^\s{2,}\S/.test(L[i]) && !/^\s*([-*]|\d+\.)\s+/.test(L[i])) { items[items.length - 1].t += ' ' + L[i].trim(); i++; }
+        }
+        const tag = ord ? 'ol' : 'ul';
+        h += `<${tag}>${items.map((it) => `<li>${linea(it.t)}${it.sub.length ? `<ul>${it.sub.map((x) => `<li>${linea(x)}</li>`).join('')}</ul>` : ''}</li>`).join('')}</${tag}>`;
+        continue;
+      }
+      const p = [];
+      while (i < L.length && !/^\s*$/.test(L[i]) && !/^(#{2,4}\s|\||>|---|\s*([-*]|\d+\.)\s)/.test(L[i])) { p.push(L[i].trim()); i++; }
+      if (p.length) h += `<p>${linea(p.join(' '))}</p>`; else i++;
+    }
+    return { html: h, toc };
+  }
+
   function portada(P, D) {
     return `<section class="tf-pg tf-portada">
       <header class="tf-cab" style="--metal:${P.color}">
@@ -46,13 +115,13 @@
       ${P.cita ? `<blockquote class="tf-cita">${txt(P.cita)}</blockquote>` : ''}
       <div class="tf-dos">
         <div>
-          <h2>En treinta segundos</h2>
+          <h2>En treinta segundos ${ir('tf-completo', 'Historia completa')}</h2>
           ${lista(P.resumen, 'resumen')}
-          <h3>Cómo eres</h3>
+          <h3>Cómo eres ${P.enlaces && P.enlaces.rasgos ? irC(P.enlaces.rasgos) : ''}</h3>
           <div class="tf-rasgos">${P.rasgos.map((r) => `<span>${esc(r)}</span>`).join('')}</div>
         </div>
         <div>
-          <h2>Tus poderes</h2>
+          <h2>Tus poderes ${P.enlaces && P.enlaces.poderes ? irC(P.enlaces.poderes) : ''}</h2>
           ${P.poderes.map((p) => `<div class="tf-poder" style="--metal:${p.color || P.color}">
             <div class="tf-poder-cab"><span class="tf-metal" aria-hidden="true"></span><b>${esc(p.metal)}</b><small>${esc(p.arte)}</small></div>
             <p>${txt(p.que)}</p>${p.ojo ? `<p class="tf-ojo">${txt(p.ojo)}</p>` : ''}</div>`).join('')}
@@ -70,9 +139,9 @@
       <h2 class="tf-sec">Tu historia</h2>
       <ol class="tf-linea">${P.historia.map((h, i) => `<li>
         <div class="tf-cuando">${esc(h[0])}</div>
-        <div class="tf-paso"><h3>${esc(h[1])}</h3><p>${txt(h[2])}</p>
+        <div class="tf-paso"><h3>${esc(h[1])} ${P.completo ? irC(P.completo[i]) : ''}</h3><p>${txt(h[2])}</p>
         ${D && D.historia && D.historia[i] ? `<p class="tf-dj-linea"><span>DJ</span>${txt(D.historia[i])}</p>` : ''}</div></li>`).join('')}</ol>
-      ${P.bloques ? P.bloques.map((b) => `<div class="tf-bloque"><h3>${esc(b.titulo)}</h3>${b.intro ? `<p>${txt(b.intro)}</p>` : ''}
+      ${P.bloques ? P.bloques.map((b) => `<div class="tf-bloque"><h3>${esc(b.titulo)} ${P.enlaces && P.enlaces.bloque ? irC(P.enlaces.bloque) : ''}</h3>${b.intro ? `<p>${txt(b.intro)}</p>` : ''}
         <ol class="tf-papeles">${b.items.map((x, i) => `<li><span class="tf-n">${i + 1}</span><div><b>${esc(x[0])}</b> ${txt(x[1])}
         ${D && D.bloques && D.bloques[i] ? `<p class="tf-dj-linea"><span>DJ</span>${txt(D.bloques[i])}</p>` : ''}</div></li>`).join('')}</ol></div>`).join('') : ''}
     </section>`;
@@ -97,6 +166,7 @@
       <p class="tf-intro">Las personas que importan en tu historia, qué son para ti y qué saben de ti.</p>
       <div class="tf-red">${P.gente.map((c) => persona(c, D)).join('')}</div>
       ${extra ? dj('Gente que no conoce o no sabe que importa', `<div class="tf-red">${extra}</div>`) : ''}
+      ${secretos(P)}
     </section>`;
   }
 
@@ -106,42 +176,9 @@
         <div class="tf-s-si">${s[1].map((x) => `<span>${esc(x)}</span>`).join('') || '<em>nadie</em>'}</div>
         ${s[2] ? `<p class="tf-s-no">${txt(s[2])}</p>` : ''}</div>`).join('')}</div>`;
 
-  function empezar(P) {
-    const F = P.ficha;
-    const metas = F.metas && F.metas.length ? lista(F.metas) : `<p class="tf-vacio">${txt(F.metasVacio || 'Por decidir con el DJ.')}</p>`;
-    return `<section class="tf-pg">
-      <h2 class="tf-sec">Para empezar</h2>
-      <div class="tf-tres">
-        <div class="tf-caja"><h3>Propósito</h3><p>${txt(F.proposito || 'Por decidir con el DJ.')}</p></div>
-        <div class="tf-caja"><h3>Obstáculo</h3><p>${txt(F.obstaculo || 'Por decidir con el DJ.')}</p></div>
-        <div class="tf-caja"><h3>Metas</h3>${metas}</div>
-      </div>
-      ${F.propuestas ? `<p class="tf-nota">${txt(F.propuestas)}</p>` : ''}
-      <div class="tf-dos">
-        <div>
-          <h3>Para la ficha</h3>
-          <dl class="tf-datos">${F.datos.map((d) => `<dt>${esc(d[0])}</dt><dd>${txt(d[1])}</dd>`).join('')}</dl>
-          <h3>Tu vínculo con Enge</h3>
-          <div class="tf-enge"><span class="tf-num">${esc(F.enge[0])}</span><div><p class="tf-q">${txt(F.enge[1])}</p><p>${txt(F.enge[2])}</p></div></div>
-        </div>
-        <div>
-          <h3>Lo que queda por decidir</h3>
-          <ul class="tf-check">${P.pendiente.map((x) => `<li>${txt(x)}</li>`).join('')}</ul>
-          <h3>Crea tu ficha</h3>
-          <ol class="tf-pasos">
-            <li>Abre el asistente de Ars Arcanum: <a href="#/personajes/nuevo">Personajes, nuevo personaje</a>.</li>
-            <li>Copia de esta hoja el propósito, el obstáculo, las metas y lo que hay en «Para la ficha».</li>
-            <li>Lo que siga en blanco (talento, pericias, equipo) lo cerramos juntos antes de la primera sesión.</li>
-          </ol>
-        </div>
-      </div>
-      ${secretos(P)}
-    </section>`;
-  }
-
   function soloDJ(D) {
     return `<section class="tf-pg tf-dj-pg">
-      <h2 class="tf-sec">Notas del DJ</h2>
+      <h2 class="tf-sec">Notas del DJ ${ir('tf-completo-dj', 'Notas completas')}</h2>
       <div class="tf-dj-et tf-grande">Solo DJ · contiene destripes</div>
       <h3>Momentos de legado y ganchos por capítulo</h3>
       <table class="tf-caps"><thead><tr><th>Cuándo</th><th>Escena</th><th>Qué pasa</th><th>Qué tener preparado</th></tr></thead>
@@ -182,17 +219,42 @@
       <p class="hint">Para compartir: abre una hoja y pulsa «Copiar enlace del jugador». Para revisar lo que ve el jugador, usa «Vista del jugador».</p></div></section>`;
   }
 
+  const SALTAR_DJ = /revisión de la hoja|de la versión anterior/i;
+  function completo(P, D) {
+    const mj = textos['pj/' + slug], mdj = D ? textos['dj/' + slug] : null;
+    const J = mj ? md(mj, 'c-', null) : null, K = mdj ? md(mdj, 'cd-', SALTAR_DJ) : null;
+    let h = '';
+    if (J) h += `<section class="tf-pg tf-texto" id="tf-completo"><p class="tf-sup">Texto completo</p><h2 class="tf-sec">La historia de ${esc(P.nombre)}</h2>
+      <nav class="tf-toc" aria-label="Apartados">${J.toc.map((t) => ir(t[0], t[1])).join('')}</nav>${J.html}</section>`;
+    if (K) h += `<section class="tf-pg tf-texto tf-dj-pg" id="tf-completo-dj"><p class="tf-sup">Texto completo · solo DJ</p><h2 class="tf-sec">Notas del DJ de ${esc(P.nombre)}</h2>
+      <nav class="tf-toc" aria-label="Apartados">${K.toc.map((t) => ir(t[0], t[1])).join('')}</nav>${K.html}</section>`;
+    return { h, J, K };
+  }
+
+  function indiceHoja(P, D, C) {
+    const r = [['tf-s-portada', 'Quién eres'], ['tf-s-historia', 'Tu historia'], ['tf-s-gente', 'Tu gente']];
+    if (D) r.push(['tf-s-dj', 'Notas del DJ']);
+    return `<nav class="tf-nav" aria-label="Índice de la hoja"><div><b>Vistazo rápido</b>${r.map((x) => ir(x[0], x[1]).replace(' ›', '')).join('')}</div>
+      ${C.J ? `<div><b>Texto completo</b>${C.J.toc.map((t) => ir(t[0], t[1]).replace(' ›', '')).join('')}</div>` : ''}
+      ${C.K ? `<div class="tf-nav-dj"><b>Notas completas del DJ</b>${ir('tf-completo-dj', 'Ir al principio').replace(' ›', '')}</div>` : ''}</nav>`;
+  }
+
   function pintar() {
     const P = window.TF_PJS[slug], DJD = window.TF_DJS && window.TF_DJS[slug];
     const D = esDJ() && vista === 'dj' && DJD ? DJD : null;
     document.title = P.nombre + ' · Trasfondo · Legado, Era 1';
-    raiz.innerHTML = barra(P) + `<section class="tf${D ? ' tf-mododj' : ''}">` + portada(P, D) + historia(P, D) + gente(P, D) + empezar(P) + (D ? soloDJ(D) : '') + '</section>';
+    const C = completo(P, D);
+    const marca = (html, id) => html.replace('<section class="tf-pg', `<section id="${id}" class="tf-pg`);
+    raiz.innerHTML = barra(P) + `<section class="tf${D ? ' tf-mododj' : ''}">` + indiceHoja(P, D, C)
+      + marca(portada(P, D), 'tf-s-portada') + marca(historia(P, D), 'tf-s-historia') + marca(gente(P, D), 'tf-s-gente')
+      + (D ? marca(soloDJ(D), 'tf-s-dj') : '') + C.h + '</section>';
   }
 
   function clic(e) {
     const b = e.target.closest('button');
     if (!b || !raiz || !raiz.contains(b)) return;
-    if (b.dataset.v) { vista = b.dataset.v; pintar(); }
+    if (b.dataset.ir) { const t = document.getElementById(b.dataset.ir); if (t) t.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+    else if (b.dataset.v) { vista = b.dataset.v; pintar(); }
     else if (b.dataset.imprimir !== undefined) window.print();
     else if (b.dataset.copiar) {
       const u = b.dataset.copiar, ok = () => { b.textContent = 'Enlace copiado'; setTimeout(() => { b.textContent = 'Copiar enlace del jugador'; }, 1800); };
@@ -210,7 +272,7 @@
     el.innerHTML = '<p class="muted">Cargando…</p>';
     const pedido = slug;
     cargar(RAIZ + 'pj/' + slug + '.js')
-      .then(() => (esDJ() ? cargar(RAIZ + 'dj/' + slug + '.js').catch(() => {}) : null))
+      .then(() => Promise.all([texto('pj/' + slug), esDJ() ? cargar(RAIZ + 'dj/' + slug + '.js').catch(() => {}) : null, esDJ() ? texto('dj/' + slug) : null]))
       .then(() => { if (raiz === el && slug === pedido) pintar(); })
       .catch(() => { el.innerHTML = '<p class="empty">No se ha podido cargar la hoja.</p>'; });
   };
