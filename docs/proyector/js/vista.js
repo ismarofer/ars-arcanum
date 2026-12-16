@@ -21,13 +21,25 @@
   <section id="lista" aria-label="Biblioteca">
     <div id="drop">Suelta aquí imágenes o audio<br><small>o haz clic para elegirlas</small></div>
     <input type="file" id="fImg" accept="image/*" multiple hidden>
-    <ul id="escenas"></ul>
+    <div class="fila acc"><button id="bCarp" title="Crear una carpeta para agrupar escenas">+ Carpeta</button></div>
+    <div id="escenas"></div>
+    <div class="mut ayudaLista">Arrastra las escenas para ordenarlas o llevarlas a otra carpeta. Arrastra el nombre de una carpeta para moverla.</div>
   </section>
-  <section id="centro"><canvas id="prev"></canvas></section>
+  <section id="centro"><canvas id="prev"></canvas>
+    <div id="bib" class="ventana" hidden role="dialog" aria-label="Biblioteca de música">
+      <div class="vcab"><strong>Biblioteca de música</strong> <span id="bibN" class="mut"></span><span class="sp"></span><button id="bibX" title="Cerrar (Esc)">✕</button></div>
+      <div class="mut" id="bibEsc"></div>
+      <div class="fila"><input id="bibF" placeholder="Buscar…"><button id="mAdd">+ Añadir pistas</button><button id="bibAZ" title="Ordenar la biblioteca alfabéticamente">A→Z</button></div>
+      <input type="file" id="fAud" accept="audio/*" multiple hidden>
+      <ul id="bibL" class="lpistas"></ul>
+      <div class="mut">Arrastra para ordenar la biblioteca. «+» añade la pista al final de la escena; «✓» la quita.</div>
+    </div>
+  </section>
   <section id="panel" aria-label="Controles">
     <fieldset><legend>Escena</legend>
       <input id="nombre" placeholder="Nombre">
       <label>Tipo <select id="tipo"><option value="mapa">Mapa (con niebla)</option><option value="imagen">Imagen</option></select></label>
+      <label>Carpeta <select id="carp"></select></label>
       <label>Transición <select id="trans"><option value="corte">Corte</option><option value="fundido">Fundido por negro</option></select></label>
       <div class="fila"><button id="bProy" class="prim">Proyectar</button><button id="bBorrar">Borrar</button></div>
       <div id="infoProy" class="mut"></div>
@@ -69,11 +81,10 @@
       <label>Volumen <input type="range" id="mVol" min="0" max="100" value="80"></label>
       <label>Fundido (s) <input type="number" id="mFade" min="0.5" max="15" step="0.5" value="3"></label>
       <label>Velocidad pista (%) <input type="range" id="mVel" min="50" max="150" step="1" value="100"> <output id="mVelN">100</output></label>
-      <div class="mut">Pistas de esta escena (marca las que suenan):</div>
-      <ul id="pistas"></ul>
+      <div class="mut">Música de esta escena (arrastra para ordenar):</div>
+      <ul id="pistas" class="lpistas"></ul>
       <label><input type="checkbox" id="mAleat"> Orden aleatorio</label>
-      <div class="fila"><button id="mEsc">▶ Lista de la escena</button><button id="mAdd">+ Añadir pistas</button></div>
-      <input type="file" id="fAud" accept="audio/*" multiple hidden>
+      <div class="fila"><button id="mEsc">▶ Lista de la escena</button><button id="mBib">♫ Biblioteca</button></div>
     </fieldset>
     <fieldset><legend>Vista y escala</legend>
       <label>Zoom <input type="range" id="zoom" min="-300" max="300" value="0"></label>

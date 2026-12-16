@@ -15,13 +15,6 @@
 #pyr #panel { border-left: 1px solid #333; }
 #pyr #drop { border: 2px dashed #555; border-radius: 6px; padding: 14px 6px; text-align: center; cursor: pointer; color: #999; }
 #pyr #drop.over { border-color: #e07a3c; color: #fff; }
-#pyr #escenas { list-style: none; margin: 8px 0 0; padding: 0; }
-#pyr #escenas li { display: flex; gap: 6px; align-items: center; padding: 4px; border-radius: 4px; cursor: pointer; border: 1px solid transparent; }
-#pyr #escenas li:hover { background: #26262d; }
-#pyr #escenas li.act { border-color: #6a8ee0; background: #262a3a; }
-#pyr #escenas li.proy::after { content: "▶"; color: #4c4; margin-left: auto; }
-#pyr #escenas img { width: 48px; height: 36px; object-fit: cover; border-radius: 3px; background: #000; }
-#pyr #escenas span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 #pyr #centro { position: relative; min-width: 0; background: #0c0c0e; }
 #pyr #prev { position: absolute; inset: 0; width: 100%; height: 100%; }
 #pyr fieldset { min-width: 0; border: 1px solid #333; border-radius: 6px; margin: 0 0 8px; padding: 6px 8px; display: flex; flex-direction: column; gap: 5px; }
@@ -64,3 +57,52 @@
 #pyr header .grupo { display: inline-flex; align-items: center; gap: 3px; margin-left: 4px; }
 #pyr header .grupo button { font-size: 15px; padding: 1px 8px; }
 #pyr header #rotN { min-width: 34px; text-align: center; color: #9ab; }
+
+/* carpetas de escenas y orden por arrastre */
+#pyr .acc { margin-top: 8px; }
+#pyr #escenas { margin-top: 6px; }
+#pyr .grupoEsc { margin-bottom: 4px; }
+#pyr .grupoEsc .cab { display: flex; align-items: center; gap: 4px; padding: 3px 4px; border-radius: 4px; background: #24242b; color: #9ab; cursor: pointer; border: 1px solid transparent; user-select: none; }
+#pyr .grupoEsc .cab .nm { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-weight: 600; }
+#pyr .grupoEsc .cab small { color: #777; }
+#pyr .grupoEsc .cab button { padding: 0 5px; font-size: 11px; opacity: .55; }
+#pyr .grupoEsc .cab:hover button { opacity: 1; }
+#pyr .grupoEsc .cab.sobre { border-color: #e07a3c; background: #3a2a20; }
+#pyr .grupoEsc.cerr ul.lst { display: none; }
+#pyr ul.lst { list-style: none; margin: 2px 0 0; padding: 0 0 0 6px; min-height: 8px; }
+#pyr ul.lst li { display: flex; gap: 6px; align-items: center; padding: 4px; border-radius: 4px; cursor: pointer; border: 1px solid transparent; }
+#pyr ul.lst li.vacia { cursor: default; font-size: 11px; padding: 3px 4px; }
+#pyr ul.lst li:hover { background: #26262d; }
+#pyr ul.lst li.act { border-color: #6a8ee0; background: #262a3a; }
+#pyr ul.lst li.proy::after { content: "▶"; color: #4c4; margin-left: auto; }
+#pyr ul.lst img { width: 48px; height: 36px; object-fit: cover; border-radius: 3px; background: #000; flex: none; }
+#pyr ul.lst span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+#pyr .ayudaLista { margin-top: 8px; font-size: 11px; }
+#pyr .arrastrando { opacity: .4; }
+#pyr .antes { box-shadow: inset 0 2px 0 #e07a3c; }
+#pyr .despues { box-shadow: inset 0 -2px 0 #e07a3c; }
+#pyr .lpistas li[draggable=true] { cursor: grab; }
+#pyr .asa { color: #666; cursor: grab; flex: none; font-size: 11px; }
+
+/* ventana integrada de la biblioteca de música */
+#pyr #bib { position: absolute; top: 10px; right: 10px; bottom: 10px; width: min(380px, calc(100% - 20px)); display: flex; flex-direction: column; gap: 6px; padding: 8px; background: #1f1f26; border: 1px solid #484a55; border-radius: 8px; box-shadow: 0 8px 30px rgba(0,0,0,.6); z-index: 5; }
+#pyr #bib[hidden] { display: none; }
+#pyr #bib .vcab { display: flex; align-items: center; gap: 6px; }
+#pyr #bib .vcab .sp { flex: 1; }
+#pyr #bib .fila input { flex: 1; min-width: 0; }
+#pyr #bib .fila button { flex: none; }
+#pyr #bibL { list-style: none; margin: 0; padding: 0; flex: 1; overflow-y: auto; border-top: 1px solid #333; padding-top: 4px; }
+#pyr #bibL li { display: flex; gap: 4px; align-items: center; padding: 2px; border-radius: 3px; }
+#pyr #bibL li:hover { background: #2a2a33; }
+#pyr #bibL li span:not(.asa) { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+#pyr #bibL li.enEsc span:not(.asa) { color: #cdd8f0; }
+#pyr #bibL li.suena span:not(.asa) { color: #6c6; font-weight: 600; }
+#pyr #bibL button { padding: 0 6px; }
+#pyr #bibL button.tg { min-width: 26px; }
+#pyr #bibL li.enEsc button.tg { background: #2a4a7a; border-color: #4a6ea8; color: #fff; }
+#pyr #pistas { max-height: 220px; }
+@media (max-width: 900px) { #pyr #bib { position: fixed; top: 60px; } }
+#pyr #pistas li span.asa { flex: none; }
+#pyr ul.lst li span, #pyr ul.lst li.act span { color: #ddd; }
+#pyr ul.lst li.vacia { color: #777; }
+#pyr ul.lst li.act { margin-right: 0; font-weight: 400; }

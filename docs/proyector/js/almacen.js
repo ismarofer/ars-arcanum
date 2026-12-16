@@ -1,11 +1,11 @@
 // Persistencia en IndexedDB + exportar/importar .zip (zip sin compresión).
 (function (g) {
   let dbp = null;
-  const STORES = ['escenas', 'imagenes', 'nieblas', 'pistas', 'audios'];
+  const STORES = ['escenas', 'imagenes', 'nieblas', 'pistas', 'audios', 'carpetas'];
   function db() {
     if (dbp) return dbp;
     dbp = new Promise((res, rej) => {
-      const r = indexedDB.open('proyector', 2);
+      const r = indexedDB.open('proyector', 3);
       r.onupgradeneeded = () => STORES.forEach(s => { if (!r.result.objectStoreNames.contains(s)) r.result.createObjectStore(s); });
       r.onsuccess = () => res(r.result);
       r.onerror = () => rej(r.error);
