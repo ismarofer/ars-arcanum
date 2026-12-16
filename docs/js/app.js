@@ -265,7 +265,7 @@
   async function main() {
     A.DJ = initDJ();
     initAmbientacion();
-    if (A.DJ) { try { await loadScript('data/dj.js'); } catch (e) { A.DJ = false; } }
+    if (A.DJ) { try { await loadScript('data/dj.js'); await loadScript('data/dj-esperanza.js'); } catch (e) { A.DJ = false; } }
     setup();
     const ld = $('#loading'); if (ld) ld.remove();
   }

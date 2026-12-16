@@ -3,6 +3,679 @@
  "abierto": null,
  "encuentros": [
   {
+   "id": "p01vpuno",
+   "nombre": "Prólogo S1 · Despacho de Duvall [empeño superado]",
+   "jugadores": 6,
+   "nivel": 1,
+   "ajuste": 0,
+   "notas": "PRÓLOGO, SESIÓN 1, ESCENA 3 (amenaza 1,5, Fácil). Composición: 3 Guardia de casa noble.\nLos PJs ganaron el empeño de infiltración: entran antes que los guardias y estos empiezan Sorprendidos. Mapa 1 (despacho de Duvall Haught).\nEs el combate para aprender las reglas: explica turnos rápidos y lentos, rozar con concentración y la reacción de Esquivar. Cuenta las rondas (botín de la caja: 1 ronda o menos, ballesta, armadura de cuero y 100 ar; 2 rondas, ballesta y 75 ar; 3 rondas, 40 ar). Tras 3 rondas los guardias que queden huyen.\nCinc: cuando un guardia baje a la mitad de salud, avisa a quien tenga cinc de que se le ve el miedo; con 1 de Investidura lo enciende y el guardia huye en su turno.\n\nRango del grupo: rango 1 (nivel 1). Composición del guion del prólogo (sesiones 1 y 2), pensada para la mesa de 6; no se escala por jugadores.",
+   "combatientes": [
+    {
+     "id": "p02vfmuu",
+     "fuente": "Guardia de casa noble",
+     "nombre": "Guardia Haught 1",
+     "rol": "Secuaz",
+     "rango": 1,
+     "amenazaManual": null,
+     "salud": {
+      "act": 11,
+      "max": 11
+     },
+     "concentracion": {
+      "act": 3,
+      "max": 3
+     },
+     "investidura": {
+      "act": 0,
+      "max": 0
+     },
+     "desvio": 2,
+     "movimiento": "7,5 m",
+     "estados": [],
+     "lesiones": [],
+     "modulos": [],
+     "notas": "",
+     "saludRango": [
+      10,
+      12
+     ],
+     "atributos": {
+      "fue": 1,
+      "vel": 2,
+      "int": 0,
+      "vol": 1,
+      "dis": 2,
+      "pre": 0
+     },
+     "artesPrevios": false
+    },
+    {
+     "id": "p03b7uro",
+     "fuente": "Guardia de casa noble",
+     "nombre": "Guardia Haught 2",
+     "rol": "Secuaz",
+     "rango": 1,
+     "amenazaManual": null,
+     "salud": {
+      "act": 11,
+      "max": 11
+     },
+     "concentracion": {
+      "act": 3,
+      "max": 3
+     },
+     "investidura": {
+      "act": 0,
+      "max": 0
+     },
+     "desvio": 2,
+     "movimiento": "7,5 m",
+     "estados": [],
+     "lesiones": [],
+     "modulos": [],
+     "notas": "",
+     "saludRango": [
+      10,
+      12
+     ],
+     "atributos": {
+      "fue": 1,
+      "vel": 2,
+      "int": 0,
+      "vol": 1,
+      "dis": 2,
+      "pre": 0
+     },
+     "artesPrevios": false
+    },
+    {
+     "id": "p04guxcr",
+     "fuente": "Guardia de casa noble",
+     "nombre": "Guardia Haught 3",
+     "rol": "Secuaz",
+     "rango": 1,
+     "amenazaManual": null,
+     "salud": {
+      "act": 11,
+      "max": 11
+     },
+     "concentracion": {
+      "act": 3,
+      "max": 3
+     },
+     "investidura": {
+      "act": 0,
+      "max": 0
+     },
+     "desvio": 2,
+     "movimiento": "7,5 m",
+     "estados": [],
+     "lesiones": [],
+     "modulos": [],
+     "notas": "",
+     "saludRango": [
+      10,
+      12
+     ],
+     "atributos": {
+      "fue": 1,
+      "vel": 2,
+      "int": 0,
+      "vol": 1,
+      "dis": 2,
+      "pre": 0
+     },
+     "artesPrevios": false
+    }
+   ],
+   "historial": []
+  },
+  {
+   "id": "p05xwxn7",
+   "nombre": "Prólogo S1 · Despacho de Duvall [empeño fallido]",
+   "jugadores": 6,
+   "nivel": 1,
+   "ajuste": 0,
+   "notas": "PRÓLOGO, SESIÓN 1, ESCENA 3 (amenaza 2, Fácil). Composición: 4 Guardia de casa noble (el 4.º llega en la ronda 2).\nLos PJs perdieron el empeño: los guardias ya los esperan dentro. El refuerzo se oye venir desde el este al final de la ronda 1 y pueden atrancar la puerta (si lo hacen, quita al guardia 4). Como mucho, un guardia por PJ.\nEs el combate para aprender las reglas: explica turnos rápidos y lentos, rozar con concentración y la reacción de Esquivar. Cuenta las rondas (botín: 1 ronda o menos, ballesta, armadura de cuero y 100 ar; 2 rondas, ballesta y 75 ar; 3 rondas, 40 ar). Tras 3 rondas los guardias que queden huyen.\nCinc: cuando un guardia baje a la mitad de salud, quien tenga cinc puede encender su miedo con 1 de Investidura y el guardia huye en su turno.\n\nRango del grupo: rango 1 (nivel 1). Composición del guion del prólogo (sesiones 1 y 2), pensada para la mesa de 6; no se escala por jugadores.",
+   "combatientes": [
+    {
+     "id": "p06ld653",
+     "fuente": "Guardia de casa noble",
+     "nombre": "Guardia Haught 1",
+     "rol": "Secuaz",
+     "rango": 1,
+     "amenazaManual": null,
+     "salud": {
+      "act": 11,
+      "max": 11
+     },
+     "concentracion": {
+      "act": 3,
+      "max": 3
+     },
+     "investidura": {
+      "act": 0,
+      "max": 0
+     },
+     "desvio": 2,
+     "movimiento": "7,5 m",
+     "estados": [],
+     "lesiones": [],
+     "modulos": [],
+     "notas": "",
+     "saludRango": [
+      10,
+      12
+     ],
+     "atributos": {
+      "fue": 1,
+      "vel": 2,
+      "int": 0,
+      "vol": 1,
+      "dis": 2,
+      "pre": 0
+     },
+     "artesPrevios": false
+    },
+    {
+     "id": "p07j58vi",
+     "fuente": "Guardia de casa noble",
+     "nombre": "Guardia Haught 2",
+     "rol": "Secuaz",
+     "rango": 1,
+     "amenazaManual": null,
+     "salud": {
+      "act": 11,
+      "max": 11
+     },
+     "concentracion": {
+      "act": 3,
+      "max": 3
+     },
+     "investidura": {
+      "act": 0,
+      "max": 0
+     },
+     "desvio": 2,
+     "movimiento": "7,5 m",
+     "estados": [],
+     "lesiones": [],
+     "modulos": [],
+     "notas": "",
+     "saludRango": [
+      10,
+      12
+     ],
+     "atributos": {
+      "fue": 1,
+      "vel": 2,
+      "int": 0,
+      "vol": 1,
+      "dis": 2,
+      "pre": 0
+     },
+     "artesPrevios": false
+    },
+    {
+     "id": "p08ujyrk",
+     "fuente": "Guardia de casa noble",
+     "nombre": "Guardia Haught 3",
+     "rol": "Secuaz",
+     "rango": 1,
+     "amenazaManual": null,
+     "salud": {
+      "act": 11,
+      "max": 11
+     },
+     "concentracion": {
+      "act": 3,
+      "max": 3
+     },
+     "investidura": {
+      "act": 0,
+      "max": 0
+     },
+     "desvio": 2,
+     "movimiento": "7,5 m",
+     "estados": [],
+     "lesiones": [],
+     "modulos": [],
+     "notas": "",
+     "saludRango": [
+      10,
+      12
+     ],
+     "atributos": {
+      "fue": 1,
+      "vel": 2,
+      "int": 0,
+      "vol": 1,
+      "dis": 2,
+      "pre": 0
+     },
+     "artesPrevios": false
+    },
+    {
+     "id": "p09wxtjc",
+     "fuente": "Guardia de casa noble",
+     "nombre": "Guardia Haught 4",
+     "rol": "Secuaz",
+     "rango": 1,
+     "amenazaManual": null,
+     "salud": {
+      "act": 11,
+      "max": 11
+     },
+     "concentracion": {
+      "act": 3,
+      "max": 3
+     },
+     "investidura": {
+      "act": 0,
+      "max": 0
+     },
+     "desvio": 2,
+     "movimiento": "7,5 m",
+     "estados": [],
+     "lesiones": [],
+     "modulos": [],
+     "notas": "",
+     "saludRango": [
+      10,
+      12
+     ],
+     "atributos": {
+      "fue": 1,
+      "vel": 2,
+      "int": 0,
+      "vol": 1,
+      "dis": 2,
+      "pre": 0
+     },
+     "artesPrevios": false
+    }
+   ],
+   "historial": []
+  },
+  {
+   "id": "p0amrpja",
+   "nombre": "Prólogo S1 · Emboscada en el almacén de Janna",
+   "jugadores": 6,
+   "nivel": 1,
+   "ajuste": 0,
+   "notas": "PRÓLOGO, SESIÓN 1, ESCENA 6 (amenaza 2,5, Fácil). Composición: 1 Tristin, 3 Soldado de guarnición (mercenarios, exguarniciones que ahora cobran de casas nobles).\nMapa 2 (almacén). Tristin y los mercenarios van a por quien lleva el atium. Quien no fue avisado empieza Sorprendido; quien siguió a Tristin y se quedó oculto tiene ventaja en su primer ataque.\nFuego: empieza en una zona Grande y crece 3 m por ronda; 1d6 de daño por energía a quien entre (con acero o hierro se salta sin daño). Humo: desde la ronda 3, desventaja a distancia salvo con estaño. Janna, herida, pide salvar el registro de brumosos (Hurto CD 13) y los suministros (Disciplina CD 11 por barril). Ayudar a los obreros: Liderazgo CD 14 o cinc.\nFinal: a las 3 rondas el fuego los echa a todos. Si Tristin tumba al portador, coge el atium y huye; a la mitad de salud se retira. Si cae, dejan su diario.\n\nRango del grupo: rango 1 (nivel 1). Composición del guion del prólogo (sesiones 1 y 2), pensada para la mesa de 6; no se escala por jugadores.",
+   "combatientes": [
+    {
+     "id": "p0bsxpal",
+     "fuente": "Tristin",
+     "nombre": "Tristin",
+     "rol": "Rival",
+     "rango": 1,
+     "amenazaManual": null,
+     "salud": {
+      "act": 24,
+      "max": 24
+     },
+     "concentracion": {
+      "act": 4,
+      "max": 4
+     },
+     "investidura": {
+      "act": 5,
+      "max": 5
+     },
+     "desvio": 1,
+     "movimiento": "9 m",
+     "estados": [],
+     "lesiones": [],
+     "modulos": [],
+     "notas": "",
+     "saludRango": [
+      20,
+      24
+     ],
+     "atributos": {
+      "fue": 1,
+      "vel": 3,
+      "int": 1,
+      "vol": 2,
+      "dis": 2,
+      "pre": 3
+     },
+     "artesPrevios": true
+    },
+    {
+     "id": "p0c0t74a",
+     "fuente": "Soldado de guarnición (Legado)",
+     "nombre": "Mercenario 1",
+     "rol": "Secuaz",
+     "rango": 1,
+     "amenazaManual": null,
+     "salud": {
+      "act": 12,
+      "max": 12
+     },
+     "concentracion": {
+      "act": 3,
+      "max": 3
+     },
+     "investidura": {
+      "act": 0,
+      "max": 0
+     },
+     "desvio": 2,
+     "movimiento": "7,5 m",
+     "estados": [],
+     "lesiones": [],
+     "modulos": [],
+     "notas": "",
+     "saludRango": [
+      9,
+      15
+     ],
+     "atributos": {
+      "fue": 2,
+      "vel": 2,
+      "int": 2,
+      "vol": 1,
+      "dis": 2,
+      "pre": 1
+     },
+     "artesPrevios": false
+    },
+    {
+     "id": "p0dmmtrw",
+     "fuente": "Soldado de guarnición (Legado)",
+     "nombre": "Mercenario 2",
+     "rol": "Secuaz",
+     "rango": 1,
+     "amenazaManual": null,
+     "salud": {
+      "act": 12,
+      "max": 12
+     },
+     "concentracion": {
+      "act": 3,
+      "max": 3
+     },
+     "investidura": {
+      "act": 0,
+      "max": 0
+     },
+     "desvio": 2,
+     "movimiento": "7,5 m",
+     "estados": [],
+     "lesiones": [],
+     "modulos": [],
+     "notas": "",
+     "saludRango": [
+      9,
+      15
+     ],
+     "atributos": {
+      "fue": 2,
+      "vel": 2,
+      "int": 2,
+      "vol": 1,
+      "dis": 2,
+      "pre": 1
+     },
+     "artesPrevios": false
+    },
+    {
+     "id": "p0ei5lt9",
+     "fuente": "Soldado de guarnición (Legado)",
+     "nombre": "Mercenario 3",
+     "rol": "Secuaz",
+     "rango": 1,
+     "amenazaManual": null,
+     "salud": {
+      "act": 12,
+      "max": 12
+     },
+     "concentracion": {
+      "act": 3,
+      "max": 3
+     },
+     "investidura": {
+      "act": 0,
+      "max": 0
+     },
+     "desvio": 2,
+     "movimiento": "7,5 m",
+     "estados": [],
+     "lesiones": [],
+     "modulos": [],
+     "notas": "",
+     "saludRango": [
+      9,
+      15
+     ],
+     "atributos": {
+      "fue": 2,
+      "vel": 2,
+      "int": 2,
+      "vol": 1,
+      "dis": 2,
+      "pre": 1
+     },
+     "artesPrevios": false
+    }
+   ],
+   "historial": []
+  },
+  {
+   "id": "p0fzdc7a",
+   "nombre": "Prólogo S2 · Enfrentamiento en los tejados",
+   "jugadores": 6,
+   "nivel": 1,
+   "ajuste": 0,
+   "notas": "PRÓLOGO, SESIÓN 2, ESCENA 4 (amenaza 6,5, Promedio). Composición: 1 Prelan Cemira (con alomancia de bronce: es nacida de la bruma), 1 Tristin, 3 Soldado de guarnición (mercenarios con arco en el callejón). Si los PJs llegan casi enteros, añade un 4.º mercenario. Si Tristin murió, cámbialo por el Guardaespaldas buscador (Barns) o por otro mercenario. Avras y Barns huyen y no luchan; Enge se queda abajo con su humo.\nMapa 3, sin niebla. Cemira: empuja acero para acercarse, apuñala con la daga envenenada y lanza dagas; si se le acerca alguien fuerte, salta a otro tejado. SIEMPRE ESCAPA: al bajar a la mitad de salud (27), deja caer una moneda y desaparece en la bruma. Vuelve en los caps. 2 a 4. Antes de pelear ofrece el trato a Seliera; si acepta, se va sin combate.\nMercenarios: turnos lentos, Preparar y disparar con arco largo desde el callejón.\nTejados: quien salte mal, Agilidad CD 12 para agarrarse; si vuelve a fallar, cae y recibe 2d6 de daño por golpe. Si el Veterano quema el atium, es un momento enorme y se gasta. Si los derrotan con el atium encima, Cemira se lo lleva y Enge llega en el último momento para sacarlos.\n\nRango del grupo: rango 1 (nivel 1). Composición del guion del prólogo (sesiones 1 y 2), pensada para la mesa de 6; no se escala por jugadores.",
+   "combatientes": [
+    {
+     "id": "p0gvbbwc",
+     "fuente": "Prelan Cemira",
+     "nombre": "Prelan Cemira",
+     "rol": "Jefe",
+     "rango": 1,
+     "amenazaManual": null,
+     "salud": {
+      "act": 55,
+      "max": 55
+     },
+     "concentracion": {
+      "act": 5,
+      "max": 5
+     },
+     "investidura": {
+      "act": 4,
+      "max": 4
+     },
+     "desvio": 1,
+     "movimiento": "9 m",
+     "estados": [],
+     "lesiones": [],
+     "modulos": [
+      {
+       "id": "alomancia:bronce",
+       "nombre": "Alomancia de bronce"
+      }
+     ],
+     "notas": "",
+     "saludRango": [
+      44,
+      66
+     ],
+     "atributos": {
+      "fue": 1,
+      "vel": 3,
+      "int": 1,
+      "vol": 3,
+      "dis": 2,
+      "pre": 2
+     },
+     "artesPrevios": true
+    },
+    {
+     "id": "p0houlnk",
+     "fuente": "Tristin",
+     "nombre": "Tristin",
+     "rol": "Rival",
+     "rango": 1,
+     "amenazaManual": null,
+     "salud": {
+      "act": 24,
+      "max": 24
+     },
+     "concentracion": {
+      "act": 4,
+      "max": 4
+     },
+     "investidura": {
+      "act": 5,
+      "max": 5
+     },
+     "desvio": 1,
+     "movimiento": "9 m",
+     "estados": [],
+     "lesiones": [],
+     "modulos": [],
+     "notas": "",
+     "saludRango": [
+      20,
+      24
+     ],
+     "atributos": {
+      "fue": 1,
+      "vel": 3,
+      "int": 1,
+      "vol": 2,
+      "dis": 2,
+      "pre": 3
+     },
+     "artesPrevios": true
+    },
+    {
+     "id": "p0i5e1u8",
+     "fuente": "Soldado de guarnición (Legado)",
+     "nombre": "Mercenario 1",
+     "rol": "Secuaz",
+     "rango": 1,
+     "amenazaManual": null,
+     "salud": {
+      "act": 12,
+      "max": 12
+     },
+     "concentracion": {
+      "act": 3,
+      "max": 3
+     },
+     "investidura": {
+      "act": 0,
+      "max": 0
+     },
+     "desvio": 2,
+     "movimiento": "7,5 m",
+     "estados": [],
+     "lesiones": [],
+     "modulos": [],
+     "notas": "",
+     "saludRango": [
+      9,
+      15
+     ],
+     "atributos": {
+      "fue": 2,
+      "vel": 2,
+      "int": 2,
+      "vol": 1,
+      "dis": 2,
+      "pre": 1
+     },
+     "artesPrevios": false
+    },
+    {
+     "id": "p0jnxv3d",
+     "fuente": "Soldado de guarnición (Legado)",
+     "nombre": "Mercenario 2",
+     "rol": "Secuaz",
+     "rango": 1,
+     "amenazaManual": null,
+     "salud": {
+      "act": 12,
+      "max": 12
+     },
+     "concentracion": {
+      "act": 3,
+      "max": 3
+     },
+     "investidura": {
+      "act": 0,
+      "max": 0
+     },
+     "desvio": 2,
+     "movimiento": "7,5 m",
+     "estados": [],
+     "lesiones": [],
+     "modulos": [],
+     "notas": "",
+     "saludRango": [
+      9,
+      15
+     ],
+     "atributos": {
+      "fue": 2,
+      "vel": 2,
+      "int": 2,
+      "vol": 1,
+      "dis": 2,
+      "pre": 1
+     },
+     "artesPrevios": false
+    },
+    {
+     "id": "p0kwaxmd",
+     "fuente": "Soldado de guarnición (Legado)",
+     "nombre": "Mercenario 3",
+     "rol": "Secuaz",
+     "rango": 1,
+     "amenazaManual": null,
+     "salud": {
+      "act": 12,
+      "max": 12
+     },
+     "concentracion": {
+      "act": 3,
+      "max": 3
+     },
+     "investidura": {
+      "act": 0,
+      "max": 0
+     },
+     "desvio": 2,
+     "movimiento": "7,5 m",
+     "estados": [],
+     "lesiones": [],
+     "modulos": [],
+     "notas": "",
+     "saludRango": [
+      9,
+      15
+     ],
+     "atributos": {
+      "fue": 2,
+      "vel": 2,
+      "int": 2,
+      "vol": 1,
+      "dis": 2,
+      "pre": 1
+     },
+     "artesPrevios": false
+    }
+   ],
+   "historial": []
+  },
+  {
    "id": "c6nvbtp3",
    "nombre": "Cap. 1 · C4 Sala de guardia [4 jugadores]",
    "jugadores": 4,
