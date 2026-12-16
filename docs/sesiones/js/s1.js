@@ -6,15 +6,15 @@
 (window.SES_DATOS = window.SES_DATOS || {}).s1 = {
   tipo: 'sesion',
   titulo: 'Sesión 1 · Prólogo I: el golpe a los Haught',
-  lead: 'Esperanza en las cenizas, adaptado a Luthadel nueve meses después del Colapso. La banda roba la caja fuerte de Duvall Haught, la traiciona un aplacador de la red de la tía Janna, escapa del almacén en llamas y ata cabos en casa de Janna. Dos horas.',
+  lead: 'Esperanza en las cenizas, adaptado a Luthadel nueve meses después del Colapso. La banda roba la caja fuerte de Duvall Haught, la traiciona un aplacador de la gente de Enge en las Grietas, escapa del almacén en llamas y ata cabos en un refugio de Enge. Dos horas.',
   // Chuleta de trasfondos: se toma de sesiones/js/prologo.js con estas columnas (índices de sus 12 escenas).
   chuleta: 'prologo',
-  columnas: [[0, '1 Arranque'], [1, '2 El golpe'], [2, '3 Despacho'], [3, '4 Caja fuerte'], [4, '5 Almacén'], [5, '6 Emboscada'], [6, '7 Tejado'], [7, '8 Huida'], [8, '9 Casa de Janna']],
+  columnas: [[0, '1 Arranque'], [1, '2 El golpe'], [2, '3 Despacho'], [3, '4 Caja fuerte'], [4, '5 Almacén'], [5, '6 Emboscada'], [6, '7 Tejado'], [7, '8 Huida'], [8, '9 Refugio de Enge']],
   claves: [
-    [true, 'Dónde cortas', 'Llaman a la puerta de Janna justo después de atar cabos (escena 9). Si a las 1:45 seguís en el almacén, corta en «Hermana Seliera. Qué compañías» y la huida abre la sesión 2.'],
+    [true, 'Dónde cortas', 'Llaman a la puerta del refugio justo después de atar cabos (escena 9). Si a las 1:45 seguís en el almacén, corta en «Hermana Seliera. Qué compañías» y la huida abre la sesión 2.'],
     [true, 'Cemira se ve, no pelea', 'Silueta en la puerta del despacho, callejón con Tristin y tejado en llamas. Sin mini. No puede morir en el prólogo.'],
-    [false, 'Es la Enge de verdad', 'Sale en el bote (escenas 1 y 4). Si alguien nombra a Delina Tekiel, calla y rema más rápido. Lo que le cuenten va a «Lo que Enge sabe».'],
-    [false, 'Handal no viene', 'Josep juega un pregenerado de Hope in Ashes (págs. 42-43 del PDF). Recomendado: Korril (acero), de una célula de Janna prestado a la banda.'],
+    [true, 'Enge, toda la sesión', 'Hace lo que hacía la tía Janna en el libro: es su almacén, su gente y su refugio. Es la Enge de verdad y la última vez que la tienen tanto tiempo: lo que le cuenten va a «Lo que Enge sabe». En el almacén no quema cobre (entre los suyos no hace falta), así que el bronce sí nota a Tristin.'],
+    [false, 'Handal no viene', 'Josep juega un pregenerado de Hope in Ashes (págs. 42-43 del PDF). Recomendado: Korril (acero), uno de los obreros de Enge en las Grietas al que suben al golpe por primera vez.'],
     [false, 'Lo que no sale', 'Que Habren es padre de Yakza y Seliera. La carta «V.» de Vadilek. Nada de Élite Dorada ni de hemalurgia.'],
   ],
   guion: [
@@ -22,19 +22,19 @@
     ['0:05', 'e2', '2. El golpe: infiltración en la mansión (empeño)', '20 min', 'No'],
     ['0:25', 'e3', '3. Salta la alarma: despacho de Duvall (combate)', '20 min', 'Sí'],
     ['0:45', 'e4', '4. La caja fuerte y la silueta calva', '5 min', 'No'],
-    ['0:50', 'e5', '5. El almacén de Janna', '15 min', 'Opcional'],
+    ['0:50', 'e5', '5. El almacén de Enge', '15 min', 'Opcional'],
     ['1:05', 'des', 'Descanso', '5 min', ''],
     ['1:10', 'e6', '6. Traidores en la bruma y emboscada (combate)', '25 min', 'Sí'],
     ['1:35', 'e7', '7. Cemira en el tejado', '5 min', 'No'],
     ['1:40', 'e8', '8. Huida entre la bruma (empeño)', '10 min', 'No'],
-    ['1:50', 'e9', '9. Atando cabos en casa de Janna', '10 min', 'No'],
+    ['1:50', 'e9', '9. Atando cabos en el refugio de Enge', '10 min', 'No'],
   ],
   antes: [
     '<b>Imprime los props</b> (abajo, en «Props para la mesa»): manifiesto cifrado, manifiesto en claro, permiso de los sótanos y diario de Tristin. La clave del manifiesto es solo para ti.',
-    '<b>Proyector</b>: cuatro escenas preparadas. Mansión Haught con bruma (Imagen); despacho de Duvall (Mapa, pág. 11 del PDF); almacén de Janna con luz cálida (Imagen); almacén en modo Mapa (pág. 18) con una Luz anaranjada que crece cada ronda. La huida y la casa de Janna van en negro (<kbd>B</kbd>).',
-    '<b>Música</b>, cuatro listas: tensión de golpe (infiltración y huida), orquestal corto (combate del despacho), folk cálido (almacén y casa de Janna) y acción in crescendo que acaba en silencio (emboscada e incendio).',
+    '<b>Proyector</b>: cuatro escenas preparadas. Mansión Haught con bruma (Imagen); despacho de Duvall (Mapa, pág. 11 del PDF); almacén de Enge con luz cálida (Imagen); almacén en modo Mapa (pág. 18) con una Luz anaranjada que crece cada ronda. La huida y el refugio van en negro (<kbd>B</kbd>).',
+    '<b>Música</b>, cuatro listas: tensión de golpe (infiltración y huida), orquestal corto (combate del despacho), folk cálido (almacén y refugio) y acción in crescendo que acaba en silencio (emboscada e incendio).',
     '<b>Combates</b>: los botones de cada escena abren el combate en la app y, si no lo tienes guardado en este navegador, lo importan solos.',
-    '<b>Minis</b>: los PJs, 3 o 4 guardias de casa, Tristin, 3 mercenarios y 4 a 6 fichas de obreros. Opcionales: Janna, Cadme, Ramed y Mara.',
+    '<b>Minis</b>: los PJs, 3 o 4 guardias de casa, Tristin, 3 mercenarios y 4 a 6 fichas de obreros. Opcionales: Enge, Cadme, Ramed y Mara.',
     '<b>Preguntas de vínculo</b> respondidas por escrito: léelas antes de empezar.',
     '<b>El invitado</b>: decide con Josep su pregenerado y cómo entra (una frase en el arranque basta).',
   ],
@@ -44,7 +44,7 @@
       b: [
         ['dj', 'Tono en un minuto: Luthadel, unos nueve meses después de la caída del lord Legislador; una banda de contrabandistas con barcaza. Luego lee:'],
         ['lee', `<p>Luthadel. Hace nueve meses que el lord Legislador cayó, y la ciudad todavía no sabe qué hacer con su libertad. El rey Elend habla de leyes y Asambleas; los nobles sonríen en público y afilan cuchillos en privado; los skaa siguen trabajando en las mismas fundiciones, bajo la misma ceniza.</p>
-<p>Cadme os trajo el encargo hace una semana, de parte de la tía Janna: una llave, una caja fuerte y un nombre, Duvall Haught. Esta noche los Haught dan una «cena de gala», que es como se llaman ahora los bailes desde que Elend los prohibió. Enge espera con un bote en el canal, bajo el muro de la mansión. «Mientras esté cerca, nadie os oirá quemar», os ha dicho.</p>
+<p>Enge os reunió hace una semana con una llave en la mano —Cadme se la sacó a un criado de los Haught—, una caja fuerte y un nombre: Duvall Haught. Esta noche los Haught dan una «cena de gala», que es como se llaman ahora los bailes desde que Elend los prohibió. Enge espera con un bote en el canal, bajo el muro de la mansión. «Mientras esté cerca, nadie os oirá quemar», os ha dicho.</p>
 <p>Ahora estáis agazapados en el tejado. La bruma sube por las paredes como una marea lenta y, abajo, alguien toca una sonata.</p>`],
         ['dj', 'Que se note el humo de cobre de Enge: es la primera vez que lo sienten y lo perderán en el capítulo 1. Yakza nota que su estaño se apaga un poco. Varek, explorador del grupo, ya ha marcado la ruta.'],
       ] },
@@ -88,28 +88,29 @@
     { id: 'e4', n: '4', t: 'La caja fuerte y la silueta calva', hora: '0:45', dur: '5 min',
       proy: 'Despacho de Duvall, sin cambios', musica: 'Se apaga el combate; silencio en seco cuando aparece la silueta', minis: 'Ninguna',
       b: [
-        ['dj', 'La caja está tras una estantería de la pared oeste (marcas en el suelo). Quien queme acero ve una línea gruesa hacia la pared. Se abre con la llave de Janna.'],
+        ['dj', 'La caja está tras una estantería de la pared oeste (marcas en el suelo). Quien queme acero ve una línea gruesa hacia la pared. Se abre con la llave que consiguió Cadme.'],
         ['lee', '<p>La puerta de hierro cede con un chasquido. Dentro: arquillas, muchas; un fajo de documentos escritos en una clave que no entendéis; una capa gris de tiras largas, una capa de bruma; y, envuelto en terciopelo, un vial pequeño con tapón rojo. Dentro del vial hay una cuenta de metal plateado, del tamaño de un guisante. En la etiqueta, con buena letra: «Para D. T.».</p>'],
         ['dj', 'Es atium; no saben qué es. Botín según las rondas de combate: 1 o menos, ballesta, armadura de cuero y 100 ar; 2, ballesta y 75 ar; 3, 40 ar.'],
         ['prop', 'manifiesto'],
         ['prop', 'permiso'],
         ['dj', 'Entre los documentos, <b>Seliera</b> reconoce su propio sello en un permiso: la reforma de los sótanos de la fortaleza Haught (entrada de su listado). Dale el permiso impreso a ella sola. No dice para qué era la obra.'],
         ['lee', '<p>Pasos. Muchos. Las cuerdas siguen donde las dejasteis y el muro baja hasta el canal, hasta el bote de Enge. Cuando el último de vosotros salta, alguien aparece en la puerta por la que acabáis de salir: una mujer con la cabeza rapada, recortada contra la luz del pasillo. No grita. No da la alarma. Solo os mira. Y luego se retira hacia dentro.</p>'],
-        ['dj', 'Si Seliera la ve bien, reconoce los tatuajes de prelan; no sabe qué hace allí. En el bote, Enge pregunta quién había en la cena. Si alguien nombra a Delina Tekiel, se calla un momento, rema más rápido y cambia de tema.'],
+        ['dj', 'Si Seliera la ve bien, reconoce los tatuajes de prelan; no sabe qué hace allí. En el bote, Enge pregunta quién había en la cena. Si alguien nombra a Delina Tekiel, se calla un momento, rema más rápido y cambia de tema. No van a la barcaza: Enge rema hasta su almacén de las Grietas, donde espera su gente.'],
       ] },
-    { id: 'e5', n: '5', t: 'El almacén de Janna', hora: '0:50', dur: '15 min',
-      proy: 'Almacén de Janna con luz cálida (Imagen)', musica: 'Folk cálido', minis: 'Opcionales: Janna, Cadme, Ramed y Mara',
+    { id: 'e5', n: '5', t: 'El almacén de Enge', hora: '0:50', dur: '15 min',
+      proy: 'Almacén de Enge con luz cálida (Imagen)', musica: 'Folk cálido', minis: 'Opcionales: Enge, Cadme, Ramed y Mara',
       b: [
-        ['lee', `<p>Las calles a esta hora son de la bruma y de quien no quiere ser visto. Frente a un almacén a oscuras os espera una mujer menuda, mayor, con un pañuelo rojo desteñido y el pelo blanco escapándose por debajo. Se le arrugan los ojos al veros.</p>
-<p>—¡Seguís vivos! Cadme me debe diez perrillas. —Os guiña un ojo—. Venga, adentro. Hay gente que quiere conoceros.</p>
+        ['lee', `<p>Las calles a esta hora son de la bruma y de quien no quiere ser visto. Enge amarra el bote junto a un almacén a oscuras y da dos golpes en la puerta. Abre Cadme, con un farol en la mano y todas sus joyas de chatarra tintineando.</p>
+<p>—¡Seguís vivos! —Mira a Enge con fastidio—. Te debo diez perrillas.</p>
+<p>—Veinte —dice Enge, y os empuja adentro—. Venga. Hay gente que quiere conoceros.</p>
 <p>Dentro hace calor. Faroles, mantas, una olla al fuego y una veintena de obreros de las Grietas que se ponen en pie al veros entrar. Alguien empieza a aplaudir y los demás lo siguen.</p>`],
-        ['dj', 'Enge los deja allí y vuelve a la barcaza. Descanso breve: tiran su dado de recuperación. Janna le pide a <b>Cerwyl</b> que, pase lo que pase, apunte en su crónica los nombres de los que estén aquí esta noche.'],
-        ['dj', '<b>Cynwise</b> está entre la gente de Janna: reencuentro con <b>Yakza</b>, aprecio y rencor a la vez. Propuesta: en cuanto oye que hay una obligadora detrás del encargo, se esfuma sin despedirse (otra vez), antes de la emboscada.'],
+        ['dj', 'Es la gente de Enge: obreros de las Grietas a los que da trabajo y comida con lo que saca del contrabando. Aquí sí brilla la Enge ruidosa y leal. Descanso breve: tiran su dado de recuperación. Enge le pide a <b>Cerwyl</b>, la primera a la que invitó, que pase lo que pase apunte en su crónica los nombres de los que estén aquí esta noche.'],
+        ['dj', '<b>Cynwise</b> está entre la gente de Enge: reencuentro con <b>Yakza</b>, aprecio y rencor a la vez. Propuesta: en cuanto oye que hay una obligadora detrás del encargo, se esfuma sin despedirse (otra vez), antes de la emboscada.'],
         ['dj', 'Tres conversaciones; que hablen con Cadme antes que con Tristin. Si hay prisa, junta a Cadme y Ramed:'],
         ['tabla', ['Quién', 'Qué cuenta'], [
           ['Cadme', 'Encantadora, joyas de chatarra. Identifica el atium: ahora todos lo buscan, también la gente de Elend, y venderlo atrae miradas. Greux la conoce de la corte. (Si viniera Handal, lo reconocería él antes: lo sacaba en Hathsin).'],
           ['Ramed', 'Gafas, cuidando de su hermana Mara. Descifra los documentos: un manifiesto de la casa Haught que envía mucho latón en polvo a un taller de las Grietas. Confiesa que lleva un registro de brumosos skaa de las Grietas.'],
-          ['Tristin', 'Alto, pálido, vestido de noble, tic en un ojo. Organizó el encargo. El próximo trabajo: un edificio de las Grietas donde se ha visto entrar a una obligadora. Mientras habla, mira quién guarda la cuenta.'],
+          ['Tristin', 'Alto, pálido, vestido de noble, tic en un ojo. De la gente de Enge: fue él quien trajo el soplo de la cena. El próximo trabajo: un edificio de las Grietas donde se ha visto entrar a una obligadora. Mientras habla, mira quién guarda la cuenta.'],
         ]],
         ['prop', 'claro'],
         ['dj', '<b>Bronce</b>: quien queme bronce nota pulsos de Tristin (Alomancia CD 15 para saber que es latón). <b>Greux</b>, que también aplaca, lo nota por cómo se calma la sala.'],
@@ -125,10 +126,10 @@
 <p>—Los nuevos lo han conseguido —murmura Tristin—. Tienen el atium.</p>
 <p>—Ha cambiado el plan. Lo quiero esta noche.</p>
 <p>De la bruma salen hombres armados, en silencio, hacia el almacén. Ella deja caer una moneda al suelo y sale disparada hacia arriba, hasta el tejado de enfrente. Desaparece.</p>`],
-        ['dj', 'Cada PJ que lo vea hace una contribución antes de la emboscada: avisar dentro (Liderazgo CD 12) o quedarse oculto (ventaja en su primer ataque). Sin el humo de Enge, si <b>Varek</b> quema cerca de ella, Cemira nota sus pulsos con bronce: ya tiene motivo para preguntar por él.'],
+        ['dj', 'Cada PJ que lo vea hace una contribución antes de la emboscada: avisar dentro (Liderazgo CD 12) o quedarse oculto (ventaja en su primer ataque). Fuera del almacén no los tapa nadie: si <b>Varek</b> quema cerca de Cemira, ella nota sus pulsos con bronce y ya tiene motivo para preguntar por él.'],
         ['lee', `<p>Las puertas del almacén revientan hacia dentro. Mercenarios con lanzas, gritos, un farol que cae y prende la paja. Detrás de ellos entra Tristin, impecable, con la bruma enroscándose a su espalda. Os encuentra con la mirada y sonríe.</p>
 <p>—Tú. Dame el atium. Ahora.</p>`],
-        ['dj', 'Quien no fue avisado empieza Sorprendido. Tristin y los mercenarios van a por quien lleva la cuenta. Janna, herida, pide salvar el registro de brumosos (caja fuerte tras las cajas, Hurto CD 13) y los suministros (Disciplina CD 11 por barril).'],
+        ['dj', 'Quien no fue avisado empieza Sorprendido. Tristin y los mercenarios van a por quien lleva la cuenta. Enge, herida en el primer golpe, se queda sacando a su gente por el fondo (no lucha) y pide salvar el registro de brumosos (caja fuerte tras las cajas, Hurto CD 13) y los suministros (Disciplina CD 11 por barril).'],
         ['tabla', ['Regla', 'Cómo va'], [
           ['Fuego', 'Empieza en un área grande y crece 3 m por ronda; 1d6 de daño de energía a quien entre. Con acero o hierro se salta sin daño.'],
           ['Humo', 'Desde la ronda 3, desventaja a distancia salvo con estaño.'],
@@ -140,33 +141,33 @@
     { id: 'e7', n: '7', t: 'Cemira en el tejado', hora: '1:35', dur: '5 min',
       proy: 'El almacén con todo el fuego', musica: 'El crescendo se corta: silencio cuando aparece ella', minis: 'Ninguna',
       b: [
-        ['lee', `<p>Salís a la calle con el calor mordiéndoos la espalda. El almacén entero es una antorcha. A vuestro alrededor salen los vuestros entre el humo: Janna, cojeando, sosteniendo a una mujer con la pierna rota; Ramed con Mara a la espalda; Cadme, quieta, mirando a los heridos.</p>
+        ['lee', `<p>Salís a la calle con el calor mordiéndoos la espalda. El almacén entero es una antorcha. A vuestro alrededor salen los vuestros entre el humo: Enge, con el abrigo chamuscado, sosteniendo a una mujer con la pierna rota; Ramed con Mara a la espalda; Cadme, quieta, mirando a los heridos.</p>
 <p>Y en el tejado de enfrente, una columna de fuego la ilumina un instante: túnica del Ministerio, cabeza rapada, tatuajes. Esta vez no hay duda. Os está mirando a vosotros.</p>`],
         ['dj', 'Si Tristin tiene el atium, ella lo levanta entre dos dedos para que lo vean. Si no, señala a quien lo lleva: «Guárdamelo bien. Mañana vengo a por él». Antes de saltar, mira a Seliera:'],
         ['lee', '<p>—Hermana Seliera. Qué compañías.</p>'],
-        ['corte', '<b>Plan B.</b> Si ya pasan de las 1:45, corta aquí, como estaba previsto: la huida y la casa de Janna abren la sesión 2.'],
+        ['corte', '<b>Plan B.</b> Si ya pasan de las 1:45, corta aquí, como estaba previsto: la huida y el refugio abren la sesión 2.'],
       ] },
     { id: 'e8', n: '8', t: 'Huida entre la bruma', hora: '1:40', dur: '10 min',
       proy: 'Negro (<kbd>B</kbd>): la bruma no deja ver nada', musica: 'Tensión de golpe, baja', minis: 'Ninguna',
       b: [
         ['lee', `<p>Las flechas siguen cayendo desde algún tejado: los mercenarios no piensan dejarlo aquí. Y la bruma, la de siempre, se cierra sobre vosotros. Se enrosca en los callejones, se traga las esquinas, borra las caras a tres pasos. Entre vosotros y un sitio seguro solo hay gris.</p>
-<p>Janna os agarra del brazo. —Sé adónde ir. Pero tenéis que sacar a los míos.</p>`],
+<p>Enge os agarra del brazo. —A la barcaza no: Tristin sabe dónde amarramos. Tengo un sitio que no conoce nadie. Pero tenéis que ayudarme a sacar a los míos.</p>`],
         ['dj', '<b>Empeño: 4 éxitos antes de 3 fallos</b> para sacar a los obreros. Si en la emboscada alguien ayudó a los obreros, empiezan con 1 éxito. Quien queme estaño o no dependa de la vista tiene ventaja en todas sus pruebas. Cada fallo es un grupo de obreros que se pierde en la bruma.'],
         ['tabla', ['Obstáculo', 'Pruebas'], [
           ['Calles ahogadas en bruma', 'Saber CD 11 para orientarse por lo que recuerdan o Atletismo CD 12 para cargar con los heridos.'],
           ['Flechas a ciegas', 'Supervivencia CD 11 para señalar coberturas o Agilidad CD 13 para adelantarse y abrir camino. Buen momento para subir la apuesta.'],
           ['Silencio', 'Liderazgo CD 11 para calmar a los rezagados (o latón) o Medicina CD 12 para vendar y que vayan más rápido.'],
         ]],
-        ['dj', '<b>Resultado.</b> Con éxito, Janna, Ramed, Mara, Cadme y cinco obreros siguen con ellos. Con 2 o 3 éxitos, solo los cuatro primeros. Con fracaso, solo Janna y Cadme. Apúntalo: son los aliados de la sesión 2 y del capítulo 3.'],
+        ['dj', '<b>Resultado.</b> Con éxito, Ramed, Mara, Cadme y cinco obreros siguen con ellos. Con 2 o 3 éxitos, solo Ramed, Mara y Cadme. Con fracaso, solo Cadme. Enge llega siempre. Apúntalo: son los aliados de la sesión 2 y del capítulo 3.'],
         ['dj', '<b>Yakza</b>: en un alto, un obrero de la red la señala: «Esa es la hija del Perro». El chivatazo de Tristin le cae encima hasta que se descubra la verdad. Si vas justo de tiempo, guárdalo para la sesión 2.'],
       ] },
-    { id: 'e9', n: '9', t: 'Atando cabos en casa de Janna', hora: '1:50', dur: '10 min',
+    { id: 'e9', n: '9', t: 'Atando cabos en el refugio de Enge', hora: '1:50', dur: '10 min',
       proy: 'Negro (<kbd>B</kbd>)', musica: 'Folk cálido, muy bajo, o nada', minis: 'Ninguna',
       b: [
-        ['lee', `<p>Janna os lleva al fondo de las Grietas, entre bloques de vecindad que se tuercen como dientes viejos. Sube una escalera que cruje, abre una puerta y susurra: —Rápido. Dentro, dentro.</p>
-<p>El cuarto es tan estrecho que hay que pasar de lado entre una cama y una mesa coja. Cuando entra el último, Janna cierra y echa el cerrojo. Estáis a salvo. Por ahora. Se le endurece la cara.</p>
+        ['lee', `<p>Enge os lleva al fondo de las Grietas, entre bloques de vecindad que se tuercen como dientes viejos. Sube una escalera que cruje, abre una puerta y susurra: —Rápido. Dentro, dentro.</p>
+<p>El cuarto es tan estrecho que hay que pasar de lado entre una cama y una mesa coja. Un cuarto alquilado con otro nombre: ni la banda sabía que existía. Cuando entra el último, Enge cierra y echa el cerrojo. Estáis a salvo. Por ahora. Por primera vez en toda la noche, no sonríe.</p>
 <p>—Tristin nos ha vendido.</p>`],
-        ['dj', 'Es el «Putting the Pieces Together» del libro. Si alguien habló con Tristin, Janna pregunta qué le dijo; si no, Cadme o Ramed lo cuentan. Que los jugadores repasen los hechos, con Janna como guía:'],
+        ['dj', 'Es el «Putting the Pieces Together» del libro. Si alguien habló con Tristin, Enge pregunta qué le dijo; si no, Cadme o Ramed lo cuentan. Que los jugadores repasen los hechos, con Enge como guía:'],
         ['tabla', ['Lo que saben', 'De dónde'], [
           ['Tristin trabaja con una obligadora que quiere el atium.', 'El callejón, el tejado o el diario.'],
           ['Su «próximo trabajo» era un edificio de las Grietas.', 'Tristin en el almacén.'],
@@ -174,10 +175,10 @@
           ['El latón es el metal de los aplacadores, y Tristin lo es.', 'El bronce, Greux o Alomancia CD 15.'],
           ['Si tienen el diario: Cemira le prometió un apellido noble a cambio de la cuenta.', 'Diario de Tristin.'],
         ]],
-        ['dj', 'La conclusión a la que tienen que llegar (empújalos con Janna si hace falta): alguien con dinero paga aplacadores para que las Grietas no levanten la cabeza ni pidan nada a la Asamblea, y el «próximo trabajo» de Tristin era otra trampa para ellos. No hace falta que digan los Haught: basta con el taller sin rótulo.'],
-        ['lee', `<p>Janna aprieta los labios. —Paz para los cansados —dice, y escupe en el suelo—. Eso es lo que nos venden.</p>
-<p>Entonces suenan tres golpes en la puerta. Secos. Nadie respira. Janna apaga el farol con dos dedos.</p>`],
-        ['corte', '<b>Corta ahí, a negro.</b> La sesión 2 abre con quien llama: es Enge, con ceniza en el pelo («Me entero por Cadme de que os han quemado el almacén y no me llamáis»), y sigue con el descanso largo y el plan. Si sobra tiempo antes de los golpes, pregunta a cada jugador qué es lo último que piensa su PJ antes de dormir.'],
+        ['dj', 'La conclusión a la que tienen que llegar (empújalos con Enge si hace falta): alguien con dinero paga aplacadores para que las Grietas no levanten la cabeza ni pidan nada a la Asamblea, y el «próximo trabajo» de Tristin era otra trampa para ellos. No hace falta que digan los Haught: basta con el taller sin rótulo.'],
+        ['lee', `<p>Enge aprieta los labios. —Paz para los cansados —dice, y escupe en el suelo—. Eso es lo que les venden a los míos.</p>
+<p>Entonces suenan tres golpes en la puerta. Secos. Nadie respira. Enge apaga el farol con dos dedos y saca el cuchillo.</p>`],
+        ['corte', '<b>Corta ahí, a negro.</b> La sesión 2 abre con quien llama. Por defecto, Cadme, si se perdió en la huida, o un chico de los recados de Enge si no: los mercenarios peinan las Grietas casa por casa. Después, el descanso largo y el plan. Si sobra tiempo antes de los golpes, pregunta a cada jugador qué es lo último que piensa su PJ antes de dormir.'],
       ] },
   ],
   props: {
@@ -193,7 +194,8 @@
     '<b>El registro de brumosos</b>: si lo salvaron entero. Es la lista que usará Duvall en el capítulo 3.',
     '<b>Obreros salvados</b> en la huida: aliados en la sesión 2 y en el capítulo 3.',
     '<b>Caras vistas</b> por Duvall, Delina o la gente de la mansión: pueden reconocerlos en el baile del capítulo 2.',
-    '<b>Lo que Enge sabe</b>: lo que le contaron en el bote. NeBaal no estuvo ahí.',
+    '<b>Lo que Enge sabe</b>: esta vez está toda la sesión, así que apunta lo que oyó en el bote, en el almacén y en el refugio. NeBaal no estuvo ahí.',
+    '<b>La gente de Enge</b> que se salvó: cuando Enge muera en el capítulo 1, alguien tendrá que hacerse cargo de ellos.',
     '<b>Cynwise</b>: si Yakza habló con ella y cómo se fue.',
   ],
 };

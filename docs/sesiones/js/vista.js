@@ -11,9 +11,9 @@
 
   // Orden de juego. `chuleta`: id del archivo de datos; `docs`: guiones y textos para leer (Claude, privados de Isma).
   const SESIONES = [
-    { n: 'Sesión 1', t: 'Prólogo I: el golpe a los Haught', d: 'Hope in Ashes adaptado a unos meses antes del cap. 1. Infiltración en la mansión Haught, despacho de Duvall, almacén de Janna, emboscada e incendio, huida entre la bruma y atar cabos en casa de Janna.',
+    { n: 'Sesión 1', t: 'Prólogo I: el golpe a los Haught', d: 'Hope in Ashes adaptado a unos meses antes del cap. 1. Infiltración en la mansión Haught, despacho de Duvall, almacén de Enge, emboscada e incendio, huida entre la bruma y atar cabos en el refugio de Enge.',
       sesion: 's1', docs: [] },
-    { n: 'Sesión 2', t: 'Prólogo II: el puesto de las Grietas', d: 'Enge llama a la puerta de Janna, el plan, el puesto de aplacadores, los tejados con Cemira y la barcaza.', chuleta: 'prologo',
+    { n: 'Sesión 2', t: 'Prólogo II: el puesto de las Grietas', d: 'Quien llama a la puerta del refugio, el plan con Enge, el puesto de aplacadores, los tejados con Cemira y la barcaza.', chuleta: 'prologo',
       docs: [['Textos de la sesión 2', 'https://claude.ai/artifact/X5epRiC13zkkD7KXe2yam6'], ['Guion del prólogo', 'https://claude.ai/artifact/JpMhuMCMCME4n5L4bxSboW']] },
     { n: 'Sesión 3', t: 'Cap. 1: Pillar y correr', d: 'Velada en la barcaza, carta de Vadilek, sastrería y combate C4. Corte en el pasillo C5.', chuleta: null,
       docs: [['Guion del cap. 1', 'https://claude.ai/artifact/HMmd2gRuGeeEkyiEivgL6p']] },
