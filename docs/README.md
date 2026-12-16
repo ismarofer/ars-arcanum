@@ -153,6 +153,12 @@ Solo Modo DJ: menú **Dirección → Combates** (`#/combates`). Es una **lista d
 
 `combates/legado-era1.json` trae los combates preparados de la campaña para importarlos (botón **Importar**): los 4 del prólogo con *Hope in Ashes* (despacho de Duvall con y sin empeño, emboscada en el almacén y tejados) y los de los capítulos 1 a 4.
 
+`#/combates?abrir=<id>` abre un encuentro por su id y, si no está guardado en el navegador, lo importa antes desde `legado-era1.json` (lo usan los botones de las páginas de sesión).
+
+## Sesiones (`sesiones/`)
+
+Solo Modo DJ: **Dirección → Sesiones de la Era 1** (`#/sesiones`). Cada sesión preparada es una página completa (`#/sesiones/s1`): la chuleta arriba (claves, guion con tiempos, preparación y trasfondos por escena) y debajo cada escena con proyección, música, minis, textos para leer, botones a sus combates y props. Datos en `sesiones/js/<id>.js` (se cargan solo en Modo DJ); props imprimibles en PDF en `sesiones/props/`.
+
 ```
 combates/
   css/combates.css
