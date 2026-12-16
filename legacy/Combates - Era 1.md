@@ -6,6 +6,18 @@ Lista de combates de *El legado de los nacidos de la bruma* y miniaturas necesar
 
 La amenaza y la dificultad se calculan con la tabla del Manual (cap. 13) para el número de jugadores de cada versión y un grupo de rango 1 (Zane cuenta 0). Los duelos rituales se calculan con 1 jugador. El combate en la enfermería con Duvall se ha quitado: no se juega.
 
+## Prólogo (*Hope in Ashes*, sesiones 1 y 2)
+
+Composición del guion del prólogo para la mesa de 6 (no se escala). Fichas de *Esperanza en las cenizas* (apéndice A) en el Modo DJ.
+
+- **S1 · Despacho de Duvall**
+  - Empeño superado: 3 Guardia de casa noble (empiezan Sorprendidos) — *amenaza 1,5, Fácil*
+  - Empeño fallido: 4 Guardia de casa noble (el 4.º llega en la ronda 2) — *amenaza 2, Fácil*
+- **S1 · Emboscada en el almacén de Janna**: 1 Tristin, 3 Soldado de guarnición (mercenarios) — *amenaza 2,5, Fácil*
+- **S2 · Enfrentamiento en los tejados**: 1 Prelan Cemira (con alomancia de bronce), 1 Tristin, 3 Soldado de guarnición (+1 si llegan casi enteros) — *amenaza 6,5, Promedio*. Cemira huye a la mitad de salud.
+
+Minis: 4 guardias de casa noble, 4 mercenarios, Tristin y Cemira (Avras y Barns, el guardaespaldas buscador, solo si se pelea dentro del puesto).
+
 ## Capítulo 1
 
 - **C4 Sala de guardia**

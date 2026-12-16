@@ -35,6 +35,7 @@ docs/
   js/curated.js    ← editable a mano: ámbitos, menú, catálogos/columnas/iconos, secciones de árboles, sinónimos, alias
   data/base.js     ← GENERADO (público)
   data/dj.js       ← GENERADO (solo Modo DJ)
+  data/dj-esperanza.js ← a mano (solo Modo DJ): adversarios de *Hope in Ashes* que no estaban; se añade a DATA_DJ tras dj.js
   personaje/       ← gestor de hojas de personaje (ver abajo)
   manifest.webmanifest, sw.js, img/icon-*.png ← instalación y uso sin conexión (PWA)
   nombres/         ← generador de nombres por cultura (#/nombres, en Dirección): del libro o inventados (Márkov sobre los del Manual)
@@ -85,6 +86,7 @@ personaje/
 | Orígenes de Stormlight (2 ascendencias, 13 culturas y sus pericias) | Manual Stormlight c.2 |
 | Adversarios (38), módulos | Guía del Mundo c.8 |
 | Legado | Nacidos de la Bruma: Legado |
+| Adversarios de *Esperanza en las cenizas* (6: guardia de casa noble, guardaespaldas buscador, informador aplacador, Prelan Cemira, Tristin, Zull), en `data/dj-esperanza.js`, escrito a mano | *Hope in Ashes*, apéndice A |
 
 ## Efectos sobre el personaje (datos para un gestor de fichas)
 
@@ -148,6 +150,8 @@ Límites: no hay conexión remota (la proyección va por la ventana abierta desd
 ## Combates (`combates/`)
 
 Solo Modo DJ: menú **Dirección → Combates** (`#/combates`). Es una **lista de combates preparados**: cada encuentro guarda el grupo (número de jugadores y nivel medio, de donde sale el rango) y sus adversarios, y muestra el **nivel de amenaza** según el Manual (fácil / promedio / difícil). Dentro de un encuentro, una tabla permite editar la salud, concentración, Investidura y desvío de cada adversario, anotar estados y lesiones, y consultar sus acciones y rasgos (con botón para pagar costes). No simula turnos. Se guarda en el navegador (`cosmere-combates-v2`) y se exporta/importa en JSON.
+
+`combates/legado-era1.json` trae los combates preparados de la campaña para importarlos (botón **Importar**): los 4 del prólogo con *Hope in Ashes* (despacho de Duvall con y sin empeño, emboscada en el almacén y tejados) y los de los capítulos 1 a 4.
 
 ```
 combates/
