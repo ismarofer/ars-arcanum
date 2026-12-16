@@ -333,8 +333,25 @@
     input.value = '';
   }
 
+  // #/combates?abrir=<id>: abre ese encuentro (lo enlazan las páginas de sesión). Si no está en este navegador, lo busca por id
+  // o por nombre en los combates preparados de la campaña (combates/legado-era1.json) y lo importa antes de abrirlo.
+  const PREPARADOS = 'combates/legado-era1.json';
+  async function abrirPreparado(id) {
+    let e = bib.encuentros.find(x => x.id === id);
+    if (!e) {
+      try {
+        const o = await (await fetch(PREPARADOS)).json();
+        const p = (o.encuentros || []).find(x => x.id === id);
+        if (!p) throw new Error('Ese combate no está en los combates preparados.');
+        e = bib.encuentros.find(x => x.nombre === p.nombre);
+        if (!e) { e = p; e.historial = e.historial || []; bib.encuentros.push(e); aviso(`Importado «${e.nombre}».`); }
+      } catch (err) { aviso(err.message || 'No se pudo cargar el combate.'); return; }
+    }
+    abrirEnc(e.id);
+  }
+
   let atajos = false;
-  CB.montar = function (el) {
+  CB.montar = function (el, params) {
     root = el;
     root.classList.add('cb-raiz');
     bib = cargar();
@@ -344,6 +361,8 @@
     // combates guardados antes de los módulos: se completan con los atributos del adversario (los necesitan sus efectos)
     if (advs) bib.encuentros.forEach(e => e.combatientes.forEach(c => { const a = advDe(c); if (a && !c.atributos) { c.atributos = a.atributos; c.artesPrevios = a.investidura > 0; } }));
     render();
+    const pedido = params && params.get('abrir');
+    if (pedido && advs) { history.replaceState(null, '', location.pathname + location.search + '#/combates'); abrirPreparado(pedido); }
     root.onclick = alClic; root.onchange = alCambiar; root.oninput = alEscribir;
     if (!atajos) {
       atajos = true;

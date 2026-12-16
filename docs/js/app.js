@@ -146,7 +146,7 @@
     else if ((m = path.match(/^\/arbol\/([\w-]+)$/))) A.viewTree(el, m[1], params);
     else if ((m = path.match(/^\/talento\/(.+)$/))) A.viewTalent(el, decodeURIComponent(m[1]));
     else if ((m = path.match(/^\/p\/(.+)$/))) A.viewPage(el, decodeURIComponent(m[1]));
-    else if (path === '/combates') window.CB.montar(el);
+    else if (path === '/combates') window.CB.montar(el, params);
     else if (path === '/nombres') window.NOM.montar(el);
     else if (path === '/apuntes') window.AP.montar(el);
     else if (path === '/sesiones' || path.startsWith('/sesiones/')) window.SES.montar(el, path.slice('/sesiones'.length));
