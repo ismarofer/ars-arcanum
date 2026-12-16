@@ -186,7 +186,7 @@
           if (!c.poderes.some(p => p.arte === arte)) continue;
           for (const p of c.poderes) {
             const n = p.arte === arte && !p.desbloqueado && (PJ.NACIENTES[arte] || {})[p.metal];
-            if (n) nac.push({ nac: { arte, slug: p.metal, nombre: nombreMetal(arte, p.metal), n }, et: n.r ? { raw: 'r', txt: 'Reacción' } : { raw: '1', txt: '1 acción' } });
+            if (n) nac.push({ nac: { arte, slug: p.metal, nombre: nombreMetal(arte, p.metal), n }, et: { raw: n.a, txt: PJ.NACIENTES_ACT[n.a] || n.a } });
           }
         }
         if (nac.length) grupos.push({ nombre: 'Poderes nacientes', lista: nac });
@@ -207,7 +207,6 @@
         sec.appendChild(h('ul', { class: 'lista talentos' }, lista.map(({ e, et, nac }) => nac ? fila({
           panel: PJ.panelNaciente(nac.arte, nac.slug, nac.nombre), clase: 'accion', antes: chipCoste(et.raw, et.txt),
           titulo: `${NOM_ARTE[nac.arte]} de ${nac.nombre} (naciente)`, corta: nac.n.e,
-          chips: nac.n.of ? [] : [h('span', { class: 'chip small soft', title: 'No figura en el Manual: sugerencia de esta herramienta' }, 'propuesta')],
         }) : tarjeta(e, {
           clase: 'accion',
           antes: chipCoste(et.raw, et.txt),
@@ -280,7 +279,7 @@
               ` / ${a ? a.cargas : 2}`) : null,
             p.desbloqueado || !(PJ.NACIENTES[clave] || {})[p.metal] ? null : (() => {
               const n = PJ.NACIENTES[clave][p.metal];
-              return h('p', { class: 'corta naciente' }, h('b', null, 'Naciente: '), n.e, n.of ? null : h('span', { class: 'chip small soft', title: 'No figura en el Manual: sugerencia de esta herramienta' }, 'propuesta'));
+              return h('p', { class: 'corta naciente' }, h('b', null, 'Naciente: '), n.e);
             })());
         })));
         if (lista.some(p => !p.desbloqueado)) bloque.appendChild(h('p', { class: 'nota' }, 'Los poderes latentes solo dan su versión naciente. ' + PJ.NACIENTES_REGLA[clave] + ' Los tienes todos en la pestaña «Acciones».'));
