@@ -9,7 +9,7 @@
   // Línea con el efecto naciente de un poder que aún no está desbloqueado (versión que se puede usar mientras tanto).
   const lineaNaciente = (arte, m, desbloqueado) => {
     const n = m && (PJ.NACIENTES[arte] || {})[m.slug];
-    return n && !desbloqueado ? h('p', { class: 'corta naciente' }, h('b', null, 'Mientras tanto (naciente): '), n.e, n.of ? null : h('span', { class: 'chip small soft' }, 'propuesta')) : null;
+    return n && !desbloqueado ? h('p', { class: 'corta naciente' }, h('b', null, 'Mientras tanto (naciente): '), n.e) : null;
   };
   function pasoPoderes({ c, d, cambiar }) {
     const ini = PJ.PODERES_INICIALES[c.camino];
@@ -43,7 +43,7 @@
     rellenar();
     selMetal.addEventListener('change', () => { metalNuevo = selMetal.value; });
     return h('div', { class: 'paso' },
-      h('p', { class: 'muted' }, 'Un poder permanece latente hasta completar su meta y su recompensa; hasta entonces no puedes elegir talentos de su árbol y solo tienes su versión naciente (efectos pequeños y narrativos, que verás bajo cada poder y en la pestaña «Acciones» de la hoja). Marca «desbloqueado» cuando lo logres (algunos equipos iniciales lo dan de inmediato).'),
+      h('p', { class: 'muted' }, 'Un poder permanece latente hasta completar su meta y su recompensa; hasta entonces no puedes elegir talentos de su árbol y solo tienes su versión naciente (el poder completo a 0 grados: 1 Investidura, 3 m, un solo objetivo y sin mantenerlo; la verás bajo cada poder y en la pestaña «Acciones» de la hoja). Marca «desbloqueado» cuando lo logres (algunos equipos iniciales lo dan de inmediato).'),
       ini ? [bloqueIni('alomancia'), bloqueIni('feruquimia')] : h('p', { class: 'muted' }, 'Tu camino inicial no concede poderes de nacido del metal.'),
       h('h3', null, 'Tus poderes'),
       c.poderes.length ? h('ul', { class: 'lista talentos' }, c.poderes.map((p, i) => {
