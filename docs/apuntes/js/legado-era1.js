@@ -32,8 +32,8 @@ const M=[
 ['Cadme encuentra a Handal y lo mete en la banda; él le roba una caja a Enge y deja su V rota, y ella se ríe y le da trabajo. Murn, ya en Urteau, sigue la pista de la geoda. Roben cae preso y llega al Crisol en el traslado de Murn.','N']],n:['shan','anas','idr','cyn','hab','cem','duv','neb','yak','cad','murn','rob']},
 {id:'pro',t:'Prólogo: Hope in Ashes',d:'primavera de 1024 IF',p:'Luthadel: mansión Haught y las Grietas',s:[
 ['Sesión 1. Cadme encarga robar la caja fuerte de Duvall durante una cena de gala en la mansión Haught. Dentro hay una cuenta de atium en un frasco «Para D. T.»: un regalo para Delina, que está en la cena.','H/N'],
-['En el almacén de la tía Janna, Cadme identifica el atium y Ramed descifra que los Haught mandan latón a las Grietas. Tristin vende la banda a la prelan Cemira, que ataca el almacén y lo quema.','H'],
-['Sesión 2. Huida entre la bruma, Enge se une al plan y la banda asalta el puesto de aplacadores de las Grietas (Avras y Barns). Combate en los tejados: Cemira ofrece a Seliera pasarse a su bando y escapa.','H/N'],
+['En el almacén de Enge en las Grietas, Cadme identifica el atium y Ramed descifra que los Haught mandan latón a las Grietas. Tristin vende la banda a la prelan Cemira, que ataca el almacén y lo quema.','H'],
+['Sesión 2. Tras la huida y el refugio de Enge, la banda asalta el puesto de aplacadores de las Grietas (Avras y Barns). Combate en los tejados: Cemira ofrece a Seliera pasarse a su bando y escapa.','H/N'],
 ['En la cena, Duvall saluda a Greux con cariño y habla demasiado bien del «viejo Buvidas»; Delina sonríe sin decir nada. En el puesto de las Grietas, Avras aplaca a los obreros como hacía Greux para su familia.','N'],
 ['Final: Enge recibe en la barcaza una carta firmada «V.» y la guarda en su escritorio.','N']],n:['duv','del','cad','jan','tri','cem','pst','eng','hab','yes']},
 {id:'c1',t:'Cap. 1: Ecos de lo perdido',d:'verano de 1024 IF',p:'Urteau y el canal',s:[
@@ -70,7 +70,7 @@ const L={urt:'Urteau',can:'Canal',lut:'Luthadel',gri:'Las Grietas',hau:'Fortalez
 const P=[
 ['eng','Enge (Engeanthe Elariel)','jefa de la banda, ahumadora','Banda',['lut','urt'],'L','Indecorosa, alentadora, leal. Meta: triunfar lejos de su familia. Pelo castaño rojizo con flequillo, sonrisa contagiosa, abrigo grueso y botas.',[
 ['pas','Huérfana, criada por su tío Vadilek. Ocultaba con su cobre a la Élite y salvó muchas veces a Delina. Huyó cuando él quiso meterla en el Ministerio.','L'],
-['pro','Se une al asalto del puesto de las Grietas con su humo. Recibe la carta de «V.» y la guarda.','N'],
+['pro','Hace de la tía Janna del libro: su almacén y su gente de las Grietas, la emboscada y su refugio. Lleva a la banda al puesto con su humo. Recibe la carta de «V.» y la guarda.','N'],
 ['c1','Vadilek la elige para el Clavo. Delina la mata en el ritual; desde aquí «Enge» es NeBaal.','L']],
 {nob:'vínculo 1',con:'vínculo 2; se rio cuando le robó una caja con su V rota',yak:'vínculo 3',cer:'vínculo 4',vet:'vínculo 5',sel:'vínculo 6; guarda el secreto de su oro'}],
 ['neb','NeBaal','kandra de sexta generación','Élite Dorada',['lut','urt','tre'],'L','Comprometide, reservade, esperanzade. Meta: proteger el legado de Vadilek y encontrar una comunidad. Pasa la Era 1 con el cuerpo de Enge.',[
@@ -116,7 +116,7 @@ const P=[
 ['cem','Prelan Cemira','nacida de la bruma oculta, buscadora de Habren','Prólogo',['gri','lut','min'],'H/N','Antes Dammel. Pasa por buscadora; su bronce y su espionaje la subieron a prelan. No puede morir en el prólogo.',[
 ['pas','Criada en el convento de Erudean, espía de Tevidian, descubre que Seliera es augur.','N'],
 ['col','Se lleva los papeles del convento.','N'],
-['pro','Compra a Tristin, quema el almacén de Janna, roba el atium y ofrece a Seliera pasarse a su bando.','H/N'],
+['pro','Compra a Tristin, quema el almacén de Enge, roba el atium y ofrece a Seliera pasarse a su bando.','H/N'],
 ['c2','Va al baile con Habren y nota el estaño de Yakza.','N'],
 ['c3','Pregunta por Yakza en Luthadel buscando a Cynwise.','N'],
 ['c4','Está con Habren; vende el registro del convento o lo usa contra Seliera.','N']],
@@ -170,7 +170,7 @@ const P=[
 {nob:'compañeros de travesuras; estaba con él en la mina'}],
 ['cad','Cadme','intermediaria y estafadora','Banda',['lut','gri'],'L/H','Deslumbrante, inquieta, coqueta. Meta: libertad y beneficios. Bajita, rizos perfectos.',[
 ['pas','Coincide con Handal en los Pozos de Hathsin: amistad de supervivientes. Rebelde skaa. Tras el Colapso lo mete en la banda.','L/N'],
-['pro','Encarga el golpe a los Haught e identifica el atium. Amiga de Janna.','H/N'],
+['pro','Consigue la llave de la caja fuerte de los Haught e identifica el atium.','H/N'],
 ['c1','Encarga el robo de la urna de Urteau.','L'],
 ['c2','Entrega la invitación al baile; drama con Anastas; silbatos de cuervo.','L'],
 ['c4','Planifica la cripta y puede llevar un fragmento del mapa.','L']],
@@ -230,9 +230,9 @@ const P=[
 ['kiz','Kizo','representante skaa, muerto','Banda',[],'N','',[
 ['pas','Saca a Yakza del vientre de su madre muerta y la cría. Hace de chivato de Habren para salvarla.','N'],
 ['col','Muere a manos de Vadilek.','N']],{yak:'la crio'}],
-['jan','Tía Janna, Ramed y Mara','red skaa de las Grietas','Prólogo',['gri'],'H','Janna: mayor, pañuelo rojo. Ramed (elle) descifra documentos y lleva un registro de brumosos skaa; cuida de su hermana Mara.',[
+['jan','Ramed y Mara','la gente de Enge en las Grietas','Prólogo',['gri'],'H','Obreros de las Grietas a los que Enge da trabajo y comida. Ramed (elle) descifra documentos y lleva un registro de brumosos skaa; cuida de su hermana Mara.',[
 ['pro','Acogen a la banda, pierden el almacén y ayudan a asaltar el puesto.','H'],
-['c3','Aliados en la Luthadel asediada.','N']],{cer:'Janna le pide apuntar los nombres de los muertos'}],
+['c3','Aliados en la Luthadel asediada.','N']],{cer:'Enge le pide apuntar sus nombres en la crónica'}],
 ['tri','Tristin','aplacador traidor','Prólogo',['gri'],'H','Alto, pálido, vestido de noble, tic en un ojo. La rebelión es una oportunidad para él.',[
 ['pro','Vende la banda a Cemira y lidera la emboscada. Su diario lo delata.','H']],{}],
 ['pst','Avras y Barns','aplacadora y buscador','Prólogo',['gri'],'H','Avras Teniert, noble menor; Barns tararea siempre la misma canción.',[
@@ -287,7 +287,7 @@ const N=[
 ['bez','Bezryl','guardadora, cap. 3',920,860,'libro'],
 ['kiz','Kizo','la crio, muerto',1120,860,'nos'],
 ['cyn','Cynwise','red skaa',1320,860,'libro'],
-['jan','Janna, Ramed y Mara','red de las Grietas',1510,860,'hia'],
+['jan','Ramed y Mara','gente de Enge',1510,860,'hia'],
 ['dem','Demoux','capitán, cap. 3',520,1000,'libro'],
 ['jed','Jedd','camarada, cap. 4',720,1000,'libro'],
 ['cet','Cett','poeta, cap. 4',920,1000,'libro'],
@@ -323,7 +323,7 @@ const E=[
 ['cer','yak','mismo verdugo: Vadilek','nos',75,0,.5],['cer','sel','recela de los obligadores','nos',165,0,.5],
 ['duv','atm','regalo para Delina','nos'],['cem','atm','lo quiere','hia',-60,0,.3],['con','atm','Hathsin','nos',0,0,.25],['vet','atm','puede quemarlo','nos',0,0,.7],
 ['duv','pst','le manda latón','nos',-60,0,.6],['sel','duv','firmó sus sótanos','nos',160,0,.82],['sel','kan','listado: túneles','nos',-160,0,.6],['nob','gui','de la corte','nos'],['sel','gui','le debe un favor','nos',-260,0,.82],
-['cem','tri','lo compra','hia'],['tri','jan','los traiciona','hia',-40],['cad','jan','amigas','hia',230,0,.85],
+['cem','tri','lo compra','hia'],['tri','jan','los traiciona','hia',-40],['eng','jan','su gente','hia'],
 ['nob','sil','sus primos; lo odian','nos',-60,0,.5],['nob','abu','su abuelo','nos'],['nob','kil','su padre','nos'],['sil','abu','lo vendieron','nos'],['vad','abu','lo mató con un clavo','nos',0,1,.55],['duv','abu','lleva su cinc','nos',0,1,.5],['nob','sel','la mina y el derrumbe','nos',260,0,.75],['sil','cyn','su comedor la atrapó','libro',0,0,.8],
 ['eng','nob','vínculo 1','pj'],['eng','con','vínculo 2','pj'],['eng','yak','vínculo 3','pj'],
 ['eng','cer','vínculo 4','pj'],['eng','vet','vínculo 5','pj'],
