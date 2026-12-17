@@ -39,7 +39,6 @@ docs/
   personaje/       ← gestor de hojas de personaje (ver abajo)
   manifest.webmanifest, sw.js, img/icon-*.png ← instalación y uso sin conexión (PWA)
   nombres/         ← generador de nombres por cultura (#/nombres, en Dirección): del libro o inventados (Márkov sobre los del Manual)
-  pregenerados/    ← los seis pregenerados de *Esperanza en las cenizas* en castellano (#/pregenerados, público): hoja, personaje y artes metálicas, imprimibles en A4
 ```
 
 ## Gestor de hojas de personaje (`personaje/`)

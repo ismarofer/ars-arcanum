@@ -14,7 +14,7 @@
     [true, 'Dónde cortas', 'Llaman a la puerta del refugio justo después de atar cabos (escena 9). Si a las 1:45 seguís en el almacén, corta en «Hermana Seliera. Qué compañías» y la huida abre la sesión 2.'],
     [true, 'Cemira se ve, no pelea', 'Silueta en la puerta del despacho, callejón con Tristin y tejado en llamas. Sin mini. No puede morir en el prólogo.'],
     [true, 'Enge, toda la sesión', 'Hace lo que hacía la tía Janna en el libro: es su almacén, su gente y su refugio. Es la Enge de verdad y la última vez que la tienen tanto tiempo: lo que le cuenten va a «Lo que Enge sabe». En el almacén no quema cobre (entre los suyos no hace falta), así que el bronce sí nota a Tristin.'],
-    [false, 'Handal no viene', 'Josep juega un pregenerado de Hope in Ashes, ya en castellano: <a href="#/pregenerados">Pregenerados</a>. Recomendado: <a href="#/pregenerados/korril">Korril (acero)</a>, uno de los obreros de Enge en las Grietas al que suben al golpe por primera vez.'],
+    [false, 'Handal no viene', 'Josep juega un pregenerado de Hope in Ashes (págs. 42-43 del PDF). Recomendado: Korril (acero), uno de los obreros de Enge en las Grietas al que suben al golpe por primera vez.'],
     [false, 'Lo que no sale', 'Que Habren es padre de Yakza y Seliera. La carta «V.» de Vadilek. Nada de Élite Dorada ni de hemalurgia.'],
   ],
   guion: [
