@@ -52,7 +52,6 @@
           { label: 'Sesiones de la Era 1', href: '#/sesiones', ic: 'book', sub: 'Lista de sesiones con sus textos y la chuleta de trasfondos de cada una' },
           { label: 'Apuntes: Legado, Era 1', href: '#/apuntes', ic: 'book', sub: 'Línea temporal, organigrama y fichas de PNJs (destripes)' },
           { label: 'Trasfondos de los PJs', href: '#/trasfondos', ic: 'users', sub: 'Una hoja por PJ para el jugador, con notas del DJ; imprimible en A4' },
-          { label: 'Pregenerados de Esperanza en las cenizas', href: '#/pregenerados', ic: 'user', sub: 'Las seis fichas en castellano, con retrato; imprimibles en A4 (sin destripes)' },
         ] },
     ],
 
