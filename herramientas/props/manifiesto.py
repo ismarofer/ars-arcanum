@@ -56,7 +56,7 @@ doc=f'''<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><style>
 </style></head><body>
 <div class="pg paper gl">{glyph}<div class="sello"></div></div>
 <div class="pg dj"><h1>Manifiesto de la casa Haught: clave del DJ</h1>
-<p class="small">Prop de la caja fuerte de Duvall (prólogo, sesión 1). Ramed lo descifra en casa de Janna; quien tenga la pericia Criptografía, también. Alfabeto de acero, columna «alomántico era 1» del Manual (pág. 411 del PDF).</p>
+<p class="small">Prop de la caja fuerte de Duvall (prólogo, sesión 1). Ramed lo descifra en el almacén de Enge; quien tenga la pericia Criptografía, también. Alfabeto de acero, columna «alomántico era 1» del Manual (pág. 411 del PDF).</p>
 <h2>Texto</h2>{plain}
 <h2>Cómo está escrito</h2><p class="small">Una letra por símbolo. Sin tildes. C suena K o S y se escribe así; QU va como K; Ñ como NY; CH y SH tienen símbolo propio. No hay números ni puntuación.</p>
 <div class="tr">{trans}</div>

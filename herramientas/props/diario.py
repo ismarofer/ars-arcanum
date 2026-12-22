@@ -21,7 +21,7 @@ p1='''<div class="pg"><div class="mancha" style="width:60mm;height:45mm;right:-1
 <p class="h">Calle del Hollín, nº 4: la hija mayor. Estaño, seguro.</p>
 <p class="h">Los hermanos Varn, el de la cicatriz y el otro. Peltre los dos.</p>
 <p class="h">La vieja Mabbe, la del puesto de nabos. ¿Cobre? R. no lo sabe.</p>
-<p class="h">El chico de los recados de Janna. Cinc. Lo ha visto encender a una mula.</p>
+<p class="h">El chico de los recados de Enge. Cinc. Lo ha visto encender a una mula.</p>
 <p class="h">Torren, fundición del este. <s>Hierro</s> Acero.</p>
 <p class="h">Dos más en la calle del Pozo. R. no ha escrito los nombres. Listo.</p>
 <p class="h">&nbsp;</p>
