@@ -21,7 +21,7 @@ Un `.md` por sección (marcadores de nivel 2 del PDF). Las secciones muy pequeñ
   `Caminapiedras`, `Stormlight Scenarios`, `Advanced Adversaries` — Stormlight.
 - `Mistborn Manual` (`SPA_Mistborn_Handbook.pdf`), `Mistborn Guia del Mundo`
   (`SPA_Mistborn_World_Guide.pdf`), `Nacidos de la Bruma Legado`
-  (`SPA_NacidosBruma_Legado.pdf`) — Mistborn. Generados con `tools/pdf_to_sections.py`.
+  (`SPA_NacidosBruma_Legado.pdf`) — Mistborn. Generados con `herramientas/reglas/pdf_to_sections.py`.
 
 ## Cómo consultar
 
@@ -39,5 +39,5 @@ Un `.md` por sección (marcadores de nivel 2 del PDF). Las secciones muy pequeñ
 ## Regenerar
 
 ```
-python tools/pdf_to_sections.py resources/<libro>.pdf "resources/<Carpeta>"
+python herramientas/reglas/pdf_to_sections.py resources/<libro>.pdf "resources/<Carpeta>"
 ```

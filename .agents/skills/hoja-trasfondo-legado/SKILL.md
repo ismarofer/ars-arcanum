@@ -7,8 +7,8 @@ description: Genera la hoja de trasfondo para un jugador nuevo de la campaña de
 
 Genera **dos documentos** en castellano:
 
-1. **Hoja del jugador** (`legacy/Trasfondo - <Legado> <poder>.md`): sin destripes, para revisarla con el jugador y entregarla tal cual. Debe contener todas las conexiones del legado en la Era 1 que haya que definir antes de empezar, y la información necesaria para decidirlas (cantón, casa, rango, lugar, etc.).
-2. **Notas del DJ** (`legacy/Notas del DJ - <Legado> <poder>.md`): solo para el DJ, con destripes. Modelo de referencia: `legacy/Notas del DJ - Funcionario obligador brumoso de oro.md`. El modelo de hoja de jugador es `legacy/Trasfondo - Funcionario obligador brumoso de oro.md`.
+1. **Hoja del jugador** (`campaña/Trasfondo - <Legado> <poder>.md`): sin destripes, para revisarla con el jugador y entregarla tal cual. Debe contener todas las conexiones del legado en la Era 1 que haya que definir antes de empezar, y la información necesaria para decidirlas (cantón, casa, rango, lugar, etc.).
+2. **Notas del DJ** (`campaña/Notas del DJ - <Legado> <poder>.md`): solo para el DJ, con destripes. Modelo de referencia: `docs/trasfondos/md/dj/seliera.md`. El modelo de hoja de jugador es `archivo/trasfondos-previos/Trasfondo - Noble aplacador.md`.
 
 Si ya existe una hoja, **revísala** antes de reescribirla: compárala con los momentos de legado, las preguntas del legado y la línea de tiempo (ver «Revisión»), arréglala y genera las notas del DJ.
 
@@ -37,7 +37,7 @@ Lee primero `resources/AGENTS.md`. Busca con grep y lee solo las secciones neces
    - Convicto: los Pozos y las prisiones.
    - Pilluelo: bandas y bajos fondos.
 7. **Caminos heroicos.** Lee `resources/Mistborn Manual/05 - Capítulo 4 Caminos Heroicos/` (especialidades, habilidad inicial y talentos) y el camino de nacido del metal correspondiente del cap. 5.
-8. **Fichas previas** en `legacy/`. Sirven de ejemplo de tono y te ayudan a no duplicar ganchos de otros PJs.
+8. **Fichas previas** en `docs/trasfondos/md/` (los PJs vigentes) y `campaña/notas-dj-por-capitulos/`. Sirven de ejemplo de tono y te ayudan a no duplicar ganchos de otros PJs.
 
 ## Procedimiento
 
@@ -94,11 +94,11 @@ Antes de la Parte 1 va un apartado **«Decisiones que hay que cerrar antes de em
     - `02 - Metales de Scadrial.md`, para las parejas y las eras.
 - **Kandra:** sigue "Legados de kandra sugeridos" (introducción del módulo) y la ascendencia kandra del cap. 2 del Manual. Ojo: su talento de ascendencia no funciona como el humano.
 
-Rellena `assets/plantilla.md` siguiendo los comentarios `<!-- -->` y bórralos después. No pongas línea de fuente. Guarda la hoja en `legacy/Trasfondo - <Legado> <poder>.md`.
+Rellena `assets/plantilla.md` siguiendo los comentarios `<!-- -->` y bórralos después. No pongas línea de fuente. Guarda la hoja en `campaña/Trasfondo - <Legado> <poder>.md`.
 
 ## Notas del DJ
 
-Segundo documento, `legacy/Notas del DJ - <Legado> <poder>.md`, solo para el DJ. Empieza con «Solo para el DJ» y enlaza la hoja del jugador. Secciones:
+Segundo documento, `campaña/Notas del DJ - <Legado> <poder>.md`, solo para el DJ. Empieza con «Solo para el DJ» y enlaza la hoja del jugador. Secciones:
 
 1. **Resumen en una pantalla**: tabla de momentos de legado (capítulo, escena, qué da, qué debe tener preparado el jugador).
 2. **Verdades que el jugador no puede saber**: lo que afecta a este PJ de la historia oculta (Enge real, su muerte en el capítulo 1, NeBaal, Vadilek, Duvall, Delina…). Incluye cómo usar las respuestas de las preguntas de vínculo con Enge para dar pistas (NeBaal espió a la banda meses, pero no conoce los secretos que solo Enge sabía; no puede quemar metal, así que desaparece el humo de Enge; CD de Perspicacia 25/24/22/20), cómo encaja el poder del PJ como fuente de pistas y las casas o conocimientos que conviene limitar.
@@ -107,7 +107,7 @@ Segundo documento, `legacy/Notas del DJ - <Legado> <poder>.md`, solo para el DJ.
 5. **Qué anotar al terminar cada capítulo** (tabla).
 6. **Cosas que no debes revelar.**
 7. **Revisión de la hoja del jugador**: qué faltaba o chocaba y cómo se corrigió (omítela si la hoja se generó desde cero).
-8. **Posibles choques y enlaces con otros PJs** (mira las demás fichas de `legacy/`).
+8. **Posibles choques y enlaces con otros PJs** (mira las demás fichas de `docs/trasfondos/md/`).
 9. **Decisiones recomendadas para la sesión cero** (tabla).
 
 Cita siempre el capítulo y la mecánica del libro, y verifica los momentos de legado leyendo el archivo completo, porque el grep omite las líneas largas.
@@ -156,4 +156,4 @@ Si un PNJ de un momento de legado está ligado a un destripe, inclúyelo igualme
 - [ ] Nada de la lista de destripes ni notas para el DJ en la hoja del jugador.
 - [ ] Existen las notas del DJ y cubren todos los momentos de legado y sus recompensas de la Era 2.
 - [ ] La terminología es correcta.
-- [ ] En la respuesta al usuario, avisa de los posibles choques con los PJs que ya existen (mira las fichas en `legacy/`) y de los talentos sin verificar. Ese aviso va en la respuesta, no en la hoja.
+- [ ] En la respuesta al usuario, avisa de los posibles choques con los PJs que ya existen (mira las fichas en `docs/trasfondos/md/`) y de los talentos sin verificar. Ese aviso va en la respuesta, no en la hoja.
