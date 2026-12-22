@@ -7,3 +7,9 @@ npm-debug.log*
 
 # PDFs fuente (pesados)
 resources/*.pdf
+
+# Salidas de herramientas/
+herramientas/reglas/salida/
+herramientas/props/out/
+herramientas/props/package*.json
+__pycache__/
